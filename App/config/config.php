@@ -23,25 +23,17 @@ return [
                 'view' => 'inicio.php',
                 'resources' => 'src/assets/js/inicio.js',
             ],
-            '/es/contacto' => [
-                'view' => 'contacto.php',
-                'resources' => 'src/assets/js/contacto.js',
+            '/es/destinos' => [
+                'view' => 'destinos.php',
+                'resources' => 'src/assets/js/destinos.js',
             ],
-            '/es/quienes-somos' => [
+            '/es/nuestro-equipo' => [
                 'view' => 'equipo.php',
                 'resources' => 'src/assets/js/equipo.js',
             ],
-            '/es/servicios' => [
-                'view' => 'productos.php',
-                'resources' => 'src/assets/js/productos.js',
-            ],
-            '/es/servicios/pintor' => [
-                'view' => 'producto1.php',
-                'resources' => 'src/assets/js/producto.js',
-            ],
-            '/es/servicios/restaurador-muebles' => [
-                'view' => 'producto2.php',
-                'resources' => 'src/assets/js/producto.js',
+            '/es/contacto' => [
+                'view' => 'contacto.php',
+                'resources' => 'src/assets/js/contacto.js',
             ],
             '/es/legal' => [
                 'view' => 'legal.php',
@@ -49,7 +41,7 @@ return [
             ],
             '/es/404' => [
                 'view' => '404.php',
-                'resources' => 'src/assets/js/inicio.js',
+                'resources' => 'src/assets/js/404.js',
             ],
         ],
         'eu' => [
@@ -57,24 +49,16 @@ return [
                 'view' => 'inicio.php',
                 'resources' => 'src/assets/js/inicio.js',
             ],
-            '/eu/kontaktua' => [
-                'view' => 'contacto.php',
+            '/eu/helmugak' => [
+                'view' => 'helmugak.php',
                 'resources' => 'src/assets/js/contacto.js',
             ],
-            '/eu/nortzuk-gara' => [
-                'view' => 'equipo.php',
+            '/eu/gure-taldea' => [
+                'view' => 'taldea.php',
                 'resources' => 'src/assets/js/equipo.js',
             ],
-            '/eu/zerbitzuak' => [
-                'view' => 'productos.php',
-                'resources' => 'src/assets/js/productos.js',
-            ],
-            '/eu/zerbitzuak/pintorea' => [
-                'view' => 'producto1.php',
-                'resources' => 'src/assets/js/producto.js',
-            ],
-            '/eu/zerbitzuak/altzari-zaharberritzailea' => [
-                'view' => 'producto2.php',
+            '/eu/kontaktua' => [
+                'view' => 'kontaktua.php',
                 'resources' => 'src/assets/js/producto.js',
             ],
             '/eu/lege-oharra' => [
@@ -83,7 +67,7 @@ return [
             ],
             '/eu/404' => [
                 'view' => '404.php',
-                'resources' => 'src/assets/js/inicio.js',
+                'resources' => 'src/assets/js/404.js',
             ],
         ]
     ],

@@ -1,3 +1,3 @@
 // Importamos el archivo principal de estilos.
-import "../scss/productos.scss";
+import "../scss/destinos.scss";
 import "./resources/_global.js";
