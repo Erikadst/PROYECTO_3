@@ -27,6 +27,14 @@ return [
                 'view' => 'destinos.php',
                 'resources' => 'src/assets/js/destinos.js',
             ],
+            '/es/destinos/europa' => [
+                'view' => 'destino1.php',
+                'resources' => 'src/assets/js/destino1.js',
+            ],
+            '/es/destinos/america' => [
+                'view' => 'destino2.php',
+                'resources' => 'src/assets/js/destino2.js',
+            ],
             '/es/nuestro-equipo' => [
                 'view' => 'equipo.php',
                 'resources' => 'src/assets/js/equipo.js',
@@ -52,6 +60,14 @@ return [
             '/eu/helmugak' => [
                 'view' => 'helmugak.php',
                 'resources' => 'src/assets/js/contacto.js',
+            ],
+            '/es/helmugak/europa' => [
+                'view' => 'destino1.php',
+                'resources' => 'src/assets/js/destino1.js',
+            ],
+            '/es/helmugak/amerika' => [
+                'view' => 'destino2.php',
+                'resources' => 'src/assets/js/destino2.js',
             ],
             '/eu/gure-taldea' => [
                 'view' => 'taldea.php',

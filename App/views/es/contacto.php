@@ -2,7 +2,7 @@
 <html lang="<?= e($lang ?? env('LANG_DEFAULT', 'es')) ?>">
 <head>
     <meta charset="UTF-8">
-    <link rel="icon" type="image/svg+xml" href="<?= asset('favicon.svg') ?>">
+    <link rel="icon" type="image/svg+xml" href="<?= asset('/public/assets/img/icons/W.svg') ?>">
     <link rel="canonical" href="<?= url('/contacto') ?>">
     <title>Contacta con nosotros</title>
     <meta name="description" content="¿Tienes alguna pregunta o necesitas ayuda para planificar tu viaje? Ponte en contacto con nuestro equipo. Estaremos encantados de ayudarte.">
@@ -24,29 +24,41 @@
     </header>
 
     <main>
-<!-- aqui añadir una section -->
+
         <section>
-            <article>
-                <div class="modulePersonal01">
-                    <div>
-                        <img src="<?= asset('assets/img/icons/truck.svg') ?>" alt="">
-                        <h3>modulePersonal01 · Item 01</h3>
+            <article class="art10">
+                <h2>¿Porqué elejirnos?</h2>
+                <p>Matrix ipsum dolor sit amet, consectetur adipisicing elit. Neo eligendi veritatis codicem et simulacrum. Morpheus quaerat optionem, pillula rubra aperiam systema et realitatem.</p>
+                <div class="matrix-items">
+                    <div class="ficha">
+                        <img src="<?= asset('assets/img/icons/home-solid.svg') ?>" alt="" title="">
+                        <h3 class="sub-header">Matrix ipsum 01</h3>
+                        <p>Matrix ipsum dolor sit amet, consectetur adipisicing elit. Neo eligendi veritatis codicem.</p>
                     </div>
-                    <div>
-                        <img src="<?= asset('assets/img/icons/tools.svg') ?>" alt="">
-                        <h3>modulePersonal01 · Item 02</h33>
+                    <div class="ficha">
+                        <img src="<?= asset('assets/img/icons/garages.svg') ?>" alt="" title="">
+                        <h3 class="sub-header">Matrix ipsum 02</h3>
+                        <p>Matrix ipsum dolor sit amet, consectetur adipisicing elit. Morpheus quaerat optionem.</p>
                     </div>
-                    <div>
-                        <img src="<?= asset('assets/img/icons/clip.svg') ?>" alt="">
-                        <h3>modulePersonal01 · Item 03</h3>
+                    <div class="ficha">
+                        <img src="<?= asset('assets/img/icons/furniture.svg') ?>" alt="" title="">
+                        <h3 class="sub-header">Matrix ipsum 03</h3>
+                        <p>Matrix ipsum dolor sit amet, consectetur adipisicing elit. Pillula rubra aperiam systema.</p>
                     </div>
-                    <div>
-                        <img src="<?= asset('assets/img/icons/bag.svg') ?>" alt="">
-                        <h3>modulePersonal01 · Item 04</h3>
+                    <div class="ficha">
+                        <img src="<?= asset('assets/img/icons/paint-tool.svg') ?>" alt="" title="">
+                        <h3 class="sub-header">Matrix ipsum 04</h3>
+                        <p>Matrix ipsum dolor sit amet, consectetur adipisicing elit. Agent Smith erroribus reiciendis.</p>
                     </div>
-                    <div>
-                        <img src="<?= asset('assets/img/icons/money.svg') ?>" alt="">
-                        <h3>modulePersonal01 · Item 05</h3>
+                    <div class="ficha">
+                        <img src="<?= asset('assets/img/icons/tools-power-drill-sharp.svg') ?>" alt="" title="">
+                        <h3 class="sub-header">Matrix ipsum 05</h3>
+                        <p>Matrix ipsum dolor sit amet, consectetur adipisicing elit. Zion libertatem defendit.</p>
+                    </div>
+                    <div class="ficha">
+                        <img src="<?= asset('assets/img/icons/stairs-arch.svg') ?>" alt="" title="">
+                        <h3 class="sub-header">Matrix ipsum 06</h3>
+                        <p>Matrix ipsum dolor sit amet, consectetur adipisicing elit. Machinae mundum regunt.</p>
                     </div>
                 </div>
             </article>
@@ -54,11 +66,9 @@
 
         <section>
             <article class="artForm02">          
-
-                <h2>artForm02</h2>
+                <h2>Hablemos</h2>
                 <div>
                     <div class="contenedor-form">
-                    
                     <img src="<?= asset('assets/img/icons/mail-solid.svg') ?>" alt="">
                                     
 
@@ -207,13 +217,7 @@
                 </div>
             </article>
         </section>
-
-        
-
-        
-
-
-
+    
     </main>
         
     <?php require app_path('includes/es/footer.php'); ?>

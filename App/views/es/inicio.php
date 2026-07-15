@@ -2,11 +2,10 @@
 <html lang="<?= e($lang ?? env('LANG_DEFAULT', 'es')) ?>">
   <head>
     <meta charset="UTF-8">
-    <link rel="icon" type="image/svg+xml" href="<?= asset('favicon.svg') ?>">
+    <link rel="icon" type="image/svg+xml" href="<?= asset('/public/assets/img/icons/W.svg') ?>">
     <link rel="canonical" href="<?= url('/') ?>">
     <title>WanderWay</title>
     <meta name="description" content="Agencia de viajes WanderWay. Especialistas en viajes personalizados, vacaciones y escapadas. Las mejores ofertas para viajar desde España.">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g==" crossorigin="anonymous" referrerpolicy="no-referrer">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <?= vite_tags($route['resources'] ?? null) ?>
   </head>
@@ -26,14 +25,25 @@
     <main>
 
         <section>
+          <article class="art05">
+              <h2>Viajes diseñados para ti</h2>
+              <p>En WanderWay creemos que cada viaje debe ser tan único como quien lo vive asdgd dhasdhdafh sgasgsg.</p>
+              <p>Diseñamos experiencias personalizadas para que solo tengas que preocuparte de disfrutar, mientras nosotros nos encargamos de cada detalle, desde la planificación hasta el regreso a casa.</p>
+          </article>            
+        </section>
+
+        <section id="showroom-recursos">
+            <h2 class="moduloNikoH2">DESCUBRE NUESTROS DESTINOS</h2>
+        </section>
+
+        <section>
         <!-- DESTINOS -->
-         <h2>Destinos</h2>
+            
             <article class="art16">
                 <div>
                     <h3>Europa</h3>
-                    <p>Matrix ipsum dolor sit amet, consectetur adipisicing elit. Neo eligendi veritatis codicem et simulacrum. Morpheus quaerat optionem, pillula rubra aperiam systema et realitatem. Trinity navigat per lineas codicis dum machinae architecto mundum regunt.</p>
-                    <p>Agent Smith recusandae libertatem, sed Zion veritatem defendit.</p>
-                    <a href="#" class="boton">IR</a>
+                    <p>Recorre ciudades con siglos de historia, pueblos con encanto y algunos de los paisajes más espectaculares del mundo. Desde montañas nevadas hasta islas bañadas por el Mediterráneo, Europa ofrece experiencias para todos los viajeros.</p>
+                    <a href="/es/destinos/europa" class="boton">Explora Europa</a>
                 </div>
                 <div>
                     <img src="<?= asset('assets/img/test/dummy01.avif') ?>" alt="Escena de Matrix">
@@ -43,9 +53,8 @@
             <article class="art16 invert">
                 <div>
                     <h3>América</h3>
-                    <p>Matrix ipsum dolor sit amet, consectetur adipisicing elit. Morpheus quaerat optionem et Neo codicem sequitur. Pillula rubra simulacrum frangit, dum Trinity ostium ad realitatem invenit.</p>
-                    <p>Machinae systema custodiunt, sed electio cursum mutat.</p>
-                    <a href="#" class="boton">IR</a>
+                    <p>Vive la inmensidad de la naturaleza y la riqueza cultural de un continente lleno de contrastes. Glaciares, selvas, montañas y ciudades vibrantes te esperan en cada rincón.</p>
+                    <a href="/es/destinos/america" class="boton">Explora América</a>
                 </div>
                 <div>
                     <img src="<?= asset('assets/img/test/dummy02.avif') ?>" alt="Escena de Matrix">
@@ -55,9 +64,8 @@
             <article class="art16">
                 <div>
                     <h3>Asia</h3>
-                    <p>Matrix ipsum dolor sit amet, consectetur adipisicing elit. Neo eligendi veritatem et leges mundi virtualis superat. Oraculum quaestionem relinquit, Morpheus fidem servat et Zion vigilat.</p>
-                    <p>Codex fluit et simulacrum novam viam demonstrat.</p>
-                    <a href="#" class="boton">IR</a>
+                    <p>Descubre templos milenarios, paisajes únicos y tradiciones fascinantes. Un continente donde la cultura, la gastronomía y la aventura se unen para crear viajes inolvidables.</p>
+                    <a href="/es/destinos" class="boton">Explora Asia</a>
                 </div>
             <div>
                 <img src="<?= asset('assets/img/test/dummy03.avif') ?>" alt="Escena de Matrix">
@@ -68,9 +76,8 @@
             <article class="art16 invert">
                 <div>
                     <h3>África</h3>
-                    <p>Matrix ipsum dolor sit amet, consectetur adipisicing elit. Trinity codicem legit et Agent Smith intra systema multiplicatur. Neo autem realitatem eligit et machinarum ordinem recusat.</p>
-                    <p>Pillula rubra viam aperit; nulla electio sine consequentia manet.</p>
-                    <a href="#" class="boton">IR</a>
+                    <p>Sumérgete en la magia de la naturaleza salvaje, los desiertos infinitos y una diversidad cultural incomparable. África ofrece aventuras que dejan huella para siempre.</p>
+                    <a href="/es/destinos" class="boton">Explora África</a>
                 </div>
                 <div>
                 <img src="<?= asset('assets/img/test/dummy04.avif') ?>" alt="Escena de Matrix">
@@ -79,10 +86,9 @@
 
             <article class="art16">
                 <div>
-                    <h3>Oceanía</h3>
-                    <p>Matrix ipsum dolor sit amet, consectetur adipisicing elit. Neo eligendi veritatem et leges mundi virtualis superat. Oraculum quaestionem relinquit, Morpheus fidem servat et Zion vigilat.</p>
-                    <p>Codex fluit et simulacrum novam viam demonstrat.</p>
-                    <a href="#" class="boton">IR</a>
+                    <h3>Pacífico</h3>
+                    <p>Islas de aguas cristalinas, volcanes, arrecifes de coral y una naturaleza extraordinaria hacen del Pacífico el destino ideal para quienes buscan desconectar y vivir experiencias únicas.</p>
+                    <a href="/es/destinos" class="boton">Explora el Pacífico</a>
                 </div>
                 <div>
                     <img src="<?= asset('assets/img/test/dummy03.avif') ?>" alt="Escena de Matrix">
@@ -91,15 +97,52 @@
             </article>
         </section>
         
+        <section>
+            <h2>¿Necesitas inspiración?</h2>
+            <article class="art11">
+                <div>
+                    <img src="<?= asset('assets/img/test/dummy01.avif') ?>" alt="Escena de Matrix">
+                </div>
+
+                <div>
+                    <img src="<?= asset('assets/img/test/dummy02.avif') ?>" alt="Escena de Matrix">
+                </div>
+
+                <div>
+                    <img src="<?= asset('assets/img/test/dummy03.avif') ?>" alt="Escena de Matrix">
+                </div>
+
+                <div>
+                    <img src="<?= asset('assets/img/test/dummy04.avif') ?>" alt="Escena de Matrix">
+                </div>
+
+                <div>
+                    <img src="<?= asset('assets/img/test/dummy01.avif') ?>" alt="Escena de Matrix">
+                </div>
+
+                <div>
+                    <img src="<?= asset('assets/img/test/dummy02.avif') ?>" alt="Escena de Matrix">
+                </div>
+
+                <div>
+                    <img src="<?= asset('assets/img/test/dummy03.avif') ?>" alt="Escena de Matrix">
+                </div>
+
+                <div>
+                    <img src="<?= asset('assets/img/test/dummy04.avif') ?>" alt="Escena de Matrix">
+                </div>
+            </article>
+        </section>
+
         <section> 
         <!-- PORQUE ELEJIRNOS -->
             <article class="art06">
               <div>
-                  <h3>¿Porqué elejirnos?</h3>
-                  <p>Matrix ipsum dolor sit amet, consectetur adipisicing elit. Agent Smith erroribus reiciendis, Zion libertatem defendit dum machinae mundum regunt.</p>
-                  <a href="#" title="" class="boton">Contacto</a>
+                  <h3>Preparamos tu viaje</h3>
+                  <p>Cuéntanos cómo imaginas tu próxima aventura y nosotros nos encargaremos del resto. Diseñamos itinerarios personalizados, seleccionamos los mejores alojamientos y organizamos cada detalle para que disfrutes de un viaje adaptado a tus gustos, necesidades y presupuesto.</p>
+                  <a href="/es/contacto" title="" class="boton">Hablemos de tu viaje</a>
               </div>     
-          </article>
+            </article>
         </section>
 
         <section>

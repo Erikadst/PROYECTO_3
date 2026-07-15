@@ -2,7 +2,7 @@
 <html lang="<?= e($lang ?? env('LANG_DEFAULT', 'es')) ?>">
   <head>
     <meta charset="UTF-8">
-    <link rel="icon" type="image/svg+xml" href="<?= asset('favicon.svg') ?>">
+    <link rel="icon" type="image/svg+xml" href="<?= asset('/public/assets/img/icons/W.svg') ?>">
     <link rel="canonical" href="<?= url('/legal') ?>">
     <title>Aviso legal, privacidad y cookies</title>
     <meta name="description" content="Información legal tipo sobre titularidad, privacidad, protección de datos y gestión de cookies.">

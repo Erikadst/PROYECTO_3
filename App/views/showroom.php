@@ -47,9 +47,6 @@
 
       <!-- Sección 01 -->
       <section class="sect01">
-
-          
-
           <div class="h2Especial">
               <span></span>
               <h2>Sección 01</h2>

@@ -17,14 +17,17 @@
 
 // Configuración de fuentes
 @font-face {
-    font-family: 'Montserrat';
-    src: url('../../fonts/Montserrat-Regular.ttf');
+    font-family: 'Raleway';
+    src: url('../../fonts/Raleway-VariableFont_wght.ttf');
+}
+@font-face {
+    font-family: 'Berkshire Swash';
+    src: url('../../fonts/BerkshireSwash-Regular.ttf');
 }
 
-
 // Variables del proyecto
-$fuenteTitulos:'Montserrat';
-$fuenteTextos:'Montserrat';
+$fuenteTitulos:Berkshire Swash;
+$fuenteTextos: Raleway;
 
 
 
@@ -68,10 +71,12 @@ html{
 
 
 // Aquí estilos de los encabezados h1, h2, h3, etc y de los textos
-h1, h2, h3{
+h1{
     font-family: $fuenteTitulos;
 }
-
+h2{
+    font-family: $fuenteTextos;
+}
 h1{
     font-size: clamp(2rem, 6vw, 8rem);
     text-align: center;     
@@ -85,6 +90,7 @@ h2{
     letter-spacing: 4px;
 }
 h3{
+    font-family: $fuenteTextos;
     color: $color02;
     font-size: clamp(1rem, 2vw, 1.4rem);
     letter-spacing: 2px;
