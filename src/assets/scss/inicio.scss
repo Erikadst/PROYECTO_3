@@ -11,5 +11,12 @@
 @use "./resources/artForm02";
 @use "./resources/moduloLoader01";
 
-
- 
+h1{
+    font-family: c.$fuenteLogo;
+}
+.header01{
+    h1{
+        color:c.$color01bis;
+    }
+    
+}

@@ -56,6 +56,12 @@ $tamanoControl: 2.75rem;
         line-height: 1;
         text-decoration: none;
         transition: color 200ms ease, background-color 200ms ease, transform 200ms ease;
+        //filter: ;
+        //cambiar el color al texto del nav
+        >span{
+            color: c.$color02svg;
+
+        }
 
         &--parent{
             flex: 1 1 auto;
@@ -107,6 +113,7 @@ $tamanoControl: 2.75rem;
         width: 1.1rem;
         height: 1.1rem;
         transition: transform 200ms ease;
+        
     }
 
     &__submenu{
@@ -170,25 +177,25 @@ $tamanoControl: 2.75rem;
         text-decoration: none;
     }
 
-    &__logo{
-        width: $tamanoControl;
-        height: $tamanoControl;
-        display: grid;
-        place-items: center;
-        border-radius: $bordeRadio;
-        color: c.$color00;
-        background: linear-gradient(135deg, c.$color02, c.$color03);
-        font-family: c.$fuenteTitulos;
-        font-size: 1rem;
-        font-weight: 900;
-        line-height: 1;
-    }
+    // &__logo{
+    //     width: $tamanoControl;
+    //     height: $tamanoControl;
+    //     display: grid;
+    //     place-items: center;
+    //     border-radius: $bordeRadio;
+    //     color: c.$color00;
+    //     background: linear-gradient(135deg, c.$color02, c.$color03);
+    //     font-family: c.$fuenteTitulos;
+    //     font-size: 1rem;
+    //     font-weight: 900;
+    //     line-height: 1;
+    // }
 
     &__brandText{
-        color: c.$color01;
-        font-family: c.$fuenteTitulos;
-        font-size: 1.05rem;
-        font-weight: 900;
+        color: c.$color01bis;
+        font-family: c.$fuenteLogo;
+        font-size: 1.75rem;
+        font-weight:500;
         line-height: 1;
     }
 
@@ -201,7 +208,7 @@ $tamanoControl: 2.75rem;
         display: inline-flex;
         align-items: center;
         justify-content: center;
-        background-color: c.$color01;
+        
         cursor: pointer;
         @media only screen and (min-width:c.$desktop){
             display: none;
@@ -213,7 +220,7 @@ $tamanoControl: 2.75rem;
         width: 1.4rem;
         height: 2px;
         border-radius: 999px;
-        background-color: c.$color00;
+        background-color: c.$color02;
         transition: transform 250ms ease, opacity 250ms ease;
 
         &:nth-child(1){
@@ -241,7 +248,7 @@ $tamanoControl: 2.75rem;
         visibility: hidden;
         pointer-events: none;
         background-color: rgba(c.$color00, 0.98);
-        border-bottom: 1px solid c.$color01bis;
+        
         box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.12);
         transition: grid-template-rows 250ms ease, visibility 0s linear 250ms;
 
@@ -341,7 +348,7 @@ $tamanoControl: 2.75rem;
                 pointer-events: none;
                 transform: translateY(0.35rem);
                 background-color: c.$color00;
-                border: 1px solid c.$color01bis;
+                
                 border-radius: $bordeRadio;
                 box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.14);
                 transition: opacity 180ms ease, visibility 180ms ease, transform 180ms ease;
@@ -384,13 +391,13 @@ $tamanoControl: 2.75rem;
         display: inline-flex;
         align-items: center;
         justify-content: center;
-        border: 1px solid c.$color01bis;
+        
         border-radius: $bordeRadio;
         color: c.$color01;
         background-color: c.$color00;
         font-family: c.$fuenteTitulos;
         font-size: 0.85rem;
-        font-weight: 900;
+        font-weight: 800;
         line-height: 1;
         text-decoration: none;
         transition: color 200ms ease, border-color 200ms ease, background-color 200ms ease;
@@ -399,8 +406,8 @@ $tamanoControl: 2.75rem;
         &:focus-visible,
         &.is-active{
             color: c.$color00;
-            border-color: c.$color03;
-            background-color: c.$color03;
+            border-color: c.$color00;
+            background-color: c.$color02;
         }
     }
 }

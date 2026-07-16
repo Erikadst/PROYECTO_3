@@ -16,7 +16,6 @@
     <header class="header01">
       <img class="header01__media" src="<?= asset('assets/img/test/dummy01.avif') ?>" alt="Escena de Matrix">
       <div class="header01__content">
-        <p class="header01__eyebrow">Destinos</p>
         <h1>Descubre destinos únicos por todo el mundo</h1>
         <p class="header01__text">Ciudades, playas, montañas, pueblos con encanto y rincones únicos. Encuentra inspiración para planificar una experiencia inolvidable.</p>
       </div>

@@ -26,22 +26,23 @@
 }
 
 // Variables del proyecto
-$fuenteTitulos:Berkshire Swash;
+$fuenteLogo: Berkshire Swash;
+$fuenteTitulos: Raleway;
 $fuenteTextos: Raleway;
 
 
 
-$color00: white;
+$color00: rgb(255, 249, 249);
 $color00svg: invert(100%) sepia(100%) saturate(0%) hue-rotate(159deg) brightness(104%) contrast(104%);
-$color00bis: #ebebeb;
-$color01: #1e1e1e;
-$color01bis:rgb(176, 176, 176);
-$color01bis2: rgba(0, 0, 0, 0.5);
-$color02: #234b66;
-$color02bis: #234b66;
-$color02svg: invert(24%) sepia(13%) saturate(2279%) hue-rotate(161deg) brightness(96%) contrast(88%);
-$color03: #d47523;
-$color03svg: invert(39%) sepia(100%) saturate(384%) hue-rotate(346deg) brightness(102%) contrast(91%);
+$color01: #487598;
+$color01bis: #284a66;
+$color01bissvg:invert(19%) sepia(70%) saturate(441%) hue-rotate(164deg) brightness(93%) contrast(89%);
+$color01bis2: #314e64;
+$color02: #EF747F;
+$color02bis: #ef747e;
+$color02svg: invert(53%) sepia(44%) saturate(1309%) hue-rotate(315deg) brightness(111%) contrast(87%);
+$color03: #f9c9cd3a;
+$color03svg: invert(11%) sepia(29%) saturate(1109%) hue-rotate(164deg) brightness(90%) contrast(92%);
 
 
 
@@ -71,13 +72,11 @@ html{
 
 
 // Aquí estilos de los encabezados h1, h2, h3, etc y de los textos
+
+
 h1{
     font-family: $fuenteTitulos;
-}
-h2{
-    font-family: $fuenteTextos;
-}
-h1{
+    font-weight: 400;
     font-size: clamp(2rem, 6vw, 8rem);
     text-align: center;     
     color: $color02;
@@ -85,6 +84,7 @@ h1{
     width: 90%;    
 }
 h2{
+    font-family: $fuenteTextos;
     color: $color01bis;
     font-size: 3rem;
     letter-spacing: 4px;

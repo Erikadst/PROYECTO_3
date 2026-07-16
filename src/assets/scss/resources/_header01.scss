@@ -16,7 +16,7 @@
     position: absolute;
     inset: 0;
     z-index: -1;
-    background-color: rgba(c.$color01, 0.68);
+    background-color: rgba(c.$color01, 0.4);
   }
 
   &__media {
@@ -40,7 +40,6 @@
 
   &__eyebrow {
     margin: 0;
-    color: c.$color00bis;
     font-family: c.$fuenteTextos;
     font-size: 0.95rem;
     font-weight: 700;

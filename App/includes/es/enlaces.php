@@ -6,7 +6,6 @@
 <ul class="enlaces01">
   <li class="enlaces01__item">
     <a class="enlaces01__link" href="/es">
-      <img class="enlaces01__icon" src="<?= asset('assets/img/icons/home.svg') ?>" alt="">
       <span>Inicio</span>
     </a>
   </li>
@@ -15,24 +14,21 @@
   <li class="enlaces01__item enlaces01__item--hasSubmenu" data-nav01-submenu-item>
     <div class="enlaces01__submenuHeader">
       <a class="enlaces01__link enlaces01__link--parent" href="/es/destinos">
-        <img class="enlaces01__icon" src="<?= asset('assets/img/icons/boxes.svg') ?>" alt="">
         <span>Destinos</span>
       </a>
       <button class="enlaces01__submenuToggle" type="button" aria-controls="<?= e($idSubmenu) ?>" aria-expanded="false" aria-label="Abrir submenú Servicios" data-nav01-submenu-toggle data-nav01-label-open="Abrir submenú" data-nav01-label-close="Cerrar submenú" data-nav01-submenu-label="Destinos">
-        <img class="enlaces01__chevron" src="<?= asset('assets/img/icons/chevron.svg') ?>" alt="">
+        <img class="enlaces01__chevron" src="<?= asset('assets/img/icons/chevron-down.svg') ?>" alt="">
       </button>
     </div>
 
     <ul class="enlaces01__submenu" id="<?= e($idSubmenu) ?>" data-nav01-submenu>
       <li class="enlaces01__item">
         <a class="enlaces01__link enlaces01__link--child" href="/es/destinos/europa">
-          <img class="enlaces01__icon" src="<?= asset('assets/img/icons/tag.svg') ?>" alt="">
           <span>Europa</span>
         </a>
       </li>
       <li class="enlaces01__item">
         <a class="enlaces01__link enlaces01__link--child" href="/es/destinos/america">
-          <img class="enlaces01__icon" src="<?= asset('assets/img/icons/spark.svg') ?>" alt="">
           <span>América</span>
         </a>
       </li>
@@ -41,14 +37,12 @@
 
   <li class="enlaces01__item">
     <a class="enlaces01__link" href="/es/nuestro-equipo">
-      <img class="enlaces01__icon" src="<?= asset('assets/img/icons/users.svg') ?>" alt="">
       <span>Nuestro equipo</span>
     </a>
   </li>
 
   <li class="enlaces01__item">
     <a class="enlaces01__link" href="/es/contacto">
-      <img class="enlaces01__icon" src="<?= asset('assets/img/icons/mail.svg') ?>" alt="">
       <span>Contacto</span>
     </a>
   </li>

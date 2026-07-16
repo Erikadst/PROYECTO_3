@@ -16,10 +16,8 @@
     <header class="header02">
         <img class="header02__media" src="<?= asset('assets/img/test/dummy02.avif') ?>" alt="Escena de Matrix">
         <div class="header02__content">
-        <p class="header02__eyebrow">Contacto</p>
         <h1 class="header02__title">Hablemos de tu próximo viaje</h1>
-        <p class="header02__text">Matrix ipsum dolor sit amet, consectetur adipisicing elit. Morpheus quaerat optionem et realitatem.</p>
-        <a href="#showroom-recursos" class="boton">Continuar</a>
+        <p class="header02__text">Cuéntanos el destino que tienes en mente y nuestro equipo se encargará de diseñar una experiencia personalizada, adaptada a tus gustos, necesidades y presupuesto.</p>
         </div>
     </header>
 
@@ -28,37 +26,37 @@
         <section>
             <article class="art10">
                 <h2>¿Porqué elejirnos?</h2>
-                <p>Matrix ipsum dolor sit amet, consectetur adipisicing elit. Neo eligendi veritatis codicem et simulacrum. Morpheus quaerat optionem, pillula rubra aperiam systema et realitatem.</p>
+                <p>Viajar es mucho más que llegar a un destino; es disfrutar de todo el proceso con la tranquilidad de saber que cada detalle está cuidado. En WanderWay trabajamos para ofrecerte un servicio cercano, personalizado y de confianza, acompañándote antes, durante y después de tu viaje.</p>
                 <div class="matrix-items">
                     <div class="ficha">
-                        <img src="<?= asset('assets/img/icons/home-solid.svg') ?>" alt="" title="">
-                        <h3 class="sub-header">Matrix ipsum 01</h3>
-                        <p>Matrix ipsum dolor sit amet, consectetur adipisicing elit. Neo eligendi veritatis codicem.</p>
+                        <img src="<?= asset('assets/img/icons/earth-americas-solid-full.svg') ?>" alt="" title="">
+                        <h3 class="sub-header">Viajes personalizados</h3>
+                        <p>Creamos itinerarios adaptados a tus intereses, presupuesto y forma de viajar.</p>
                     </div>
                     <div class="ficha">
-                        <img src="<?= asset('assets/img/icons/garages.svg') ?>" alt="" title="">
-                        <h3 class="sub-header">Matrix ipsum 02</h3>
-                        <p>Matrix ipsum dolor sit amet, consectetur adipisicing elit. Morpheus quaerat optionem.</p>
+                        <img src="<?= asset('assets/img/icons/handshake-solid-full.svg') ?>" alt="" title="">
+                        <h3 class="sub-header">Atención cercana</h3>
+                        <p>Te asesoramos de manera personalizada para ayudarte a elegir la mejor opción.</p>
                     </div>
                     <div class="ficha">
-                        <img src="<?= asset('assets/img/icons/furniture.svg') ?>" alt="" title="">
-                        <h3 class="sub-header">Matrix ipsum 03</h3>
-                        <p>Matrix ipsum dolor sit amet, consectetur adipisicing elit. Pillula rubra aperiam systema.</p>
+                        <img src="<?= asset('assets/img/icons/plane-solid-full.svg') ?>" alt="" title="">
+                        <h3 class="sub-header">Organización completa</h3>
+                        <p>Nos ocupamos de alojamientos, transporte y actividades para que no tengas que preocuparte por nada.</p>
                     </div>
                     <div class="ficha">
-                        <img src="<?= asset('assets/img/icons/paint-tool.svg') ?>" alt="" title="">
-                        <h3 class="sub-header">Matrix ipsum 04</h3>
-                        <p>Matrix ipsum dolor sit amet, consectetur adipisicing elit. Agent Smith erroribus reiciendis.</p>
+                        <img src="<?= asset('assets/img/icons/compass-regular-full.svg') ?>" alt="" title="">
+                        <h3 class="sub-header">Destinos seleccionados</h3>
+                        <p>Elegimos cuidadosamente cada destino para ofrecer experiencias auténticas e inolvidables.</p>
                     </div>
                     <div class="ficha">
-                        <img src="<?= asset('assets/img/icons/tools-power-drill-sharp.svg') ?>" alt="" title="">
-                        <h3 class="sub-header">Matrix ipsum 05</h3>
-                        <p>Matrix ipsum dolor sit amet, consectetur adipisicing elit. Zion libertatem defendit.</p>
+                        <img src="<?= asset('assets/img/icons/comment-regular-full.svg') ?>" alt="" title="">
+                        <h3 class="sub-header">Asesoramiento experto</h3>
+                        <p>Nuestro equipo te acompaña en todo momento para resolver cualquier duda antes y durante el viaje.</p>
                     </div>
                     <div class="ficha">
-                        <img src="<?= asset('assets/img/icons/stairs-arch.svg') ?>" alt="" title="">
-                        <h3 class="sub-header">Matrix ipsum 06</h3>
-                        <p>Matrix ipsum dolor sit amet, consectetur adipisicing elit. Machinae mundum regunt.</p>
+                        <img src="<?= asset('assets/img/icons/star.svg') ?>" alt="" title="">
+                        <h3 class="sub-header">Calidad y confianza</h3>
+                        <p>Trabajamos para que disfrutes de una experiencia segura, cómoda y llena de buenos recuerdos.</p>
                     </div>
                 </div>
             </article>

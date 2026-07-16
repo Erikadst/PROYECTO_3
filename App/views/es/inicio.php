@@ -134,6 +134,30 @@
             </article>
         </section>
 
+        <section>
+        <!-- SERVICIOS -->
+            <article>
+                <div class="modulePersonal01">
+                    <div>
+                        <h4 data-lang>Viajes Personalizados</h4>
+                        <img src="<?= asset('assets/img/icons/pen-to-square-regular-full.svg') ?>" alt="">
+                    </div>
+                    <div>
+                        <h4>Mejor precio garantizado</h4>
+                        <img src="<?= asset('assets/img/icons/euro-sign-solid-full.svg') ?>" alt="">
+                    </div>
+                    <div>
+                        <h4>Viaja con tranquilidad</h4>
+                        <img src="<?= asset('assets/img/icons/shield-solid-full.svg') ?>" alt="">
+                    </div>
+                    <div>
+                        <h4>Más de 40 destinos</h4>
+                        <img src="<?= asset('assets/img/icons/earth-europe-solid-full.svg') ?>" alt="">
+                    </div>
+                </div>
+            </article>
+        </section>
+        
         <section> 
         <!-- PORQUE ELEJIRNOS -->
             <article class="art06">
@@ -145,29 +169,7 @@
             </article>
         </section>
 
-        <section>
-        <!-- SERVICIOS -->
-            <article>
-                <div class="modulePersonal01">
-                    <div>
-                        <h4 data-lang>Viajes Personalizados</h4>
-                        <img src="<?= asset('assets/img/icons/truck.svg') ?>" alt="">
-                    </div>
-                    <div>
-                        <h4>Mejor precio garantizado</h4>
-                        <img src="<?= asset('assets/img/icons/tools.svg') ?>" alt="">
-                    </div>
-                    <div>
-                        <h4>Viaja con tranquilidad</h4>
-                        <img src="<?= asset('assets/img/icons/clip.svg') ?>" alt="">
-                    </div>
-                    <div>
-                        <h4>Más de 40 destinos</h4>
-                        <img src="<?= asset('assets/img/icons/bag.svg') ?>" alt="">
-                    </div>
-                </div>
-            </article>
-        </section>
+
 
     </main>
    

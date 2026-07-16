@@ -1,7 +1,7 @@
 @use 'config' as c;
 
 .modulePersonal01{
-    background-color: c.$color01bis;
+    background-color: c.$color03;
     width: 100dvw;
     max-width: 2560px;
     padding: 2rem 1.5rem;
@@ -43,16 +43,16 @@
             order: 1;
         }
         img{
-            width: 30%;
-            filter: c.$color03svg;
+            width: 25%;
+            filter: c.$color02svg;
             order: 0;
-            transition: .5s;
+            transition: .15s;
         }
 
         &:hover{
             transform: scale(1.2);
             img{
-                filter: c.$color03svg;
+                filter: c.$color01bissvg;
             }
         }
         
