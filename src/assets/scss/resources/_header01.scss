@@ -16,7 +16,7 @@
     position: absolute;
     inset: 0;
     z-index: -1;
-    background-color: rgba(c.$color01, 0.4);
+    background-color: rgba(c.$color01, 0.0);
   }
 
   &__media {
@@ -50,16 +50,16 @@
     width: 100%;
     margin: 0;
     color: c.$color00;
-    font-size: 2.75rem;
+    font-size: 5rem;
     line-height: 1;
     letter-spacing: 0;
 
     @media only screen and (min-width: c.$tablet) {
-      font-size: 4.5rem;
+      font-size: 5rem;
     }
 
     @media only screen and (min-width: c.$desktop) {
-      font-size: 6rem;
+      font-size: 7rem;
     }
   }
 

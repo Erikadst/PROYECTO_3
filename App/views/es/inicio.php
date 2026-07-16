@@ -14,7 +14,7 @@
     <?php require app_path('includes/es/nav.php'); ?>
 
     <header class="header01">
-      <img class="header01__media" src="<?= asset('assets/img/test/dummy01.avif') ?>" alt="Escena de Matrix">
+      <img class="header01__media" src="<?= asset('App/app/img/hero1b.avif') ?>" alt="Escena de Matrix">
       <div class="header01__content">
         <h1>WanderWay</h1>
         <p class="header01__text">Tu próxima aventura comienza aquí.</p>
@@ -46,7 +46,7 @@
                     <a href="/es/destinos/europa" class="boton">Explora Europa</a>
                 </div>
                 <div>
-                    <img src="<?= asset('assets/img/test/dummy01.avif') ?>" alt="Escena de Matrix">
+                    <img src="<?= asset('App/app/img/europa1a.avif') ?>" alt="Escena de Matrix">
                 </div>
             </article>
 
