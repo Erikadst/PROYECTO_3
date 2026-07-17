@@ -2,7 +2,7 @@
 
 .art06{ 
     width: 100%;
-    background-color: c.$color01;
+    background:  linear-gradient(0deg,rgba(31, 58, 80, 1) 0%, rgba(72, 117, 152, 1) 50%, rgba(239, 128, 137, 0.559) 100%);;
     padding: 3rem c.$padMin;
     display: flex;
     flex-direction: column;
@@ -16,6 +16,7 @@
         padding: 8rem c.$padMin;
         row-gap: 7rem;
     }
+
     >div{
         position: relative;
         width: 100%;

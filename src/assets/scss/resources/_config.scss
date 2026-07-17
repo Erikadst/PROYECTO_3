@@ -35,13 +35,13 @@ $fuenteTextos: Raleway;
 $color00: rgb(255, 249, 249);
 $color00svg: invert(100%) sepia(100%) saturate(0%) hue-rotate(159deg) brightness(104%) contrast(104%);
 $color01: #487598;
-$color01bis: #284a66;
+$color01bis: #1f3a50;
 $color01bissvg:invert(19%) sepia(70%) saturate(441%) hue-rotate(164deg) brightness(93%) contrast(89%);
 $color01bis2: #314e64;
 $color02: #EF747F;
-$color02bis: #ef747e;
+
 $color02svg: invert(53%) sepia(44%) saturate(1309%) hue-rotate(315deg) brightness(111%) contrast(87%);
-$color03: #f9c9cd3a;
+$color03: #f9c9cd60;
 $color03svg: invert(11%) sepia(29%) saturate(1109%) hue-rotate(164deg) brightness(90%) contrast(92%);
 
 
@@ -77,11 +77,12 @@ html{
 h1{
     font-family: $fuenteTitulos;
     font-weight: 400;
-    font-size: clamp(2rem, 6vw, 8rem);
+    font-size: clamp(3rem, 6vw, 8rem);
     text-align: center;     
-    color: $color02;
+    color: $color00;
     letter-spacing: 10px;
-    width: 90%;    
+    width: 90%; 
+    text-shadow: 0px 0px 4px $color01bis;   
 }
 h2{
     font-family: $fuenteTextos;
@@ -105,6 +106,9 @@ h4{
 p, span, label{
     font-family: $fuenteTextos;
     color: $color01;
+    &:hover>span{
+        color: $color02;
+    }
 }
 a{
     font-family: $fuenteTextos;      
@@ -137,27 +141,93 @@ a{
         font-size: 1.3rem;
         text-align: left;
     }
-    
 }
 
-.boton{
+.boton {
+    display: inline-block;
+    padding: .9rem 3.5rem;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: #1F3A50;
+
+    background: linear-gradient(
+        135deg,
+        rgba(255,255,255,.95),
+        rgba(240,248,255,.75)
+    );
+
+    border: 1px solid rgba(31,58,80,.15);
+
+    box-shadow:
+        inset 0 1px 2px rgba(255,255,255,.9),
+        0 8px 20px rgba(31,58,80,.12);
+
+    transition: .35s ease;
+    position: relative;
+    overflow: hidden;
+
+    &::before{
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -120%;
+        width: 60%;
+        height: 100%;
+        background: linear-gradient(
+            120deg,
+            transparent,
+            rgba(255,255,255,.8),
+            transparent
+        );
+        transition: .7s;
+    }
+
+    &:hover{
+        transform: translateY(-3px);
+
+        background: linear-gradient(
+            135deg,
+            #ffffffab,
+            #f4f8fb
+        );
+
+        border-color: rgba(239,116,127,.35);
+
+        box-shadow:
+            inset 0 1px 2px rgba(255,255,255,1),
+            0 12px 28px rgba(31,58,80,.18),
+            0 0 18px rgba(239,116,127,.25);
+
+        color: #EF747F;
+    }
+
+    &:hover::before{
+        left: 150%;
+    }
+
+    &:active{
+        transform: scale(.97);
+    }
+}
+
+/* .boton{
     padding: 0.7rem 4rem;
-    color: $color00;  
+    color: $color01bis;  
     background-color: $color02;
     border-radius: 5px;
     letter-spacing: 3px;
     font-weight: 600;
-    border: 1px solid $color00;
     transition: 0.3s;
     &:hover{
-        background-color: $color00;
-        color:$color02;
-        border-color: $color02;
+        background-color: #485b9483;
+        color:$color00;
     }
     &:active{
         transform: scale(0.95);
     }
-}
+} */
 
 
 // Estilos básicos de etiquetas principales
