@@ -1,23 +1,23 @@
 @use 'config' as c;
 
 .modulePersonal01{
-    background-color: c.$color03;
+    background-color: c.$colorcta;
     width: 100dvw;
     max-width: 2560px;
-    padding: 2rem 1.5rem;
+    padding: 4rem 1.5rem;
 
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
     justify-content: center;
     align-items: flex-start;
-    gap: 1rem;
+    gap: 2rem;
 
     @media only screen and (min-width:c.$tablet){
         padding: 3rem 1.5rem;
     }
     @media only screen and (min-width:c.$desktop){
-        padding: 4rem 1.5rem;
+        padding: 6rem 1.5rem;
     }
     >div{
         // background-color: antiquewhite;
@@ -58,4 +58,8 @@
         
 
     }
+}
+section {
+    padding-top: 8rem;
+    padding-bottom: 0;
 }

@@ -14,7 +14,7 @@
     <?php require app_path('includes/es/nav.php'); ?>
 
     <header class="header01">
-      <img class="header01__media" src="<?= asset('assets/img/test/dummy01.avif') ?>" alt="Escena de Matrix">
+      <img class="header01__media" src="<?= asset('App/app/img/europpa.avif') ?>" alt="Escena de Matrix">
       <div class="header01__content">
         <h1>EUROPA</h1>
         <p class="header01__text">Ciudades, playas, montañas, pueblos con encanto y rincones únicos. Encuentra inspiración para planificar una experiencia inolvidable.</p>
@@ -47,10 +47,7 @@
                           <p>Paseos en trineo, safaris con renos y la posibilidad de contemplar las auroras boreales.</p>
                       </div>
                   </div>
-                  <a href="/es/contacto" class="moduloBoton02">
-                      <span>Quiero este viaje</span>
-                      <img src="<?= asset('assets/img/icons/arrow-forward-outline.svg') ?>" alt="" title="">
-                  </a>
+                  <a href="/es/contacto" class="boton">Quiero este viaje</a>
               </div>
               <!-- hijo 2 -->
               <div>

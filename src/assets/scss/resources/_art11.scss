@@ -16,6 +16,7 @@
     'area07' 
     'area08'
     ;
+
     @media only screen and (min-width:c.$tablet){
         grid-auto-rows: 20%;
         gap: .5rem;
@@ -72,11 +73,12 @@
             height: 100%;
             object-fit: cover;
             object-position: center;
-            transition: 1s;
-            filter: grayscale(1);
+            transition: 1.2s;
+            filter:grayscale(1)
         }
+        
         &:hover img{
-            transform: scale(1.2);
+            transform: scale(1.1);
             filter: grayscale(0);
         }
     } 

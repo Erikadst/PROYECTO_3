@@ -47,6 +47,7 @@
                 </div>
                 <div>
                     <img src="<?= asset('App/app/img/europa1a.avif') ?>" alt="Escena de Matrix">
+                    <img src="<?= asset('App/app/img/europpa.avif') ?>" alt="Escena de Matrix">
                 </div>
             </article>
 
@@ -57,7 +58,7 @@
                     <a href="/es/destinos/america" class="boton">Explora América</a>
                 </div>
                 <div>
-                    <img src="<?= asset('assets/img/test/dummy02.avif') ?>" alt="Escena de Matrix">
+                    <img src="<?= asset('App/app/img/americaa.avif') ?>" alt="Escena de Matrix">
                 </div>
             </article>
 
@@ -68,7 +69,7 @@
                     <a href="/es/destinos" class="boton">Explora Asia</a>
                 </div>
             <div>
-                <img src="<?= asset('assets/img/test/dummy03.avif') ?>" alt="Escena de Matrix">
+                <img src="<?= asset('App/app/img/asia.avif') ?>" alt="Escena de Matrix">
             </div>
             
             </article>
@@ -80,7 +81,7 @@
                     <a href="/es/destinos" class="boton">Explora África</a>
                 </div>
                 <div>
-                <img src="<?= asset('assets/img/test/dummy04.avif') ?>" alt="Escena de Matrix">
+                <img src="<?= asset('App/app/img/africa.avif') ?>" alt="Escena de Matrix">
             </div>
             </article>
 
@@ -91,7 +92,7 @@
                     <a href="/es/destinos" class="boton">Explora el Pacífico</a>
                 </div>
                 <div>
-                    <img src="<?= asset('assets/img/test/dummy03.avif') ?>" alt="Escena de Matrix">
+                    <img src="<?= asset('App/app/img/pacifico.avif') ?>" alt="Escena de Matrix">
                 </div>
             
             </article>
@@ -101,35 +102,35 @@
             <h2>¿Necesitas inspiración?</h2>
             <article class="art11">
                 <div>
-                    <img src="<?= asset('assets/img/test/dummy01.avif') ?>" alt="Escena de Matrix">
+                    <img src="<?= asset('App/app/img/aurora_grid.avif') ?>" alt="Escena de Matrix">
                 </div>
 
                 <div>
-                    <img src="<?= asset('assets/img/test/dummy02.avif') ?>" alt="Escena de Matrix">
+                    <img src="<?= asset('App/app/img/brazil_grid.avif') ?>" alt="Escena de Matrix">
                 </div>
 
                 <div>
-                    <img src="<?= asset('assets/img/test/dummy03.avif') ?>" alt="Escena de Matrix">
+                    <img src="<?= asset('App/app/img/canada_grid.avif') ?>" alt="Escena de Matrix">
                 </div>
 
                 <div>
-                    <img src="<?= asset('assets/img/test/dummy04.avif') ?>" alt="Escena de Matrix">
+                    <img src="<?= asset('App/app/img/italia_grid.avif') ?>" alt="Escena de Matrix">
                 </div>
 
                 <div>
-                    <img src="<?= asset('assets/img/test/dummy01.avif') ?>" alt="Escena de Matrix">
+                    <img src="<?= asset('App/app/img/italia_grid1.avif') ?>" alt="Escena de Matrix">
                 </div>
 
                 <div>
-                    <img src="<?= asset('assets/img/test/dummy02.avif') ?>" alt="Escena de Matrix">
+                    <img src="<?= asset('App/app/img/sanfrancisco_grid.avif') ?>" alt="Escena de Matrix">
                 </div>
 
                 <div>
-                    <img src="<?= asset('assets/img/test/dummy03.avif') ?>" alt="Escena de Matrix">
+                    <img src="<?= asset('App/app/img/shangai_grid.avif') ?>" alt="Escena de Matrix">
                 </div>
 
                 <div>
-                    <img src="<?= asset('assets/img/test/dummy04.avif') ?>" alt="Escena de Matrix">
+                    <img src="<?= asset('App/app/img/slovenia_grid.avif') ?>" alt="Escena de Matrix">
                 </div>
             </article>
         </section>

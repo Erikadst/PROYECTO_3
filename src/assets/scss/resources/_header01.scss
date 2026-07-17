@@ -17,6 +17,7 @@
     inset: 0;
     z-index: -1;
     background-color: rgba(c.$color01, 0.0);
+    background-color: rgba(c.$color01, 0.2);
   }
 
   &__media {
@@ -50,7 +51,6 @@
     width: 100%;
     margin: 0;
     color: c.$color00;
-    font-size: 5rem;
     line-height: 1;
     letter-spacing: 0;
 
