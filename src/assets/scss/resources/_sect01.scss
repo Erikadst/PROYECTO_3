@@ -98,7 +98,7 @@
                         }
                     }
                     >img{
-                        border-radius: 40px;
+                        border-radius: 50%;
                         width: 350px;
                         height: 350px;
                         object-fit: contain;
@@ -115,7 +115,7 @@
         >:nth-child(2){
             overflow: hidden;
             border-radius: 15px;
-            width: 100%;
+            width: 95%;
             height: 30dvh;
             position: relative;
             @media only screen and (min-width:c.$tablet){

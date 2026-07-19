@@ -40,8 +40,10 @@
             }
             img{
                width: 30px;
+               filter: c.$color01bissvg;
                @media only screen and (min-width:c.$tablet){
                     width: 50px;
+                    
                 }
             }
             p{

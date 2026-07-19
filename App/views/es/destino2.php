@@ -14,7 +14,7 @@
     <?php require app_path('includes/es/nav.php'); ?>
 
     <header class="header01">
-      <img class="header01__media" src="<?= asset('App/app/img/americaa.avif') ?>" alt="Escena de Matrix">
+      <img class="header01__media" src="<?= asset('App/app/img/americab.avif') ?>" alt="Escena de Matrix">
       <div class="header01__content">
         <h1>AMÉRICA</h1>
         <p class="header01__text">Ciudades, playas, montañas, pueblos con encanto y rincones únicos. Encuentra inspiración para planificar una experiencia inolvidable.</p>
@@ -37,12 +37,12 @@
                   <span></span>
                   <div class="cards">
                       <div class="card">
-                          <img src="<?= asset('assets/img/test/dummy04.avif') ?>" alt="Escena de Matrix">
+                          <img src="<?= asset('App/app/img/rutas.avif') ?>" alt="Escena de Matrix">
                           <h4>Rutas entre paisajes únicos</h4>
                           <p>Descubre parques nacionales, senderos y miradores rodeados de una naturaleza espectacular.</p>
                       </div>
                       <div class="card">
-                          <img src="<?= asset('assets/img/test/dummy03.avif') ?>" alt="Escena de Matrix">
+                          <img src="<?= asset('App/app/img/glaciar.avif') ?>" alt="Escena de Matrix">
                           <h4>Glaciares y lagos</h4>
                           <p>Admira enormes glaciares y navega por lagos de aguas cristalinas en un entorno incomparable.</p>
                       </div>
@@ -51,7 +51,7 @@
               </div>
               <!-- hijo 2 -->
               <div>
-                  <img src="<?= asset('assets/img/test/dummy03.avif') ?>" alt="Escena de Matrix">
+                  <img src="<?= asset('App/app/img/patagonia1.avif') ?>" alt="Escena de Matrix">
               </div>
           </article>
       </section>
@@ -83,7 +83,7 @@
             </div>
             <!-- hijo 2 -->
             <div>
-                <img src="<?= asset('App/app/img/machu1.avif') ?>" alt="Escena de Matrix">
+                <img src="<?= asset('App/app/img/mavchupi1.avif') ?>" alt="Escena de Matrix">
             </div>
         </article>
       </section>
@@ -101,21 +101,21 @@
               <span></span>
               <div class="cards">
                   <div class="card">
-                    <img src="<?= asset('assets/img/test/dummy04.avif') ?>" alt="Escena de Matrix">
+                    <img src="<?= asset('App/app/img/fauna.avif') ?>" alt="Escena de Matrix">
                     <h4>Fauna salvaje</h4>
                     <p>Observa osos, alces, águilas y ballenas en su hábitat natural.</p>
                   </div>
                   <div class="card">
-                    <img src="<?= asset('assets/img/test/dummy03.avif') ?>" alt="Escena de Matrix">
-                    <h4>Paisajes de hielo</h4>
-                    <p>Navega entre glaciares, fiordos y montañas que ofrecen algunas de las vistas más impresionantes del continente.</p>
+                    <img src="<?= asset('App/app/img/alaskab.avif') ?>" alt="Escena de Matrix">
+                    <h4>La ciudad más fria de Estados Unidos</h4>
+                    <p>Donde la vida urbana se encuentra con glaciares, bosques y la posibilidad de contemplar auroras boreales.</p>
                   </div>
               </div>
               <a href="/es/contacto" class="boton">Quiero este viaje</a>
             </div>
             <!-- hijo 2 -->
             <div>
-                <img src="<?= asset('assets/img/test/dummy03.avif') ?>" alt="Escena de Matrix">
+                <img src="<?= asset('App/app/img/alaska1.avif') ?>" alt="Escena de Matrix">
             </div>
         </article>
       </section>

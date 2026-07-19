@@ -83,7 +83,7 @@
             </div>
             <!-- hijo 2 -->
             <div>
-                <img src="<?= asset('App/app/img/patagonia1.avif') ?>" alt="Escena de Matrix">
+                <img src="<?= asset('App/app/img/dolomitas1.avif') ?>" alt="Escena de Matrix">
             </div>
         </article>
       </section>

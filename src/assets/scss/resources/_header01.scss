@@ -16,8 +16,8 @@
     position: absolute;
     inset: 0;
     z-index: -1;
-    background-color: rgba(c.$color01, 0.0);
-    background-color: rgba(c.$color01, 0.2);
+    
+    background-color: rgba(c.$color01, 0.1);
   }
 
   &__media {

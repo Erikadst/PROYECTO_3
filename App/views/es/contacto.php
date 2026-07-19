@@ -14,7 +14,7 @@
     <?php require app_path('includes/es/nav.php'); ?>
 
     <header class="header02">
-        <img class="header02__media" src="<?= asset('assets/img/test/dummy02.avif') ?>" alt="Escena de Matrix">
+        <img class="header02__media" src="<?= asset('App/app/img/flecha.avif') ?>" alt="Escena de Matrix">
         <div class="header02__content">
         <h1 class="header02__title">Hablemos de tu próximo viaje</h1>
         <p class="header02__text">Cuéntanos el destino que tienes en mente y nuestro equipo se encargará de diseñar una experiencia personalizada, adaptada a tus gustos, necesidades y presupuesto.</p>
@@ -194,7 +194,7 @@
                         <li>
                         <a href="mailto:aranaz@webda.eus" target="_blank">
                             <img src="<?= asset('assets/img/icons/mail-solid.svg') ?>" alt="" title="">
-                            <span>aranaz@webda.eus</span>
+                            <span>wanderway@info.eus</span>
                         </a>
                         </li>
                         <li>
@@ -206,7 +206,7 @@
                         <li>
                         <a href="https://maps.app.goo.gl/Kh7rZM3WF1chSZSj7" target="_blank">
                             <img src="<?= asset('assets/img/icons/map-pin-solid.svg') ?>" alt="" title="">
-                            <span>C/ Juan Fermín, Juan F. Gilisagasti Kalea, 4, 1º, 20018 Donostia / San Sebastián, Gipuzkoa</span>
+                            <span>C/ Fuenterrabia 2, 20005 Donostia / San Sebastián, Gipuzkoa</span>
                         </a>
                         </li>
                     </ul>

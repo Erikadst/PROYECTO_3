@@ -46,7 +46,6 @@
                     <a href="/es/destinos/europa" class="boton">Explora Europa</a>
                 </div>
                 <div>
-                    <img src="<?= asset('App/app/img/europa1a.avif') ?>" alt="Escena de Matrix">
                     <img src="<?= asset('App/app/img/europpa.avif') ?>" alt="Escena de Matrix">
                 </div>
             </article>
@@ -58,7 +57,7 @@
                     <a href="/es/destinos/america" class="boton">Explora América</a>
                 </div>
                 <div>
-                    <img src="<?= asset('App/app/img/americaa.avif') ?>" alt="Escena de Matrix">
+                    <img src="<?= asset('App/app/img/americab.avif') ?>" alt="Escena de Matrix">
                 </div>
             </article>
 
