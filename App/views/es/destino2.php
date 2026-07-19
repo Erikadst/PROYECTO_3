@@ -14,7 +14,7 @@
     <?php require app_path('includes/es/nav.php'); ?>
 
     <header class="header01">
-      <img class="header01__media" src="<?= asset('assets/img/test/dummy01.avif') ?>" alt="Escena de Matrix">
+      <img class="header01__media" src="<?= asset('App/app/img/americaa.avif') ?>" alt="Escena de Matrix">
       <div class="header01__content">
         <h1>AMÉRICA</h1>
         <p class="header01__text">Ciudades, playas, montañas, pueblos con encanto y rincones únicos. Encuentra inspiración para planificar una experiencia inolvidable.</p>
@@ -44,15 +44,10 @@
                       <div class="card">
                           <img src="<?= asset('assets/img/test/dummy03.avif') ?>" alt="Escena de Matrix">
                           <h4>Glaciares y lagos</h4>
-                          <p>Admira enormes glaciares y navega por lagos de aguas cristalinas en un entorno incomparable.
-
-Botón</p>
+                          <p>Admira enormes glaciares y navega por lagos de aguas cristalinas en un entorno incomparable.</p>
                       </div>
                   </div>
-                  <a href="/es/contacto" class="moduloBoton02">
-                      <span>Quiero este viaje</span>
-                      <img src="<?= asset('assets/img/icons/arrow-forward-outline.svg') ?>" alt="" title="">
-                  </a>
+                  <a href="/es/contacto" class="boton">Quiero este viaje</a>
               </div>
               <!-- hijo 2 -->
               <div>
@@ -74,24 +69,21 @@ Botón</p>
               <span></span>
               <div class="cards">
                   <div class="card">
-                    <img src="<?= asset('assets/img/test/dummy04.avif') ?>" alt="Escena de Matrix">
+                    <img src="<?= asset('App/app/img/machu.avif') ?>" alt="Escena de Matrix">
                     <h4>Historia milenaria</h4>
                     <p>Recorre la antigua ciudad inca y descubre el legado de una de las civilizaciones más fascinantes.</p>
                   </div>
                   <div class="card">
-                    <img src="<?= asset('assets/img/test/dummy03.avif') ?>" alt="Escena de Matrix">
+                    <img src="<?= asset('App/app/img/paisajeandino.avif') ?>" alt="Escena de Matrix">
                     <h4>Paisajes andinos</h4>
                     <p>Disfruta de impresionantes vistas entre montañas, valles y caminos llenos de historia.</p>
                   </div>
               </div>
-              <a href="/es/contacto" class="moduloBoton02">
-                <span>Quiero este viaje</span>
-                <img src="<?= asset('assets/img/icons/arrow-forward-outline.svg') ?>" alt="" title="">
-              </a>
+              <a href="/es/contacto" class="boton">Quiero este viaje</a>
             </div>
             <!-- hijo 2 -->
             <div>
-                <img src="<?= asset('assets/img/test/dummy03.avif') ?>" alt="Escena de Matrix">
+                <img src="<?= asset('App/app/img/machu1.avif') ?>" alt="Escena de Matrix">
             </div>
         </article>
       </section>
@@ -119,10 +111,7 @@ Botón</p>
                     <p>Navega entre glaciares, fiordos y montañas que ofrecen algunas de las vistas más impresionantes del continente.</p>
                   </div>
               </div>
-              <a href="/es/contacto" class="moduloBoton02">
-                <span>Quiero este viaje</span>
-                <img src="<?= asset('assets/img/icons/arrow-forward-outline.svg') ?>" alt="" title="">
-              </a>
+              <a href="/es/contacto" class="boton">Quiero este viaje</a>
             </div>
             <!-- hijo 2 -->
             <div>

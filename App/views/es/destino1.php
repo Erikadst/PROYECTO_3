@@ -37,12 +37,12 @@
                   <span></span>
                   <div class="cards">
                       <div class="card">
-                          <img src="<?= asset('assets/img/test/dummy04.avif') ?>" alt="Escena de Matrix">
+                          <img src="<?= asset('App/app/img/cabaña (1).avif') ?>" alt="Escena de Matrix">
                           <h4>Alojamientos únicos</h4>
                           <p>Hospédate en cabañas de madera o iglús de cristal para disfrutar de un entorno incomparable.</p>
                       </div>
                       <div class="card">
-                          <img src="<?= asset('assets/img/test/dummy03.avif') ?>" alt="Escena de Matrix">
+                          <img src="<?= asset('App/app/img/trineo (1).avif') ?>" alt="Escena de Matrix">
                           <h4>Experiencias inolvidables</h4>
                           <p>Paseos en trineo, safaris con renos y la posibilidad de contemplar las auroras boreales.</p>
                       </div>
@@ -51,7 +51,7 @@
               </div>
               <!-- hijo 2 -->
               <div>
-                  <img src="<?= asset('assets/img/test/dummy03.avif') ?>" alt="Escena de Matrix">
+                  <img src="<?= asset('App/app/img/laponia1.avif') ?>" alt="Escena de Matrix">
               </div>
           </article>
       </section>
@@ -69,24 +69,21 @@
               <span></span>
               <div class="cards">
                   <div class="card">
-                    <img src="<?= asset('assets/img/test/dummy04.avif') ?>" alt="Escena de Matrix">
+                    <img src="<?= asset('App/app/img/senderismo (1).avif') ?>" alt="Escena de Matrix">
                     <h4>Naturaleza en estado puro</h4>
                     <p>Recorre senderos rodeados de montañas, bosques y miradores impresionantes.</p>
                   </div>
                   <div class="card">
-                    <img src="<?= asset('assets/img/test/dummy03.avif') ?>" alt="Escena de Matrix">
+                    <img src="<?= asset('App/app/img/raquetas (1).avif') ?>" alt="Escena de Matrix">
                     <h4>Aventura todo el año</h4>
                     <p>Senderismo en verano, esquí en invierno y actividades para todos los niveles.</p>
                   </div>
               </div>
-              <a href="/es/contacto" class="moduloBoton02">
-                <span>Quiero este viaje</span>
-                <img src="<?= asset('assets/img/icons/arrow-forward-outline.svg') ?>" alt="" title="">
-              </a>
+              <a href="/es/contacto" class="boton">Quiero este viaje</a>
             </div>
             <!-- hijo 2 -->
             <div>
-                <img src="<?= asset('assets/img/test/dummy03.avif') ?>" alt="Escena de Matrix">
+                <img src="<?= asset('App/app/img/patagonia1.avif') ?>" alt="Escena de Matrix">
             </div>
         </article>
       </section>
@@ -104,24 +101,21 @@
               <span></span>
               <div class="cards">
                   <div class="card">
-                    <img src="<?= asset('assets/img/test/dummy04.avif') ?>" alt="Escena de Matrix">
+                    <img src="<?= asset('App/app/img/atardecer (1).avif') ?>" alt="Escena de Matrix">
                     <h4>Atardeceres únicos</h4>
                     <p>Contempla algunas de las puestas de sol más famosas del mundo.</p>
                   </div>
                   <div class="card">
-                    <img src="<?= asset('assets/img/test/dummy03.avif') ?>" alt="Escena de Matrix">
+                    <img src="<?= asset('App/app/img/gastronomia (1).avif') ?>" alt="Escena de Matrix">
                     <h4>Gastronomía mediterránea</h4>
                     <p>Saborea la cocina griega mientras disfrutas de vistas espectaculares al mar.</p>
                   </div>
               </div>
-              <a href="/es/contacto" class="moduloBoton02">
-                <span>Quiero este viaje</span>
-                <img src="<?= asset('assets/img/icons/arrow-forward-outline.svg') ?>" alt="" title="">
-              </a>
-            </div>
-            <!-- hijo 2 -->
-            <div>
-                <img src="<?= asset('assets/img/test/dummy03.avif') ?>" alt="Escena de Matrix">
+              <a href="/es/contacto" class="boton">Quiero este viaje</a>
+              </div>
+              <!-- hijo 2 -->
+              <div>
+                <img src="<?= asset('App/app/img/santorini1.avif') ?>" alt="Escena de Matrix">
             </div>
         </article>
       </section>
