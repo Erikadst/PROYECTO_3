@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8">
     <link rel="icon" type="image/svg+xml" href="<?= asset('/public/assets/img/icons/W.svg') ?>">
-    <link rel="canonical" href="<?= url('/quienes-somos') ?>">
+    <link rel="canonical" href="<?= url('/equipo') ?>">
     <title>Nuestro equipo de viajeros</title>
     <meta name="description" content="Conoce al equipo que hace posible cada viaje. Descubre nuestra pasión por viajar, nuestra experiencia y el compromiso de ayudarte a vivir experiencias únicas.">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g==" crossorigin="anonymous" referrerpolicy="no-referrer">
@@ -14,7 +14,7 @@
     <?php require app_path('includes/es/nav.php'); ?>
 
       <header class="header02">
-        <img class="header02__media" src="<?= asset('App/app/img/equipo.avif') ?>" alt="Escena de Matrix">
+        <img class="header02__media" src="<?= asset('App/app/img/equipo.avif') ?>" alt="Imagen desde dentro de una tienda de campaña en el desierto, al fondo un hombre de espaldas" title="Desierto">
         <div class="header02__content">
         <p class="header02__eyebrow">Nuestro equipo</p>
         <h1 class="header02__title">Conócenos</h1>
@@ -27,7 +27,7 @@
                 <h2>Nuestra historia</h2>
                 <p>WanderWay nació con un objetivo muy claro: convertir cada viaje en una experiencia inolvidable. Lo que comenzó como la ilusión de un pequeño grupo de viajeros apasionados se ha convertido en una agencia especializada en diseñar escapadas y grandes aventuras adaptadas a cada cliente.</p>
                 <p>Creemos que viajar es mucho más que visitar un destino. Es descubrir nuevas culturas, crear recuerdos y vivir momentos que permanecen para siempre. Por eso cuidamos cada detalle para que solo tengas que disfrutar del camino.</p>
-                <img src="<?= asset('App/app/img/historia.avif') ?>" alt="Escena de Matrix" title="">
+                <img src="<?= asset('App/app/img/historia.avif') ?>" alt="Ruinas Antiguas de Italia" title="Ciudad en Antigua">
             </article>
         </section>
 
@@ -37,7 +37,7 @@
               <p>Para nosotros, viajar significa descubrir, aprender y conectar con el mundo. Cada destino tiene una historia que contar y cada viajero vive una experiencia diferente.</p>
               <p>Nuestro equipo conoce de primera mano muchos de los lugares que recomendamos, lo que nos permite ofrecer consejos personalizados y ayudarte a encontrar el viaje que mejor se adapte a tus gustos, tu presupuesto y tu forma de viajar.</p>
               <p>Porque no vendemos viajes, creamos experiencias que recordarás toda la vida.</p>
-              <a href="/es/destinos" class="boton">Destinos</a>
+              <a href="/es/destinos" class="boton" title="Enlace a Destinos">Destinos</a>
           </article>
         </section>
 
@@ -79,12 +79,11 @@
 
         <section>
             <article class="art01">
-              <img src="<?= asset('App/app/img/pasaporte.avif') ?>" alt="Escena de Matrix">
+              <img src="<?= asset('App/app/img/pasaporte.avif') ?>" alt="Pasaporte abierto" title="Pasaporte">
               <div>
                   <h2>Prepara tu próximo viaje</h2>
                   <p>Cada aventura comienza con una conversación. Cuéntanos cuál es tu destino soñado y nuestro equipo diseñará una propuesta personalizada para que disfrutes de un viaje único, adaptado a tus preferencias y sin preocuparte por la organización.</p>
-                  <!-- <a href="" class="boton">CTA</a> -->
-                  <a href="/es/contacto" class="boton">Contacta con nosotros</a>
+                  <a href="/es/contacto" class="boton" title="Enlace a Contacto">Contacta con nosotros</a>
               </div>
           </article>
         </section>

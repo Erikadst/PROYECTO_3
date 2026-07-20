@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8">
     <link rel="icon" type="image/svg+xml" href="<?= asset('/public/assets/img/icons/W.svg') ?>">
-    <link rel="canonical" href="<?= url('/producto1') ?>">
+    <link rel="canonical" href="<?= url('/destino2') ?>">
     <title>WanderWay - América</title>
     <meta name="description" content="Descubre los mejores destinos de América con WanderWay. Explora la Patagonia, Machu Picchu y Alaska y vive una aventura inolvidable.">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g==" crossorigin="anonymous" referrerpolicy="no-referrer">
@@ -14,11 +14,11 @@
     <?php require app_path('includes/es/nav.php'); ?>
 
     <header class="header01">
-      <img class="header01__media" src="<?= asset('App/app/img/americab.avif') ?>" alt="Escena de Matrix">
+      <img class="header01__media" src="<?= asset('App/app/img/americab.avif') ?>" alt="Atardecer con cataratas" title="Cataratas Victoria">
       <div class="header01__content">
         <h1>AMÉRICA</h1>
         <p class="header01__text">Ciudades, playas, montañas, pueblos con encanto y rincones únicos. Encuentra inspiración para planificar una experiencia inolvidable.</p>
-        <a href="#showroom-recursos" class="boton">Explorar</a>
+        <a href="#showroom-recursos" class="boton" title="Enlace a América">Explorar</a>
       </div>
     </header>
 
@@ -37,21 +37,21 @@
                   <span></span>
                   <div class="cards">
                       <div class="card">
-                          <img src="<?= asset('App/app/img/rutas.avif') ?>" alt="Escena de Matrix">
+                          <img src="<?= asset('App/app/img/rutas.avif') ?>" alt="Paisaje de montaña nevada con mujer sentada con mochila" title="Senderismo">
                           <h4>Rutas entre paisajes únicos</h4>
                           <p>Descubre parques nacionales, senderos y miradores rodeados de una naturaleza espectacular.</p>
                       </div>
                       <div class="card">
-                          <img src="<?= asset('App/app/img/glaciar.avif') ?>" alt="Escena de Matrix">
+                          <img src="<?= asset('App/app/img/glaciar.avif') ?>" alt="Glacias Perito Moreno" title="Galciar">
                           <h4>Glaciares y lagos</h4>
                           <p>Admira enormes glaciares y navega por lagos de aguas cristalinas en un entorno incomparable.</p>
                       </div>
                   </div>
-                  <a href="/es/contacto" class="boton">Quiero este viaje</a>
+                  <a href="/es/contacto" class="boton" title="Enlace a Contacto">Quiero este viaje</a>
               </div>
               <!-- hijo 2 -->
               <div>
-                  <img src="<?= asset('App/app/img/patagonia1.avif') ?>" alt="Escena de Matrix">
+                  <img src="<?= asset('App/app/img/patagonia1.avif') ?>" alt="Atardecer en Torres del Paine" title="Patagonia">
               </div>
           </article>
       </section>
@@ -69,21 +69,21 @@
               <span></span>
               <div class="cards">
                   <div class="card">
-                    <img src="<?= asset('App/app/img/machu.avif') ?>" alt="Escena de Matrix">
+                    <img src="<?= asset('App/app/img/machu.avif') ?>" alt="Ruinas atras monte" title="Ciudad en ruinas">
                     <h4>Historia milenaria</h4>
                     <p>Recorre la antigua ciudad inca y descubre el legado de una de las civilizaciones más fascinantes.</p>
                   </div>
                   <div class="card">
-                    <img src="<?= asset('App/app/img/paisajeandino.avif') ?>" alt="Escena de Matrix">
+                    <img src="<?= asset('App/app/img/paisajeandino.avif') ?>" alt="Paisaje de montaña con alpacas" title="Paisaje andino">
                     <h4>Paisajes andinos</h4>
                     <p>Disfruta de impresionantes vistas entre montañas, valles y caminos llenos de historia.</p>
                   </div>
               </div>
-              <a href="/es/contacto" class="boton">Quiero este viaje</a>
+              <a href="/es/contacto" class="boton" title="Enlace a Contacto">Quiero este viaje</a>
             </div>
             <!-- hijo 2 -->
             <div>
-                <img src="<?= asset('App/app/img/mavchupi1.avif') ?>" alt="Escena de Matrix">
+                <img src="<?= asset('App/app/img/mavchupi1.avif') ?>" alt="Machu Picchu" title="Machu Picchu">
             </div>
         </article>
       </section>
@@ -101,21 +101,21 @@
               <span></span>
               <div class="cards">
                   <div class="card">
-                    <img src="<?= asset('App/app/img/fauna.avif') ?>" alt="Escena de Matrix">
+                    <img src="<?= asset('App/app/img/fauna.avif') ?>" alt="Ballena saltando atras nieve" title="Alaska">
                     <h4>Fauna salvaje</h4>
                     <p>Observa osos, alces, águilas y ballenas en su hábitat natural.</p>
                   </div>
                   <div class="card">
-                    <img src="<?= asset('App/app/img/alaskab.avif') ?>" alt="Escena de Matrix">
+                    <img src="<?= asset('App/app/img/alaskab.avif') ?>" alt="Ciudad de Alaska" title="Ciudad de Alaska">
                     <h4>La ciudad más fria de Estados Unidos</h4>
                     <p>Donde la vida urbana se encuentra con glaciares, bosques y la posibilidad de contemplar auroras boreales.</p>
                   </div>
               </div>
-              <a href="/es/contacto" class="boton">Quiero este viaje</a>
+              <a href="/es/contacto" class="boton" title="Enlace a Contacto">Quiero este viaje</a>
             </div>
             <!-- hijo 2 -->
             <div>
-                <img src="<?= asset('App/app/img/alaska1.avif') ?>" alt="Escena de Matrix">
+                <img src="<?= asset('App/app/img/alaska1.avif') ?>" alt="Paisaje de una reserva natural de Alaska" tilte="Kenai">
             </div>
         </article>
       </section>

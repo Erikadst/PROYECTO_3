@@ -87,6 +87,7 @@ $anchoContenido: 1180px;
         width: 1rem;
         height: 1rem;
         flex: 0 0 auto;
+        filter: c.$color02svg;
     }
 
     .enlaces01{
@@ -183,7 +184,7 @@ $anchoContenido: 1180px;
         width: min(100% - 2rem, $anchoContenido);
         margin-inline: auto;
         padding: 1.25rem 0 1.5rem;
-        border-top: 1px solid rgba(c.$color00, 0.14);
+        border-top: 1px solid rgba(c.$color02, 0.14);
         text-align: center;
 
         p{

@@ -14,7 +14,7 @@
     <?php require app_path('includes/es/nav.php'); ?>
 
     <header class="header02">
-        <img class="header02__media" src="<?= asset('App/app/img/flecha.avif') ?>" alt="Escena de Matrix">
+        <img class="header02__media" src="<?= asset('App/app/img/flecha.avif') ?>" alt="Paisaje con señad de una flecha" title="Señal flecha">
         <div class="header02__content">
         <h1 class="header02__title">Hablemos de tu próximo viaje</h1>
         <p class="header02__text">Cuéntanos el destino que tienes en mente y nuestro equipo se encargará de diseñar una experiencia personalizada, adaptada a tus gustos, necesidades y presupuesto.</p>
@@ -29,32 +29,32 @@
                 <p>Viajar es mucho más que llegar a un destino; es disfrutar de todo el proceso con la tranquilidad de saber que cada detalle está cuidado. En WanderWay trabajamos para ofrecerte un servicio cercano, personalizado y de confianza, acompañándote antes, durante y después de tu viaje.</p>
                 <div class="matrix-items">
                     <div class="ficha">
-                        <img src="<?= asset('assets/img/icons/earth-americas-solid-full.svg') ?>" alt="" title="">
+                        <img src="<?= asset('assets/img/icons/earth-americas-solid-full.svg') ?>" alt="Icono" title="Mundo">
                         <h3 class="sub-header">Viajes personalizados</h3>
                         <p>Creamos itinerarios adaptados a tus intereses, presupuesto y forma de viajar.</p>
                     </div>
                     <div class="ficha">
-                        <img src="<?= asset('assets/img/icons/handshake-solid-full.svg') ?>" alt="" title="">
+                        <img src="<?= asset('assets/img/icons/handshake-solid-full.svg') ?>" alt="Icono" title="Manos unidas">
                         <h3 class="sub-header">Atención cercana</h3>
                         <p>Te asesoramos de manera personalizada para ayudarte a elegir la mejor opción.</p>
                     </div>
                     <div class="ficha">
-                        <img src="<?= asset('assets/img/icons/plane-solid-full.svg') ?>" alt="" title="">
+                        <img src="<?= asset('assets/img/icons/plane-solid-full.svg') ?>" alt="Icono" title="Avión">
                         <h3 class="sub-header">Organización completa</h3>
                         <p>Nos ocupamos de alojamientos, transporte y actividades para que no tengas que preocuparte por nada.</p>
                     </div>
                     <div class="ficha">
-                        <img src="<?= asset('assets/img/icons/compass-regular-full.svg') ?>" alt="" title="">
+                        <img src="<?= asset('assets/img/icons/compass-regular-full.svg') ?>" alt="Icono" title="Brujula">
                         <h3 class="sub-header">Destinos seleccionados</h3>
                         <p>Elegimos cuidadosamente cada destino para ofrecer experiencias auténticas e inolvidables.</p>
                     </div>
                     <div class="ficha">
-                        <img src="<?= asset('assets/img/icons/comment-regular-full.svg') ?>" alt="" title="">
+                        <img src="<?= asset('assets/img/icons/comment-regular-full.svg') ?>" alt="Icono" title="Bocadillo">
                         <h3 class="sub-header">Asesoramiento experto</h3>
                         <p>Nuestro equipo te acompaña en todo momento para resolver cualquier duda antes y durante el viaje.</p>
                     </div>
                     <div class="ficha">
-                        <img src="<?= asset('assets/img/icons/star.svg') ?>" alt="" title="">
+                        <img src="<?= asset('assets/img/icons/star.svg') ?>" alt="Icono" title="Estrella">
                         <h3 class="sub-header">Calidad y confianza</h3>
                         <p>Trabajamos para que disfrutes de una experiencia segura, cómoda y llena de buenos recuerdos.</p>
                     </div>
@@ -67,7 +67,7 @@
                 <h2>Hablemos</h2>
                 <div>
                     <div class="contenedor-form">
-                    <img src="<?= asset('assets/img/icons/mail-solid.svg') ?>" alt="">
+                    <img src="<?= asset('assets/img/icons/mail-solid.svg') ?>" alt="Icono" title="Sobre">
                                     
 
                     <!-- MODAL QUE SALE CUANDO SE ENVÍA EL FORM CON ÉXITO -->
@@ -187,25 +187,25 @@
                     <ul>
                         <li>
                         <a href="tel:+34943123123" target="_blank">
-                            <img src="<?= asset('assets/img/icons/tel.svg') ?>" alt="" title="">
+                            <img src="<?= asset('assets/img/icons/tel.svg') ?>" alt="Icono" title="Teléfono">
                             <span>943 123 123</span>
                         </a>
                         </li>
                         <li>
                         <a href="mailto:aranaz@webda.eus" target="_blank">
-                            <img src="<?= asset('assets/img/icons/mail-solid.svg') ?>" alt="" title="">
+                            <img src="<?= asset('assets/img/icons/mail-solid.svg') ?>" alt="Icono" title="Sobre">
                             <span>wanderway@info.eus</span>
                         </a>
                         </li>
                         <li>
                         <a href="https://wa.me/628749350" target="_blank">
-                            <img src="<?= asset('assets/img/icons/wa.svg') ?>" alt="" title="">
+                            <img src="<?= asset('assets/img/icons/wa.svg') ?>" alt="Icono" title="Whatsup">
                             <span>628 749 350</span>
                         </a>
                         </li>
                         <li>
                         <a href="https://maps.app.goo.gl/Kh7rZM3WF1chSZSj7" target="_blank">
-                            <img src="<?= asset('assets/img/icons/map-pin-solid.svg') ?>" alt="" title="">
+                            <img src="<?= asset('assets/img/icons/map-pin-solid.svg') ?>" alt="Icono" title="Ubicacion">
                             <span>C/ Fuenterrabia 2, 20005 Donostia / San Sebastián, Gipuzkoa</span>
                         </a>
                         </li>

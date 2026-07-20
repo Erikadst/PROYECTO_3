@@ -54,7 +54,7 @@ return [
         ],
         'eu' => [
             '/eu' => [
-                'view' => 'inicio.php',
+                'view' => 'hasiera.php',
                 'resources' => 'src/assets/js/inicio.js',
             ],
             '/eu/helmugak' => [
@@ -62,11 +62,11 @@ return [
                 'resources' => 'src/assets/js/contacto.js',
             ],
             '/es/helmugak/europa' => [
-                'view' => 'destino1.php',
+                'view' => 'helmuga1.php',
                 'resources' => 'src/assets/js/destino1.js',
             ],
             '/es/helmugak/amerika' => [
-                'view' => 'destino2.php',
+                'view' => 'helmuga2.php',
                 'resources' => 'src/assets/js/destino2.js',
             ],
             '/eu/gure-taldea' => [
