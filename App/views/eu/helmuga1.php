@@ -3,22 +3,21 @@
   <head>
     <meta charset="UTF-8">
     <link rel="icon" type="image/svg+xml" href="<?= asset('/public/assets/img/icons/W.svg') ?>">
-    <link rel="canonical" href="<?= url('/destino1') ?>">
+    <link rel="canonical" href="<?= url('/helmugak/europa') ?>">
     <title>WanderWay - Europa</title>
-    <meta name="description" content="Descubre los mejores destinos de Europa con WanderWay. Explora Laponia, Dolomitas y Santorini y encuentra el viaje perfecto para ti.">
+    <meta name="description" content="Ezagutu WanderWay-rekin Europako helmugarik onenak. Arakatu Laponia, Dolomitak eta Santorini, eta aurkitu zuretzat egokiena den bidaia.">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g==" crossorigin="anonymous" referrerpolicy="no-referrer">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <?= vite_tags($route['resources'] ?? null) ?>
   </head>
   <body>
-    <?php require app_path('includes/es/nav.php'); ?>
+    <?php require app_path('includes/eu/nav.php'); ?>
 
     <header class="header01">
-      <img class="header01__media" src="<?= asset('App/app/img/europpa.avif') ?>" alt="Monte Saint Michelle" title="Saint Michelle">
+      <img class="header01__media" src="<?= asset('App/app/img/europpa.avif') ?>" alt="Saint Michel mendia" title="Saint Michelle">
       <div class="header01__content">
         <h1>EUROPA</h1>
-        <p class="header01__text">Ciudades, playas, montañas, pueblos con encanto y rincones únicos. Encuentra inspiración para planificar una experiencia inolvidable.</p>
-        <a href="#showroom-recursos" class="boton" title="Enlace a los destinos">Explorar</a>
+        <p class="header01__text">Aurkitu inspirazioa esperientzia ahaztezin bat antolatzeko.</p>
       </div>
     </header>
 
@@ -33,25 +32,25 @@
               <!-- hijo 1 -->
               <div>
                   <h3>Laponia</h3>
-                  <p>Vive la magia del Círculo Polar Ártico entre bosques nevados, auroras boreales y pueblos llenos de encanto. Un destino perfecto para quienes buscan naturaleza, tranquilidad y experiencias inolvidables.</p>
+                  <p>Bizi Ipar Zirkulu Artikoko magia elurrez estalitako basoen, Iparraldeko argien eta xarma berezia duten herrien artean. Natura, lasaitasuna eta esperientzia ahaztezinak bilatzen dituztenentzako helmuga ezin hobea.</p>
                   <span></span>
                   <div class="cards">
                       <div class="card">
-                          <img src="<?= asset('App/app/img/cabaña (1).avif') ?>" alt="Cabaña nevada" title="Cabaña nevada">
-                          <h4>Alojamientos únicos</h4>
-                          <p>Hospédate en cabañas de madera o iglús de cristal para disfrutar de un entorno incomparable.</p>
+                          <img src="<?= asset('App/app/img/cabaña (1).avif') ?>" alt="Elurrez estalitako etxola" title="Elurrez estalitako etxola">
+                          <h4>Ostatu paregabeak</h4>
+                          <p>Gozatu paregabeko inguruneaz, zurezko etxoletan edo kristalezko igluetan lo eginez.</p>
                       </div>
                       <div class="card">
-                          <img src="<?= asset('App/app/img/trineo (1).avif') ?>" alt="Perros con trineo" title="Perros con trineo">
-                          <h4>Experiencias inolvidables</h4>
-                          <p>Paseos en trineo, safaris con renos y la posibilidad de contemplar las auroras boreales.</p>
+                          <img src="<?= asset('App/app/img/trineo (1).avif') ?>" alt="Trineoetako txakurrak" title="Perros con trineo">
+                          <h4>Experientzia ahaztezinak</h4>
+                          <p>Lera-ibilaldiak, elur-oreinen safariak eta Iparraldeko argiak ikusteko aukera.</p>
                       </div>
                   </div>
-                  <a href="/es/contacto" class="boton" title="Enlace a Contacto">Quiero este viaje</a>
+                  <a href="/eu/kontaktua" class="boton" title="Kontaktuetara esteka">Bidaia hau nahi dut</a>
               </div>
               <!-- hijo 2 -->
               <div>
-                  <img src="<?= asset('App/app/img/laponia1.avif') ?>" alt="Persona en un bosque y en el cielo aurora boreas" title="Boque y aurora">
+                  <img src="<?= asset('App/app/img/laponia1.avif') ?>" alt="Iparraldeko argiak dituen basoan dagoen pertsona" title="Basoa eta iparraldeko argiak">
               </div>
           </article>
       </section>
@@ -64,26 +63,26 @@
         <article>
             <!-- hijo 1 -->
             <div>
-              <h3>Dolomitas</h3>
-              <p>Descubre uno de los paisajes montañosos más espectaculares de Europa. Los Dolomitas ofrecen rutas de senderismo, lagos de aguas cristalinas y pueblos alpinos con un encanto único.</p>
+              <h3>Dolomitak</h3>
+              <p>Ezagutu Europako mendi-paisaia ikusgarrienetako bat. Dolomitek mendi-ibilbideak, ur gardeneko aintzirak eta xarma berezia duten Alpeetako herriak eskaintzen dituzte.</p>
               <span></span>
               <div class="cards">
                   <div class="card">
-                    <img src="<?= asset('App/app/img/senderismo (1).avif') ?>" alt="Personas haciendo senderismo" title="Dolomitas">
-                    <h4>Naturaleza en estado puro</h4>
-                    <p>Recorre senderos rodeados de montañas, bosques y miradores impresionantes.</p>
+                    <img src="<?= asset('App/app/img/senderismo (1).avif') ?>" alt="Mendian ibiltzen diren pertsonak" title="Dolomitak">
+                    <h4>Natura bere egoerarik garbienean</h4>
+                    <p>Ibil zaitez mendiz, basoz eta begiratoki ikusgarriz inguratutako bidezidorretan.</p>
                   </div>
                   <div class="card">
-                    <img src="<?= asset('App/app/img/raquetas (1).avif') ?>" alt="Personas andado con raquetas de nieve" title="Senderismo en Dolomitas">
-                    <h4>Aventura todo el año</h4>
-                    <p>Senderismo en verano, esquí en invierno y actividades para todos los niveles.</p>
+                    <img src="<?= asset('App/app/img/raquetas (1).avif') ?>" alt="Elurretako erraketekin ibiltzen diren pertsonak" title="mendi ibilaldiak Dolomitetan">
+                    <h4>Abentura urte osoan</h4>
+                    <p>Udan mendi-ibilaldiak, neguan eskia eta maila guztietarako jarduerak.</p>
                   </div>
               </div>
-              <a href="/es/contacto" class="boton" title="Enlace a Contacto">Quiero este viaje</a>
+              <a href="/eu/kontaktua" class="boton" title="Kontaktuerata esteka">Bidaia hau nahi dut</a>
             </div>
             <!-- hijo 2 -->
             <div>
-                <img src="<?= asset('App/app/img/dolomitas1.avif') ?>" alt="Lago con cabaña y montañas" title="Dolomitas">
+                <img src="<?= asset('App/app/img/dolomitas1.avif') ?>" alt="Aintzira, etxola eta mendiak" title="Dolomitak">
             </div>
         </article>
       </section>
@@ -91,27 +90,27 @@
       <section class="sect01">
         <div class="h2Especial">
           <span></span>
-          <h2>Grecia</h2>
+          <h2>Grezia</h2>
         </div>
         <article>
             <!-- hijo 1 -->
             <div>
               <h3>Santorini</h3>
-              <p>Disfruta de una de las islas más icónicas del Mediterráneo, famosa por sus casas blancas, iglesias de cúpulas azules y atardeceres inolvidables frente al mar Egeo.</p>
+              <p>Gozatu Mediterraneoko uharte ezagunenetako batez, bere etxe zuriak, kupula urdineko elizak eta Egeo itsasoaren aurrean ikus daitezkeen ilunabar ahaztezinengatik ospetsua.</p>
               <span></span>
               <div class="cards">
                   <div class="card">
-                    <img src="<?= asset('App/app/img/atardecer (1).avif') ?>" alt="Atardecer con casas y mar en Santorini">
-                    <h4>Atardeceres únicos</h4>
-                    <p>Contempla algunas de las puestas de sol más famosas del mundo.</p>
+                    <img src="<?= asset('App/app/img/atardecer (1).avif') ?>" alt="Santoriniko ilunabarra, etxeak eta itsasoa">
+                    <h4>Ilunabar paregabeak</h4>
+                    <p>Munduko ilunabar ospetsuenetako batzuk ikusi.</p>
                   </div>
                   <div class="card">
-                    <img src="<?= asset('App/app/img/gastronomia (1).avif') ?>" alt="Plato con comida hechando aceite" title="Santorini">
-                    <h4>Gastronomía mediterránea</h4>
-                    <p>Saborea la cocina griega mientras disfrutas de vistas espectaculares al mar.</p>
+                    <img src="<?= asset('App/app/img/gastronomia (1).avif') ?>" alt="Janaria duen platera, olioa botatzen" title="Santorini">
+                    <h4>Mediterraneoko gastronomia</h4>
+                    <p>Dastatu Greziako sukaldaritza, itsasoaren ikuspegi ikusgarriez gozatzen duzun bitartean.</p>
                   </div>
               </div>
-              <a href="/es/contacto" class="boton" title="Enlace a Contacto">Quiero este viaje</a>
+              <a href="/eu/kontaktua" class="boton" title="Kontaktuerata esteka">Bidaia hau nahi dut</a>
               </div>
               <!-- hijo 2 -->
               <div>
@@ -123,6 +122,6 @@
     </main>
 
 
-    <?php require app_path('includes/es/footer.php'); ?>
+    <?php require app_path('includes/eu/footer.php'); ?>
 </body>
 </html>

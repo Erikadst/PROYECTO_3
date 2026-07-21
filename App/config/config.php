@@ -59,13 +59,13 @@ return [
             ],
             '/eu/helmugak' => [
                 'view' => 'helmugak.php',
-                'resources' => 'src/assets/js/contacto.js',
+                'resources' => 'src/assets/js/destinos.js',
             ],
-            '/es/helmugak/europa' => [
+            '/eu/helmugak/europa' => [
                 'view' => 'helmuga1.php',
                 'resources' => 'src/assets/js/destino1.js',
             ],
-            '/es/helmugak/amerika' => [
+            '/eu/helmugak/amerika' => [
                 'view' => 'helmuga2.php',
                 'resources' => 'src/assets/js/destino2.js',
             ],
@@ -75,7 +75,7 @@ return [
             ],
             '/eu/kontaktua' => [
                 'view' => 'kontaktua.php',
-                'resources' => 'src/assets/js/producto.js',
+                'resources' => 'src/assets/js/contacto.js',
             ],
             '/eu/lege-oharra' => [
                 'view' => 'legal.php',

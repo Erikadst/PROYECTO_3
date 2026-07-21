@@ -17,8 +17,7 @@
       <img class="header01__media" src="<?= asset('App/app/img/europpa.avif') ?>" alt="Monte Saint Michelle" title="Saint Michelle">
       <div class="header01__content">
         <h1>EUROPA</h1>
-        <p class="header01__text">Ciudades, playas, montañas, pueblos con encanto y rincones únicos. Encuentra inspiración para planificar una experiencia inolvidable.</p>
-        <a href="#showroom-recursos" class="boton" title="Enlace a los destinos">Explorar</a>
+        <p class="header01__text">Encuentra inspiración para planificar una experiencia inolvidable.</p>
       </div>
     </header>
 

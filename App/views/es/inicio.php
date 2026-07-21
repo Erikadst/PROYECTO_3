@@ -18,7 +18,7 @@
       <div class="header01__content">
         <h1>WanderWay</h1>
         <p class="header01__text">Tu próxima aventura comienza aquí.</p>
-        <a href="#showroom-recursos" class="boton" title="Enlace a la página de destinos">Ver destinos </a>
+        <a href="/es/destinos" class="boton" title="Enlace a la página de destinos">Ver destinos </a>
       </div>
     </header>
 

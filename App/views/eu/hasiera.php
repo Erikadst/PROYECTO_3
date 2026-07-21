@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="<?= e($lang ?? env('LANG_DEFAULT', 'eu')) ?>">
+<html lang="<?= e($lang ?? env('LANG_DEFAULT', 'es')) ?>">
   <head>
     <meta charset="UTF-8">
     <link rel="icon" type="image/svg+xml" href="<?= asset('/public/assets/img/icons/W.svg') ?>">
     <link rel="canonical" href="<?= url('/') ?>">
     <title>WanderWay</title>
-    <meta name="description" content="Agencia de viajes WanderWay. Especialistas en viajes personalizados, vacaciones y escapadas. Las mejores ofertas para viajar desde España.">
+    <meta name="description" content="WanderWay bidaia-agentzia. Neurrira egindako bidaietan, oporretan eta ihesaldietan adituak. Espainiatik bidaiatzeko eskaintzarik onenak.">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <?= vite_tags($route['resources'] ?? null) ?>
   </head>
@@ -14,11 +14,11 @@
     <?php require app_path('includes/eu/nav.php'); ?>
 
     <header class="header01">
-      <img class="header01__media" src="<?= asset('App/app/img/hero1b.avif') ?>" alt="Palmeras" title="Dos palmeras">
+      <img class="header01__media" src="<?= asset('App/app/img/hero1b.avif') ?>" alt="Palmerak" title="Bi palmera">
       <div class="header01__content">
         <h1>WanderWay</h1>
-        <p class="header01__text">Tu próxima aventura comienza aquí.</p>
-        <a href="#showroom-recursos" class="boton" title="Enlace a la página de destinos">Ver destinos </a>
+        <p class="header01__text">Zure hurrengo abentura hemen hasten da.</p>
+        <a href="/eu/helmugak" class="boton" title="Helmugetara esteka">Helmugak ikusi</a>
       </div>
     </header>
 
@@ -26,14 +26,14 @@
 
         <section>
           <article class="art05">
-              <h2>Viajes diseñados para ti</h2>
-              <p>En WanderWay creemos que cada viaje debe ser tan único como quien lo vive asdgd dhasdhdafh sgasgsg.</p>
-              <p>Diseñamos experiencias personalizadas para que solo tengas que preocuparte de disfrutar, mientras nosotros nos encargamos de cada detalle, desde la planificación hasta el regreso a casa.</p>
+                <h2>Zuretzat diseinatutako bidaiak</h2>
+                <p>WanderWay-n uste dugu bidaia bakoitzak hura bizi duen pertsona bezain berezia izan behar duela.</p>
+                <p>Esperientzia pertsonalizatuak diseinatzen ditugu, zuk gozatzen bakarrik arduratu zaitezen. Guk xehetasun guztiak zaintzen ditugu, plangintzatik hasi eta etxera itzuli arte.</p>
           </article>            
         </section>
 
         <section id="showroom-recursos">
-            <h2 class="moduloNikoH2">DESCUBRE NUESTROS DESTINOS</h2>
+            <h2 class="moduloNikoH2">GURE HELMUGAK EZAGUTU</h2>
         </section>
 
         <section>
@@ -42,93 +42,93 @@
             <article class="art16">
                 <div>
                     <h3>Europa</h3>
-                    <p>Recorre ciudades con siglos de historia, pueblos con encanto y algunos de los paisajes más espectaculares del mundo. Desde montañas nevadas hasta islas bañadas por el Mediterráneo, Europa ofrece experiencias para todos los viajeros.</p>
-                    <a href="/es/destinos/europa" class="boton" title="Enlace a destinos Europa">Explora Europa</a>
+                    <p>Ezagutu mendeetako historia duten hiriak, xarma berezia duten herriak eta munduko paisaia ikusgarrienetako batzuk. Elurrez estalitako mendietatik Mediterraneoak bustitako uharteetaraino, Europak esperientziak eskaintzen dizkie bidaiari mota guztiei.</p>
+                    <a href="/eu/helmugak/europa" class="boton" title="Europako helmugetara esteka">Europa ezagutu</a>
                 </div>
                 <div>
-                    <img src="<?= asset('App/app/img/europpa.avif') ?>" alt="Monte Saint Michele" title="Monte">
+                    <img src="<?= asset('App/app/img/europpa.avif') ?>" alt="Saint Michel Mendia"  title="Mendia">
                 </div>
             </article>
 
             <article class="art16 invert">
                 <div>
-                    <h3>América</h3>
-                    <p>Vive la inmensidad de la naturaleza y la riqueza cultural de un continente lleno de contrastes. Glaciares, selvas, montañas y ciudades vibrantes te esperan en cada rincón.</p>
-                    <a href="/es/destinos/america" class="boton" title="Enlace a destinos América">Explora América</a>
+                    <h3>Amerika</h3>
+                    <p>Bizi naturaren handitasuna eta kontrastez beteriko kontinente baten kultura-aberastasuna. Glaziarrak, oihanak, mendiak eta hiri biziak zure zain daude bazter guztietan.</p>
+                    <a href="/eu/helmugak/amerika" class="boton" title="Amerikako helmugetara esteka">Amerika ezagutu</a>
                 </div>
                 <div>
-                    <img src="<?= asset('App/app/img/americab.avif') ?>" alt="Cataratas Victoria" title="Cataratas">
+                    <img src="<?= asset('App/app/img/americab.avif') ?>" alt="Victoria Ur-jauzia" title="Ur-jauzia">
                 </div>
             </article>
 
             <article class="art16">
                 <div>
                     <h3>Asia</h3>
-                    <p>Descubre templos milenarios, paisajes únicos y tradiciones fascinantes. Un continente donde la cultura, la gastronomía y la aventura se unen para crear viajes inolvidables.</p>
-                    <a href="/es/destinos" class="boton" title="Enlace a destinos Asia">Explora Asia</a>
+                    <p>Ezagutu milaka urteko tenpluak, paisaia paregabeak eta tradizio liluragarriak. Kultura, gastronomia eta abentura bat egiten duten kontinentea da, ahaztezinak izango diren bidaiak sortzeko.</p>
+                    <a href="/es/destinos" class="boton" title="Asiako helmugetara esteka">Asia ezagutu</a>
                 </div>
             <div>
-                <img src="<?= asset('App/app/img/asia.avif') ?>" alt="Templo asiatico blanco" title="Templo">
+                <img src="<?= asset('App/app/img/asia.avif') ?>" alt="Asiako templu txuria" title="Templua">
             </div>
             
             </article>
 
             <article class="art16 invert">
                 <div>
-                    <h3>África</h3>
-                    <p>Sumérgete en la magia de la naturaleza salvaje, los desiertos infinitos y una diversidad cultural incomparable. África ofrece aventuras que dejan huella para siempre.</p>
-                    <a href="/es/destinos" class="boton" title="Enlace a destinos África">Explora África</a>
+                    <h3>Afrika</h3>
+                    <p>Murgildu natura basatiaren magian, amaierarik gabeko basamortuetan eta parekorik gabeko kultura-aniztasunean. Afrikak betiko aztarna uzten duten abenturak eskaintzen ditu.</p>
+                    <a href="/eu/helmugak" class="boton" title="Afrikako helmugetara esteka">Afrika ezagutu</a>
                 </div>
                 <div>
-                <img src="<?= asset('App/app/img/africa.avif') ?>" alt="Playa de África" title="Playa">
+                <img src="<?= asset('App/app/img/africa.avif') ?>" alt="Afrikako hondartza" title="Hondartza">
             </div>
             </article>
 
             <article class="art16">
                 <div>
-                    <h3>Pacífico</h3>
-                    <p>Islas de aguas cristalinas, volcanes, arrecifes de coral y una naturaleza extraordinaria hacen del Pacífico el destino ideal para quienes buscan desconectar y vivir experiencias únicas.</p>
-                    <a href="/es/destinos" class="boton" title="Enlace a destinos Pacífico">Explora el Pacífico</a>
+                    <h3>Pazifikoa</h3>
+                    <p>Ur gardeneko uharteek, sumendiek, koralezko arrezifeek eta natura apartak Pazifikoa helmuga ezin hobea bihurtzen dute atseden hartu eta esperientzia paregabeak bizi nahi dituztenentzat.</p>
+                    <a href="/eu/helmugak" class="boton" title="Pazifikoko helmugetara esteka">Pazifikoa ezagutu</a>
                 </div>
                 <div>
-                    <img src="<?= asset('App/app/img/pacifico.avif') ?>" alt="Sidney" title="Ciudad">
+                    <img src="<?= asset('App/app/img/pacifico.avif') ?>" alt="Sidney" title="Hiria">
                 </div>     
             </article>
         </section>
         
         <section>
-            <h2>¿Necesitas inspiración?</h2>
+            <h2>Inspirazioa behar duzu?</h2>
             <article class="art11">
                 <div>
-                    <img src="<?= asset('App/app/img/aurora_grid.avif') ?>" alt="Aurora boreal de Laponia">
+                    <img src="<?= asset('App/app/img/aurora_grid.avif') ?>" alt="Laponiako Iparraldeko argiak" title="Iparraldeko argiak">
                 </div>
 
                 <div>
-                    <img src="<?= asset('App/app/img/brazil_grid.avif') ?>" alt="Playa de Brasil">
+                    <img src="<?= asset('App/app/img/brazil_grid.avif') ?>" alt="Brasileko hondartza" title="Hondartza">
                 </div>
 
                 <div>
-                    <img src="<?= asset('App/app/img/canada_grid.avif') ?>" alt="Lago de Canada con montañas al fondo">
+                    <img src="<?= asset('App/app/img/canada_grid.avif') ?>" alt="Mendiz inguratutako Kanadako aintzira" title="Aintzira">
                 </div>
 
                 <div>
-                    <img src="<?= asset('App/app/img/italia_grid.avif') ?>" alt="El Coliseo">
+                    <img src="<?= asset('App/app/img/italia_grid.avif') ?>" alt="Koliseoa" title="Koliseoa">
+                </div> 
+
+                <div>
+                    <img src="<?= asset('App/app/img/italia_grid1.avif') ?>" alt="Itsaslabarrean dagoen hiria" title="Italia">
                 </div>
 
                 <div>
-                    <img src="<?= asset('App/app/img/italia_grid1.avif') ?>" alt="Ciudad de Italia en acantilado">
+                    <img src="<?= asset('App/app/img/sanfrancisco_grid.avif') ?>" alt="Lainoz inguratutako San Frantziskoko zubia" title="Zubia">
                 </div>
 
                 <div>
-                    <img src="<?= asset('App/app/img/sanfrancisco_grid.avif') ?>" alt="Puente San Francisco con nubes">
+                    <img src="<?= asset('App/app/img/shangai_grid.avif') ?>" alt="Shangaiko hiria" title="Hiria">
                 </div>
 
                 <div>
-                    <img src="<?= asset('App/app/img/shangai_grid.avif') ?>" alt="Ciudad de Shangai">
-                </div>
-
-                <div>
-                    <img src="<?= asset('App/app/img/slovenia_grid.avif') ?>" alt="Lago de Eslovenia con isla en el medio">
+                    <img src="<?= asset('App/app/img/slovenia_grid.avif') ?>" alt="Erdian uharte bat duen Esloveniako aintzira" title="Aintzira">
                 </div>
             </article>
         </section>
@@ -138,20 +138,20 @@
             <article>
                 <div class="modulePersonal01">
                     <div>
-                        <h4 data-lang>Viajes Personalizados</h4>
-                        <img src="<?= asset('assets/img/icons/pen-to-square-regular-full.svg') ?>" alt="Icono" title="Hoja con lapiz">
+                        <h4 data-lang>Bidaia pertsonalizatuak</h4>
+                        <img src="<?= asset('assets/img/icons/pen-to-square-regular-full.svg') ?>" alt="Ikonoa" title="Orria eta arkatza">
                     </div>
                     <div>
-                        <h4>Mejor precio garantizado</h4>
-                        <img src="<?= asset('assets/img/icons/euro-sign-solid-full.svg') ?>" alt="Icono" title="Simbolo euro">
+                        <h4>Preziorik onena</h4>
+                        <img src="<?= asset('assets/img/icons/euro-sign-solid-full.svg') ?>" alt="Ikonoa" title="Euroaren sinboloa">
                     </div>
                     <div>
-                        <h4>Viaja con tranquilidad</h4>
-                        <img src="<?= asset('assets/img/icons/shield-solid-full.svg') ?>" alt="Icono" title="Escudo">
+                        <h4>Lasaitasunez bidaiatu</h4>
+                        <img src="<?= asset('assets/img/icons/shield-solid-full.svg') ?>" alt="Ikonoa" title="Armarria">
                     </div>
                     <div>
-                        <h4>Más de 40 destinos</h4>
-                        <img src="<?= asset('assets/img/icons/earth-europe-solid-full.svg') ?>" alt="Icono" title="Mundo">
+                        <h4>40 helmuga baino gehiago</h4>
+                        <img src="<?= asset('assets/img/icons/earth-europe-solid-full.svg') ?>" alt="Ikonoa" title="Mundua">
                     </div>
                 </div>
             </article>
@@ -161,9 +161,9 @@
         <!-- PORQUE ELEJIRNOS -->
             <article class="art06">
               <div>
-                  <h3>Preparamos tu viaje</h3>
-                  <p>Cuéntanos cómo imaginas tu próxima aventura y nosotros nos encargaremos del resto. Diseñamos itinerarios personalizados, seleccionamos los mejores alojamientos y organizamos cada detalle para que disfrutes de un viaje adaptado a tus gustos, necesidades y presupuesto.</p>
-                  <a href="/es/contacto" title="Enlace a Contacto" class="boton">Hablemos de tu viaje</a>
+                  <h3>Zure bidaia prestatzen dugu</h3>
+                  <p>Kontaiguzu nolakoa izatea nahi duzun zure hurrengo abentura, eta gainerako guztiaz gu arduratuko gara. Zuretzat neurrira egindako ibilbideak diseinatzen ditugu, ostatu onenak aukeratzen ditugu eta xehetasun guztiak antolatzen ditugu, zure gustu, behar eta aurrekontura egokitutako bidaiaz gozatu dezazun.</p>
+                  <a href="/eu/kontaktua" title="Esteka Kontaktuetara" class="boton">Hitzegin dezagun</a>
               </div>     
             </article>
         </section>

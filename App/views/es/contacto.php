@@ -73,8 +73,8 @@
                     <!-- MODAL QUE SALE CUANDO SE ENVÍA EL FORM CON ÉXITO -->
                     <div id="modal_envio">
                         <!-- nuestro modal con html y css -->
-                        <h3 id="h3_modal_envio">Matrix ipsum modal</h3>
-                        <p id="p_modal_envio">Matrix ipsum dolor sit amet, consectetur adipisicing elit. Neo eligendi veritatis codicem et simulacrum.</p>
+                        <h3 id="h3_modal_envio">Mensaje enviado</h3>
+                        <p id="p_modal_envio">Gracias por ponerte en contacto con nosotros. Hemos recibido tu mensaje correctamente y te responderemos lo antes posible.</p>
                         <div class="boton" id="boton_modal_envio">Escribir otra consulta</div>
                     </div>
 
@@ -186,21 +186,16 @@
                     <div class="contenedor-info">
                     <ul>
                         <li>
-                        <a href="tel:+34943123123" target="_blank">
-                            <img src="<?= asset('assets/img/icons/tel.svg') ?>" alt="Icono" title="Teléfono">
-                            <span>943 123 123</span>
-                        </a>
-                        </li>
                         <li>
                         <a href="mailto:aranaz@webda.eus" target="_blank">
                             <img src="<?= asset('assets/img/icons/mail-solid.svg') ?>" alt="Icono" title="Sobre">
-                            <span>wanderway@info.eus</span>
+                            <span>erikadsan@gmail.com</span>
                         </a>
                         </li>
                         <li>
                         <a href="https://wa.me/628749350" target="_blank">
                             <img src="<?= asset('assets/img/icons/wa.svg') ?>" alt="Icono" title="Whatsup">
-                            <span>628 749 350</span>
+                            <span>637 19 23 04 </span>
                         </a>
                         </li>
                         <li>

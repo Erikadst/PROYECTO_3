@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="<?= e($lang ?? env('LANG_DEFAULT', 'eu')) ?>">
+<html lang="<?= e($lang ?? env('LANG_DEFAULT', 'es')) ?>">
   <head>
     <meta charset="UTF-8">
     <link rel="icon" type="image/svg+xml" href="<?= asset('/public/assets/img/icons/W.svg')?>">
     <link rel="canonical" href="<?= url('/helmugak') ?>">
     <title>WanderWay - Helmugak</title>
-    <meta name="description" content="Descubre los mejores destinos de viaje con guías, recomendaciones y consejos. Encuentra inspiración para planificar tus próximas vacaciones y escapadas.">
+    <meta name="description" content="Ezagutu bidaia-helmugarik onenak gida, gomendio eta aholkuekin. Aurkitu inspirazioa zure hurrengo oporrak eta ihesaldiak antolatzeko.">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g==" crossorigin="anonymous" referrerpolicy="no-referrer">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <?= vite_tags($route['resources'] ?? null) ?>
@@ -14,10 +14,10 @@
     <?php require app_path('includes/eu/nav.php'); ?>
 
     <header class="header01">
-      <img class="header01__media" src="<?= asset('App/app/img/destinos.avif') ?>" alt="Paisaje con montañas y globos aeroestaticos" title="Capadocia">
+      <img class="header01__media" src="<?= asset('App/app/img/destinos.avif') ?>" alt="Mendiak eta globo aerostatikoak dituen paisaia" title="Capadocia">
       <div class="header01__content">
-        <h1>Descubre destinos únicos</h1>
-        <p class="header01__text">Ciudades, playas, montañas, pueblos con encanto y rincones únicos. Encuentra inspiración para planificar una experiencia inolvidable.</p>
+        <h1>Ezagutu helmuga paregabeak</h1>
+        <p class="header01__text">Hiriak, hondartzak, mendiak, xarma berezia duten herriak eta txoko paregabeak. Aurkitu inspirazioa esperientzia ahaztezin bat antolatzeko.</p>
       </div>
     </header>
 
@@ -27,21 +27,21 @@
         <article class="art02-bis">
             <div class="textos">
                 <h2>Europa</h2>
-                <p>Europa combina historia, cultura y naturaleza en un mismo continente. Pasea por ciudades llenas de patrimonio, descubre pueblos con encanto, recorre impresionantes cordilleras y relájate en costas bañadas por el Mediterráneo. Un destino perfecto para quienes buscan una mezcla de aventura, gastronomía y tradición.</p>
-                <a href="/es/destinos/europa" class="boton" title="Enlace a destinos Europa">Destinos Europa</a>
+                <p>Europak historia, kultura eta natura uztartzen ditu kontinente berean. Ondarez betetako hirietan paseatu, xarma berezia duten herriak ezagutu, mendikate ikusgarriak zeharkatu eta Mediterraneoak bustitako kostaldeetan atseden hartu. Abentura, gastronomia eta tradizioa uztartu nahi dituztenentzako helmuga ezin hobea.</p>
+                <a href="/eu/helmugak/europa" class="boton" title="Europako helmugetara estekara">Europa</a>
             </div>
 
             <div class="imagenes">
-                <a href="<?= route_url('/es/destinos/europa') ?>" title="Enlace a Europa">
-                    <img src="<?= asset('App/app/img/laponiab.avif') ?>" alt="Cabaña con nieve" title="Laponia">
+                <a href="<?= route_url('/eu/helmugak/europa') ?>" title="Europara esteka">
+                    <img src="<?= asset('App/app/img/laponiab.avif') ?>" alt="Elurrez estalitako txabola" title="Laponia">
                     <h3>Laponia</h3>
                 </a>
-                <a href="<?= route_url('/es/destinos/europa') ?>" title="Enlace a Europa">
-                    <img src="<?= asset('App/app/img/dolomitasa.avif') ?>" alt="Montes" title="Dolomitas">
-                    <h3>Dolomitas</h3>
+                <a href="<?= route_url('/eu/helmugak/europa') ?>" title="Europara esteka">
+                    <img src="<?= asset('App/app/img/dolomitasa.avif') ?>" alt="Mendiak" title="Dolomitak">
+                    <h3>Dolomitak</h3>
                 </a>
-                <a href="<?= route_url('/es/destinos/europa') ?>" title="Enlace a Europa">
-                    <img src="<?= asset('App/app/img/santorini.avif') ?>" alt="Casa blanca con ventanas azules" title="Santorini">
+                <a href="<?= route_url('/eu/helmugak/europa') ?>" title="Europara esteka">
+                    <img src="<?= asset('App/app/img/santorini.avif') ?>" alt="Etxe txuria lehio urdinekin" title="Santorini">
                     <h3>Santorini</h3>
                 </a>
             </div>
@@ -49,22 +49,22 @@
 
         <article class="art02-bis">
           <div class="textos">
-              <h2>América</h2>
-              <p>Desde glaciares y montañas hasta selvas tropicales y antiguas civilizaciones, América ofrece una increíble diversidad de paisajes y experiencias. Es el continente ideal para quienes desean combinar naturaleza, cultura y aventura en un mismo viaje.</p>
-              <a href="/es/destinos/america" class="boton" title="Enlace a destinos América">Destinos América</a>
+              <h2>Amerika</h2>
+              <p>Glaziarretatik eta mendietatik oihan tropikaletara eta antzinako zibilizazioetaraino, Amerikak paisaia eta esperientzia aniztasun ikaragarria eskaintzen du. Natura, kultura eta abentura bidaia berean uztartu nahi dituztenentzako kontinente ezin hobea da.</p>
+              <a href="/eu/helmugak/amerika" class="boton" title="Amerikara esteka">Amerika</a>
           </div>
 
           <div class="imagenes">
-              <a href="<?= route_url('/es/destinos/america') ?>" title="Enlace a América">
-                  <img src="<?= asset('App/app/img/patagonia.avif') ?>" alt="Montes" title="Patagonia">
+              <a href="<?= route_url('/eu/helmugak/amerika') ?>" title="Amerikara esteka">
+                  <img src="<?= asset('App/app/img/patagonia.avif') ?>" alt="Mendiak" title="Patagonia">
                   <h3>Patagonia</h3>
               </a>
-              <a href="<?= route_url('/es/destinos/america') ?>" title="Enlace a América">
-                  <img src="<?= asset('App/app/img/machupicchu.avif') ?>" alt="Montaña con ciudad antigua" title="Machu Picchu">
+              <a href="<?= route_url('/eu/helmugak/amerika') ?>" title="Amerikara esteka">
+                  <img src="<?= asset('App/app/img/machupicchu.avif') ?>" alt="Aintzinako hiria mendiaren magalean" title="Machu Picchu">
                   <h3>Machu Picchu</h3>
               </a>
-              <a href="<?= route_url('/es/destinos/america') ?>" title="Enlace a América">
-                  <img src="<?= asset('App/app/img/alaska.avif') ?>" alt="Lago con dos personas y al fondo montañas" title="Alaska">
+              <a href="<?= route_url('/eu/helmugak/amerika') ?>" title="Amerikara esteka">
+                  <img src="<?= asset('App/app/img/alaska.avif') ?>" alt="Bi pertsona dituen aintzira, atzealdean mendiak dituela" title="Alaska">
                   <h3>Alaska</h3>
               </a>
           </div>
@@ -73,21 +73,21 @@
         <article class="art02-bis">
           <div class="textos">
               <h2>Asia</h2>
-              <p>Asia sorprende por su riqueza cultural, sus paisajes únicos y sus tradiciones milenarias. Templos, desiertos, montañas y ciudades llenas de vida convierten este continente en un destino fascinante para cualquier tipo de viajero.</p>
-              <a href="/es/destinos" class="boton" title="Enlace a Asia">Destinos Asia</a>
+              <p>Asiak harritu egiten du bere kultura aberastasunagatik, paisaia paregabeengatik eta milaka urteko tradizioengatik. Tenpluek, basamortuek, mendiek eta bizitzaz beteriko hiriek kontinente hau edozein bidaiarirentzako helmuga liluragarri bihurtzen dute.</p>
+              <a href="/eu/helmugak" class="boton" title="Asiara esteka">Asia</a>
           </div>
 
           <div class="imagenes">
-              <a href="<?= route_url('/es/destinos') ?>" title="Enlace a Asia">
-                  <img src="<?= asset('App/app/img/maldicas.avif') ?>" alt="Cabaña encima del mar" title="Maldivas">
-                  <h3>Maldivas</h3>
+              <a href="<?= route_url('/eu/helmugak') ?>" title="Asiara esteka">
+                  <img src="<?= asset('App/app/img/maldicas.avif') ?>" alt="Itsasoaren gainean dagoen etxola" title="Maldibak">
+                  <h3>Maldibak</h3>
               </a>
-              <a href="<?= route_url('/es/destinos') ?>" title="Enlace a Asia">
-                  <img src="<?= asset('App/app/img/petra.webp') ?>" alt="Templo en la roca" title="Petra">
+              <a href="<?= route_url('/eu/helmugak') ?>" title="Asiara esteka">
+                  <img src="<?= asset('App/app/img/petra.webp') ?>" alt="Harrian dagoen tenplua" title="Petra">
                   <h3>Petra</h3>
               </a>
-              <a href="<?= route_url('/es/destinos') ?>" title="Enlace a Asia">
-                  <img src="<?= asset('App/app/img/capadocia.avif') ?>" alt="Chica en cueva con casas antiguas" title="Capadocia">
+              <a href="<?= route_url('/eu/helmugak') ?>" title="Asiara esteka">
+                  <img src="<?= asset('App/app/img/capadocia.avif') ?>" alt="Kobazuloan dagoen emakume bat" title="Capadocia">
                   <h3>Capadocia</h3>
               </a>
           </div>
@@ -95,46 +95,46 @@
 
         <article class="art02-bis">
           <div class="textos">
-              <h2>África</h2>
-              <p>África es un continente lleno de contrastes, donde la naturaleza salvaje, los desiertos infinitos y las culturas ancestrales crean experiencias inolvidables. Desde safaris hasta impresionantes cascadas y montañas, cada viaje ofrece una conexión única con el entorno.</p>
-              <a href="/es/destinos" class="boton" title="Enlace a África">Destinos África</a>
+              <h2>Afrika</h2>
+              <p>Afrika kontrastez beteriko kontinentea da; natura basatiak, amaierarik gabeko basamortuek eta antzinako kulturek esperientzia ahaztezinak sortzen dituzte. Safarietatik ur-jauzi ikusgarrietara eta mendietara, bidaia bakoitzak ingurunearekin lotura paregabea eskaintzen du.</p>
+              <a href="/eu/helmugak" class="boton" title="Afrikara esteka">Afrika</a>
           </div>
 
           <div class="imagenes">
-              <a href="<?= route_url('/es/destinos') ?>" title="Enlace a África">
-                  <img src="<?= asset('App/app/img/vicotirafalls.avif') ?>" alt="Cataratas" title="Cataratas Victoria">
-                  <h3>Cataratas Victoria</h3>
+              <a href="<?= route_url('/eu/helmugak') ?>" title="Afrikara esteka">
+                  <img src="<?= asset('App/app/img/vicotirafalls.avif') ?>" alt="Ur-jauziak" title="Biktoria Ur-jauziak">
+                  <h3>Biktoria Ur-jauziak</h3>
               </a>
-              <a href="<?= route_url('/es/destinos') ?>" title="Enlace a África">
-                  <img src="<?= asset('App/app/img/sahara.avif') ?>" alt="Desierto con agua, palmeras y casas" title="Sahara">
-                  <h3>Desierto del Sahara</h3>
+              <a href="<?= route_url('/eu/helmugak') ?>" title="Afrikara esteka">
+                  <img src="<?= asset('App/app/img/sahara.avif') ?>" alt="Ura, palmondoak eta etxeak dituen basamortua" title="Sahara">
+                  <h3>Saharako basamortua</h3>
               </a>
-              <a href="<?= route_url('/es/destinos') ?>" title="Enlace a África">
-                  <img src="<?= asset('App/app/img/mt-kilimanjaro.avif') ?>" alt="Dos jirafas con montaña atras" title="Kilimanjaro">
-                  <h3>Monte Kilimajaro</h3>
+              <a href="<?= route_url('/eu/helmugak') ?>" title="Afrikara esteka">
+                  <img src="<?= asset('App/app/img/mt-kilimanjaro.avif') ?>" alt="Bi jirafa atzean mendiekin" title="Kilimanjaro">
+                  <h3>Kilimajaro Mendia</h3>
               </a>
           </div>
         </article>
 
         <article class="art02-bis">
           <div class="textos">
-              <h2>Pacífico</h2>
-              <p>El Pacífico invita a descubrir islas paradisíacas, arrecifes de coral y paisajes volcánicos de una belleza extraordinaria. Es el destino perfecto para quienes buscan desconectar, practicar actividades al aire libre o disfrutar de playas de aguas cristalinas.</p>
-              <a href="/es/destinos" class="boton" title="Enlace a Pacífico">Destinos Pacífico</a>
+              <h2>Pazifikoa</h2>
+              <p>Pazifikoak uharte paradisiakoak, koralezko arrezifeak eta edertasun apartako paisaia bolkanikoak ezagutzera gonbidatzen du. Atseden hartu, aire zabaleko jarduerak egin edo ur gardeneko hondartzez gozatu nahi dutenentzako helmuga ezin hobea da.</p>
+              <a href="/eu/helmugak" class="boton" title="Pazifikora esteka">Pazifikoa</a>
           </div>
 
           <div class="imagenes">
-              <a href="<?= route_url('/es/destinos') ?>" title="Enlace a Pacífico">
-                  <img src="<?= asset('App/app/img/nuevazelanda.avif') ?>" alt="Lago con montañas atras" title="Nueva Zelanda">
-                  <h3>Nueva Zelanda</h3>
+              <a href="<?= route_url('/eu/helmugak') ?>" title="Pazifikora esteka">
+                  <img src="<?= asset('App/app/img/nuevazelanda.avif') ?>" alt="Aintzira mendiekin atzean" title="Zelanda Berria">
+                  <h3>Zelanda Berria</h3>
               </a>
-              <a href="<?= route_url('/es/destinos') ?>" title="Enlace a Pacífico">
-                  <img src="<?= asset('App/app/img/australia.avif') ?>" alt="Dos canguros en la playa" title="Matrix ipsum">
+              <a href="<?= route_url('/eu/helmugak') ?>" title="Pazifikora asteka">
+                  <img src="<?= asset('App/app/img/australia.avif') ?>" alt="Bi kanguro hondartzan" title="Kangurua">
                   <h3>Australia</h3>
               </a>
-              <a href="<?= route_url('/es/destinos') ?>" title="Enlace a Pacífico">
-                  <img src="<?= asset('App/app/img/polinesia.avif') ?>" alt="Hamaca con cabañas y montaña al fondo" title="polinesia">
-                  <h3>Polinesia Francesa</h3>
+              <a href="<?= route_url('/eu/helmugak') ?>" title="Pazifikora esteka">
+                  <img src="<?= asset('App/app/img/polinesia.avif') ?>" alt="Hamaka bat atzean etxolak eta mediekin" title="polinesia">
+                  <h3>Polinesia Frantzesa</h3>
               </a>
           </div>
         </article>

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="<?= e($lang ?? env('LANG_DEFAULT', 'eu')) ?>">
+<html lang="<?= e($lang ?? env('LANG_DEFAULT', 'es')) ?>">
   <head>
     <meta charset="UTF-8">
     <link rel="icon" type="image/svg+xml" href="<?= asset('/public/assets/img/icons/W.svg') ?>">
@@ -16,7 +16,6 @@
     <header class="header02">
         <img class="header02__media" src="<?= asset('App/app/img/equipo.avif') ?>" alt="Basamortuko kanpin-denda baten barrutik ikusitako irudia; atzealdean, bizkarrez dagoen gizon bat." title="Desierto">
         <div class="header02__content">
-        <p class="header02__eyebrow">Gure taldea</p>
         <h1 class="header02__title">Ezagutu gaitzazu</h1>
         <p class="header02__text">Ezagutu nortzuk garen eta zergatik egiten zaigun hain atsegin pertsona bakoitzarentzat pentsatutako bidaia paregabeak sortzea.</p>
         </div>
@@ -86,6 +85,6 @@
         </section>
       
     </main>
-    <?php require app_path('includes/es/footer.php'); ?>
+    <?php require app_path('includes/eu/footer.php'); ?>
 </body>
 </html>
