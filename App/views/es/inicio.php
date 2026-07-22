@@ -2,9 +2,9 @@
 <html lang="<?= e($lang ?? env('LANG_DEFAULT', 'es')) ?>">
   <head>
     <meta charset="UTF-8">
-    <link rel="icon" type="image/svg+xml" href="<?= asset('/public/assets/img/icons/W.svg') ?>">
+    <link rel="icon" type="image/svg+xml" href="<?= asset('assets/img/icons/W.svg') ?>">
     <link rel="canonical" href="<?= url('/') ?>">
-    <title>WanderWay</title>
+    <title>WanderWay - Viajes a medida y experiencias inolvidables</title>
     <meta name="description" content="Agencia de viajes WanderWay. Especialistas en viajes personalizados, vacaciones y escapadas. Las mejores ofertas para viajar desde España.">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <?= vite_tags($route['resources'] ?? null) ?>
@@ -14,7 +14,7 @@
     <?php require app_path('includes/es/nav.php'); ?>
 
     <header class="header01">
-      <img class="header01__media" src="<?= asset('App/app/img/hero1b.avif') ?>" alt="Palmeras" title="Dos palmeras">
+      <img class="header01__media" src="<?= asset('assets/img/views/hero1b.avif') ?>" alt="Palmeras" title="Dos palmeras">
       <div class="header01__content">
         <h1>WanderWay</h1>
         <p class="header01__text">Tu próxima aventura comienza aquí.</p>
@@ -46,7 +46,7 @@
                     <a href="/es/destinos/europa" class="boton" title="Enlace a destinos Europa">Explora Europa</a>
                 </div>
                 <div>
-                    <img src="<?= asset('App/app/img/europpa.avif') ?>" alt="Monte Saint Michele" title="Monte">
+                    <img src="<?= asset('assets/img/views/europpa.avif') ?>" alt="Monte Saint Michele" title="Monte">
                 </div>
             </article>
 
@@ -57,7 +57,7 @@
                     <a href="/es/destinos/america" class="boton" title="Enlace a destinos América">Explora América</a>
                 </div>
                 <div>
-                    <img src="<?= asset('App/app/img/americab.avif') ?>" alt="Cataratas Victoria" title="Cataratas">
+                    <img src="<?= asset('assets/img/views/americab.avif') ?>" alt="Cataratas Victoria" title="Cataratas">
                 </div>
             </article>
 
@@ -68,7 +68,7 @@
                     <a href="/es/destinos" class="boton" title="Enlace a destinos Asia">Explora Asia</a>
                 </div>
             <div>
-                <img src="<?= asset('App/app/img/asia.avif') ?>" alt="Templo asiatico blanco" title="Templo">
+                <img src="<?= asset('assets/img/views/asia.avif') ?>" alt="Templo asiatico blanco" title="Templo">
             </div>
             
             </article>
@@ -80,7 +80,7 @@
                     <a href="/es/destinos" class="boton" title="Enlace a destinos África">Explora África</a>
                 </div>
                 <div>
-                <img src="<?= asset('App/app/img/africa.avif') ?>" alt="Playa de África" title="Playa">
+                <img src="<?= asset('assets/img/views/africa.avif') ?>" alt="Playa de África" title="Playa">
             </div>
             </article>
 
@@ -91,7 +91,7 @@
                     <a href="/es/destinos" class="boton" title="Enlace a destinos Pacífico">Explora el Pacífico</a>
                 </div>
                 <div>
-                    <img src="<?= asset('App/app/img/pacifico.avif') ?>" alt="Sidney" title="Ciudad">
+                    <img src="<?= asset('assets/img/views/pacifico.avif') ?>" alt="Sidney" title="Ciudad">
                 </div>     
             </article>
         </section>
@@ -100,35 +100,35 @@
             <h2>¿Necesitas inspiración?</h2>
             <article class="art11">
                 <div>
-                    <img src="<?= asset('App/app/img/aurora_grid.avif') ?>" alt="Aurora boreal de Laponia">
+                    <img src="<?= asset('assets/img/views/aurora_grid.avif') ?>" alt="Aurora boreal de Laponia" title="Aurora boreal">
                 </div>
 
                 <div>
-                    <img src="<?= asset('App/app/img/brazil_grid.avif') ?>" alt="Playa de Brasil">
+                    <img src="<?= asset('assets/img/views/brazil_grid.avif') ?>" alt="Playa de Brasil" title="Brasi">
                 </div>
 
                 <div>
-                    <img src="<?= asset('App/app/img/canada_grid.avif') ?>" alt="Lago de Canada con montañas al fondo">
+                    <img src="<?= asset('assets/img/views/canada_grid.avif') ?>" alt="Lago de Canada con montañas al fondo" title="Canada">
                 </div>
 
                 <div>
-                    <img src="<?= asset('App/app/img/italia_grid.avif') ?>" alt="El Coliseo">
+                    <img src="<?= asset('assets/img/views/italia_grid.avif') ?>" alt="El Coliseo" title="Coliseo">
                 </div>
 
                 <div>
-                    <img src="<?= asset('App/app/img/italia_grid1.avif') ?>" alt="Ciudad de Italia en acantilado">
+                    <img src="<?= asset('assets/img/views/italia_grid1.avif') ?>" alt="Ciudad de Italia en acantilado" title="Ciudad acantilado">
                 </div>
 
                 <div>
-                    <img src="<?= asset('App/app/img/sanfrancisco_grid.avif') ?>" alt="Puente San Francisco con nubes">
+                    <img src="<?= asset('assets/img/views/sanfrancisco_grid.avif') ?>" alt="Puente San Francisco con nubes" title="Puente">
                 </div>
 
                 <div>
-                    <img src="<?= asset('App/app/img/shangai_grid.avif') ?>" alt="Ciudad de Shangai">
+                    <img src="<?= asset('assets/img/views/shangai_grid.avif') ?>" alt="Ciudad de Shangai" title="Shangai">
                 </div>
 
                 <div>
-                    <img src="<?= asset('App/app/img/slovenia_grid.avif') ?>" alt="Lago de Eslovenia con isla en el medio">
+                    <img src="<?= asset('assets/img/views/slovenia_grid.avif') ?>" alt="Lago de Eslovenia con isla en el medio" title="Lago">
                 </div>
             </article>
         </section>
@@ -138,19 +138,19 @@
             <article>
                 <div class="modulePersonal01">
                     <div>
-                        <h4 data-lang>Viajes Personalizados</h4>
+                        <h3 data-lang>Viajes Personalizados</h3>
                         <img src="<?= asset('assets/img/icons/pen-to-square-regular-full.svg') ?>" alt="Icono" title="Hoja con lapiz">
                     </div>
                     <div>
-                        <h4>Mejor precio garantizado</h4>
+                        <h3>Mejor precio garantizado</h3>
                         <img src="<?= asset('assets/img/icons/euro-sign-solid-full.svg') ?>" alt="Icono" title="Simbolo euro">
                     </div>
                     <div>
-                        <h4>Viaja con tranquilidad</h4>
+                        <h3>Viaja con tranquilidad</h3>
                         <img src="<?= asset('assets/img/icons/shield-solid-full.svg') ?>" alt="Icono" title="Escudo">
                     </div>
                     <div>
-                        <h4>Más de 40 destinos</h4>
+                        <h3>Más de 40 destinos</h3>
                         <img src="<?= asset('assets/img/icons/earth-europe-solid-full.svg') ?>" alt="Icono" title="Mundo">
                     </div>
                 </div>
@@ -161,7 +161,7 @@
         <!-- PORQUE ELEJIRNOS -->
             <article class="art06">
               <div>
-                  <h3>Preparamos tu viaje</h3>
+                  <h2>Preparamos tu viaje</h2>
                   <p>Cuéntanos cómo imaginas tu próxima aventura y nosotros nos encargaremos del resto. Diseñamos itinerarios personalizados, seleccionamos los mejores alojamientos y organizamos cada detalle para que disfrutes de un viaje adaptado a tus gustos, necesidades y presupuesto.</p>
                   <a href="/es/contacto" title="Enlace a Contacto" class="boton">Hablemos de tu viaje</a>
               </div>     

@@ -17,7 +17,7 @@
         <span>Helmugak</span>
       </a>
       <button class="enlaces01__submenuToggle" type="button" aria-controls="<?= e($idSubmenu) ?>" aria-expanded="false" aria-label="Azpimenua ireki Helmugak" data-nav01-submenu-toggle data-nav01-label-open="Azpimenua ireki" data-nav01-label-close="Azpimenua itxi" data-nav01-submenu-label="Helmugak">
-        <img class="enlaces01__chevron" src="<?= asset('assets/img/icons/chevron.svg') ?>" alt="">
+        <img class="enlaces01__chevron" src="<?= asset('assets/img/icons/chevron.svg') ?>" alt="Ikonoa" title="Gezia">
       </button>
     </div>
 
@@ -47,10 +47,10 @@
     </a>
   </li>
 
-  <li class="enlaces01__item">
+<!--   <li class="enlaces01__item">
     <a class="enlaces01__link" href="/showroom">
       <img class="enlaces01__icon" src="<?= asset('assets/img/icons/grid.svg') ?>" alt="">
       <span>Showroom</span>
     </a>
-  </li>
+  </li> -->
 </ul>

@@ -2,9 +2,9 @@
 <html lang="<?= e($lang ?? env('LANG_DEFAULT', 'es')) ?>">
 <head>
     <meta charset="UTF-8">
-    <link rel="icon" type="image/svg+xml" href="<?= asset('/public/assets/img/icons/W.svg') ?>">
+    <link rel="icon" type="image/svg+xml" href="<?= asset('assets/img/icons/W.svg') ?>">
     <link rel="canonical" href="<?= url('/contacto') ?>">
-    <title>Contacta con nosotros</title>
+    <title>Planifica tu próximo viaje con WanderWay</title>
     <meta name="description" content="¿Tienes alguna pregunta o necesitas ayuda para planificar tu viaje? Ponte en contacto con nuestro equipo. Estaremos encantados de ayudarte.">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g==" crossorigin="anonymous" referrerpolicy="no-referrer">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,7 +14,7 @@
     <?php require app_path('includes/es/nav.php'); ?>
 
     <header class="header02">
-        <img class="header02__media" src="<?= asset('App/app/img/flecha.avif') ?>" alt="Paisaje con señad de una flecha" title="Señal flecha">
+        <img class="header02__media" src="<?= asset('assets/img/views/flecha.avif') ?>" alt="Paisaje con señad de una flecha" title="Señal flecha">
         <div class="header02__content">
         <h1 class="header02__title">Hablemos de tu próximo viaje</h1>
         <p class="header02__text">Cuéntanos el destino que tienes en mente y nuestro equipo se encargará de diseñar una experiencia personalizada, adaptada a tus gustos, necesidades y presupuesto.</p>
@@ -186,26 +186,25 @@
                     <div class="contenedor-info">
                     <ul>
                         <li>
-                        <li>
-                        <a href="mailto:aranaz@webda.eus" target="_blank">
-                            <img src="<?= asset('assets/img/icons/mail-solid.svg') ?>" alt="Icono" title="Sobre">
-                            <span>erikadsan@gmail.com</span>
-                        </a>
+                            <a href="mailto:erikadsan@gmail.com" target="_blank">
+                                <img src="<?= asset('assets/img/icons/mail-solid.svg') ?>" alt="Icono" title="Sobre">
+                                <span>erikadsan@gmail.com</span>
+                            </a>
                         </li>
                         <li>
-                        <a href="https://wa.me/628749350" target="_blank">
-                            <img src="<?= asset('assets/img/icons/wa.svg') ?>" alt="Icono" title="Whatsup">
-                            <span>637 19 23 04 </span>
-                        </a>
+                            <a href="https://wa.me/637192304" target="_blank">
+                                <img src="<?= asset('assets/img/icons/wa.svg') ?>" alt="Icono" title="Whatsup">
+                                <span>637 19 23 04 </span>
+                            </a>
                         </li>
                         <li>
-                        <a href="https://maps.app.goo.gl/Kh7rZM3WF1chSZSj7" target="_blank">
-                            <img src="<?= asset('assets/img/icons/map-pin-solid.svg') ?>" alt="Icono" title="Ubicacion">
-                            <span>C/ Fuenterrabia 2, 20005 Donostia / San Sebastián, Gipuzkoa</span>
-                        </a>
+                            <a href="https://maps.app.goo.gl/5eqzBUHAU1c3Gwu1A" target="_blank">
+                                <img src="<?= asset('assets/img/icons/map-pin-solid.svg') ?>" alt="Icono" title="Ubicacion">
+                                <span>20100 Errenteria, Guipuzcoa</span>
+                            </a>
                         </li>
                     </ul>
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1886.901188915529!2d-2.0047191655624914!3d43.29790730427824!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd51b013f0513629%3A0x57e4ff3311f619d9!2s%C3%81rea%20Escuela%20de%20Dise%C3%B1o%20y%20Nuevas%20Tecnolog%C3%ADas!5e1!3m2!1ses!2ses!4v1768584957042!5m2!1ses!2ses" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d27730.680420481396!2d-1.89994795!3d43.3121062!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd51a8a8760df4ff%3A0xa183ca8bf4ada3b8!2s20100%20Errenteria%2C%20Guip%C3%BAzcoa!5e1!3m2!1ses!2ses!4v1784715250762!5m2!1ses!2ses" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
                     </div>
                 </div>
             </article>

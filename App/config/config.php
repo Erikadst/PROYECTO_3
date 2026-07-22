@@ -5,10 +5,10 @@ return [
     'lang_default' => env('LANG_DEFAULT', 'es'),
     'global_routes' => [
         // comentar cuando subamos a producción para que no exista una url de showroom
-        '/showroom' => [
+        /* '/showroom' => [
             'view' => 'showroom.php',
             'resources' => 'src/assets/js/showroom.js',
-        ],
+        ], */
     ],
 
     // Rutas que reciben formularios. La clave es el action del formulario y
@@ -54,27 +54,27 @@ return [
         ],
         'eu' => [
             '/eu' => [
-                'view' => 'hasiera.php',
+                'view' => 'inicio.php',
                 'resources' => 'src/assets/js/inicio.js',
             ],
             '/eu/helmugak' => [
-                'view' => 'helmugak.php',
+                'view' => 'destinos.php',
                 'resources' => 'src/assets/js/destinos.js',
             ],
             '/eu/helmugak/europa' => [
-                'view' => 'helmuga1.php',
+                'view' => 'destino1.php',
                 'resources' => 'src/assets/js/destino1.js',
             ],
             '/eu/helmugak/amerika' => [
-                'view' => 'helmuga2.php',
+                'view' => 'destino2.php',
                 'resources' => 'src/assets/js/destino2.js',
             ],
             '/eu/gure-taldea' => [
-                'view' => 'taldea.php',
+                'view' => 'equipo.php',
                 'resources' => 'src/assets/js/equipo.js',
             ],
             '/eu/kontaktua' => [
-                'view' => 'kontaktua.php',
+                'view' => 'contacto.php',
                 'resources' => 'src/assets/js/contacto.js',
             ],
             '/eu/lege-oharra' => [

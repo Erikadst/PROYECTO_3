@@ -2,9 +2,9 @@
 <html lang="<?= e($lang ?? env('LANG_DEFAULT', 'es')) ?>">
 <head>
     <meta charset="UTF-8">
-    <link rel="icon" type="image/svg+xml" href="<?= asset('/public/assets/img/icons/W.svg') ?>">
+    <link rel="icon" type="image/svg+xml" href="<?= asset('assets/img/icons/W.svg') ?>">
     <link rel="canonical" href="<?= url('/kontaktua') ?>">
-    <title>Contacta con nosotros</title>
+    <title>Antolatu zure hurrengo bidaia WanderWay-rekin</title>
     <meta name="description" content="Galderarik al duzu edo zure bidaia antolatzeko laguntza behar duzu? Jarri gure taldearekin harremanetan. Pozik lagunduko dizugu.">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g==" crossorigin="anonymous" referrerpolicy="no-referrer">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,7 +14,7 @@
     <?php require app_path('includes/eu/nav.php'); ?>
 
     <header class="header02">
-        <img class="header02__media" src="<?= asset('App/app/img/flecha.avif') ?>" alt="Gezi-seinale bat duen paisaia" title="Gezi-seinalea">
+        <img class="header02__media" src="<?= asset('assets/img/views/flecha.avif') ?>" alt="Gezi-seinale bat duen paisaia" title="Gezi-seinalea">
         <div class="header02__content">
         <h1 class="header02__title">Zure hurrengo bidaiari buruz hitz egin dezagun</h1>
         <p class="header02__text">Kontaiguzu buruan duzun helmuga, eta gure taldeak zure gustuetara, beharretara eta aurrekontura egokitutako esperientzia pertsonalizatua diseinatuko du.</p>
@@ -186,25 +186,25 @@
                     <div class="contenedor-info">
                     <ul>
                         <li>
-                        <a href="mailto:aranaz@webda.eus" target="_blank">
+                        <a href="mailto:erikadsan@gmail.com" target="_blank">
                             <img src="<?= asset('assets/img/icons/mail-solid.svg') ?>" alt="Ikonoa" title="Sobre">
                             <span>erikadsan@gmail.com</span>
                         </a>
                         </li>
                         <li>
-                        <a href="https://wa.me/628749350" target="_blank">
+                        <a href="https://wa.me/637192304" target="_blank">
                             <img src="<?= asset('assets/img/icons/wa.svg') ?>" alt="Ikonoa" title="Whatsup">
                             <span>637 19 23 04</span>
                         </a>
                         </li>
                         <li>
-                        <a href="https://maps.app.goo.gl/Kh7rZM3WF1chSZSj7" target="_blank">
+                        <a href="https://maps.app.goo.gl/qMsH5CktiqA9C5pQ8" target="_blank">
                             <img src="<?= asset('assets/img/icons/map-pin-solid.svg') ?>" alt="Ikonoa" title="Ubicacion">
-                            <span>C/ Fuenterrabia 2, 20005 Donostia / San Sebastián, Gipuzkoa</span>
+                            <span>20100 Errenteria, Gipuzkoa</span>
                         </a>
                         </li>
                     </ul>
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1886.901188915529!2d-2.0047191655624914!3d43.29790730427824!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd51b013f0513629%3A0x57e4ff3311f619d9!2s%C3%81rea%20Escuela%20de%20Dise%C3%B1o%20y%20Nuevas%20Tecnolog%C3%ADas!5e1!3m2!1ses!2ses!4v1768584957042!5m2!1ses!2ses" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d27730.680420481396!2d-1.89994795!3d43.3121062!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd51a8a8760df4ff%3A0xa183ca8bf4ada3b8!2s20100%20Errenteria%2C%20Guip%C3%BAzcoa!5e1!3m2!1ses!2ses!4v1784715250762!5m2!1ses!2ses" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
                     </div>
                 </div>
             </article>

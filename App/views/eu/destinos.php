@@ -2,9 +2,9 @@
 <html lang="<?= e($lang ?? env('LANG_DEFAULT', 'es')) ?>">
   <head>
     <meta charset="UTF-8">
-    <link rel="icon" type="image/svg+xml" href="<?= asset('/public/assets/img/icons/W.svg')?>">
+    <link rel="icon" type="image/svg+xml" href="<?= asset('assets/img/icons/W.svg')?>">
     <link rel="canonical" href="<?= url('/helmugak') ?>">
-    <title>WanderWay - Helmugak</title>
+    <title>WanderWay - Ezagutu mundua gurekin</title>
     <meta name="description" content="Ezagutu bidaia-helmugarik onenak gida, gomendio eta aholkuekin. Aurkitu inspirazioa zure hurrengo oporrak eta ihesaldiak antolatzeko.">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g==" crossorigin="anonymous" referrerpolicy="no-referrer">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,7 +14,7 @@
     <?php require app_path('includes/eu/nav.php'); ?>
 
     <header class="header01">
-      <img class="header01__media" src="<?= asset('App/app/img/destinos.avif') ?>" alt="Mendiak eta globo aerostatikoak dituen paisaia" title="Capadocia">
+      <img class="header01__media" src="<?= asset('assets/img/views/destinos.avif') ?>" alt="Mendiak eta globo aerostatikoak dituen paisaia" title="Capadocia">
       <div class="header01__content">
         <h1>Ezagutu helmuga paregabeak</h1>
         <p class="header01__text">Hiriak, hondartzak, mendiak, xarma berezia duten herriak eta txoko paregabeak. Aurkitu inspirazioa esperientzia ahaztezin bat antolatzeko.</p>
@@ -33,15 +33,15 @@
 
             <div class="imagenes">
                 <a href="<?= route_url('/eu/helmugak/europa') ?>" title="Europara esteka">
-                    <img src="<?= asset('App/app/img/laponiab.avif') ?>" alt="Elurrez estalitako txabola" title="Laponia">
+                    <img src="<?= asset('assets/img/views/laponiab.avif') ?>" alt="Elurrez estalitako txabola" title="Laponia">
                     <h3>Laponia</h3>
                 </a>
                 <a href="<?= route_url('/eu/helmugak/europa') ?>" title="Europara esteka">
-                    <img src="<?= asset('App/app/img/dolomitasa.avif') ?>" alt="Mendiak" title="Dolomitak">
+                    <img src="<?= asset('assets/img/views/dolomitasa.avif') ?>" alt="Mendiak" title="Dolomitak">
                     <h3>Dolomitak</h3>
                 </a>
                 <a href="<?= route_url('/eu/helmugak/europa') ?>" title="Europara esteka">
-                    <img src="<?= asset('App/app/img/santorini.avif') ?>" alt="Etxe txuria lehio urdinekin" title="Santorini">
+                    <img src="<?= asset('assets/img/views/santorini.avif') ?>" alt="Etxe txuria lehio urdinekin" title="Santorini">
                     <h3>Santorini</h3>
                 </a>
             </div>
@@ -56,15 +56,15 @@
 
           <div class="imagenes">
               <a href="<?= route_url('/eu/helmugak/amerika') ?>" title="Amerikara esteka">
-                  <img src="<?= asset('App/app/img/patagonia.avif') ?>" alt="Mendiak" title="Patagonia">
+                  <img src="<?= asset('assets/img/views/patagonia.avif') ?>" alt="Mendiak" title="Patagonia">
                   <h3>Patagonia</h3>
               </a>
               <a href="<?= route_url('/eu/helmugak/amerika') ?>" title="Amerikara esteka">
-                  <img src="<?= asset('App/app/img/machupicchu.avif') ?>" alt="Aintzinako hiria mendiaren magalean" title="Machu Picchu">
+                  <img src="<?= asset('assets/img/views/machupicchu.avif') ?>" alt="Aintzinako hiria mendiaren magalean" title="Machu Picchu">
                   <h3>Machu Picchu</h3>
               </a>
               <a href="<?= route_url('/eu/helmugak/amerika') ?>" title="Amerikara esteka">
-                  <img src="<?= asset('App/app/img/alaska.avif') ?>" alt="Bi pertsona dituen aintzira, atzealdean mendiak dituela" title="Alaska">
+                  <img src="<?= asset('assets/img/views/alaska.avif') ?>" alt="Bi pertsona dituen aintzira, atzealdean mendiak dituela" title="Alaska">
                   <h3>Alaska</h3>
               </a>
           </div>
@@ -79,15 +79,15 @@
 
           <div class="imagenes">
               <a href="<?= route_url('/eu/helmugak') ?>" title="Asiara esteka">
-                  <img src="<?= asset('App/app/img/maldicas.avif') ?>" alt="Itsasoaren gainean dagoen etxola" title="Maldibak">
+                  <img src="<?= asset('assets/img/views/maldicas.avif') ?>" alt="Itsasoaren gainean dagoen etxola" title="Maldibak">
                   <h3>Maldibak</h3>
               </a>
               <a href="<?= route_url('/eu/helmugak') ?>" title="Asiara esteka">
-                  <img src="<?= asset('App/app/img/petra.webp') ?>" alt="Harrian dagoen tenplua" title="Petra">
+                  <img src="<?= asset('assets/img/views/petra.webp') ?>" alt="Harrian dagoen tenplua" title="Petra">
                   <h3>Petra</h3>
               </a>
               <a href="<?= route_url('/eu/helmugak') ?>" title="Asiara esteka">
-                  <img src="<?= asset('App/app/img/capadocia.avif') ?>" alt="Kobazuloan dagoen emakume bat" title="Capadocia">
+                  <img src="<?= asset('assets/img/views/capadocia.avif') ?>" alt="Kobazuloan dagoen emakume bat" title="Capadocia">
                   <h3>Capadocia</h3>
               </a>
           </div>
@@ -102,15 +102,15 @@
 
           <div class="imagenes">
               <a href="<?= route_url('/eu/helmugak') ?>" title="Afrikara esteka">
-                  <img src="<?= asset('App/app/img/vicotirafalls.avif') ?>" alt="Ur-jauziak" title="Biktoria Ur-jauziak">
+                  <img src="<?= asset('assets/img/views/vicotirafalls.avif') ?>" alt="Ur-jauziak" title="Biktoria Ur-jauziak">
                   <h3>Biktoria Ur-jauziak</h3>
               </a>
               <a href="<?= route_url('/eu/helmugak') ?>" title="Afrikara esteka">
-                  <img src="<?= asset('App/app/img/sahara.avif') ?>" alt="Ura, palmondoak eta etxeak dituen basamortua" title="Sahara">
+                  <img src="<?= asset('assets/img/views/sahara.avif') ?>" alt="Ura, palmondoak eta etxeak dituen basamortua" title="Sahara">
                   <h3>Saharako basamortua</h3>
               </a>
               <a href="<?= route_url('/eu/helmugak') ?>" title="Afrikara esteka">
-                  <img src="<?= asset('App/app/img/mt-kilimanjaro.avif') ?>" alt="Bi jirafa atzean mendiekin" title="Kilimanjaro">
+                  <img src="<?= asset('assets/img/views/mt-kilimanjaro.avif') ?>" alt="Bi jirafa atzean mendiekin" title="Kilimanjaro">
                   <h3>Kilimajaro Mendia</h3>
               </a>
           </div>
@@ -125,15 +125,15 @@
 
           <div class="imagenes">
               <a href="<?= route_url('/eu/helmugak') ?>" title="Pazifikora esteka">
-                  <img src="<?= asset('App/app/img/nuevazelanda.avif') ?>" alt="Aintzira mendiekin atzean" title="Zelanda Berria">
+                  <img src="<?= asset('assets/img/views/nuevazelanda.avif') ?>" alt="Aintzira mendiekin atzean" title="Zelanda Berria">
                   <h3>Zelanda Berria</h3>
               </a>
               <a href="<?= route_url('/eu/helmugak') ?>" title="Pazifikora asteka">
-                  <img src="<?= asset('App/app/img/australia.avif') ?>" alt="Bi kanguro hondartzan" title="Kangurua">
+                  <img src="<?= asset('assets/img/views/australia.avif') ?>" alt="Bi kanguro hondartzan" title="Kangurua">
                   <h3>Australia</h3>
               </a>
               <a href="<?= route_url('/eu/helmugak') ?>" title="Pazifikora esteka">
-                  <img src="<?= asset('App/app/img/polinesia.avif') ?>" alt="Hamaka bat atzean etxolak eta mediekin" title="polinesia">
+                  <img src="<?= asset('assets/img/views/polinesia.avif') ?>" alt="Hamaka bat atzean etxolak eta mediekin" title="polinesia">
                   <h3>Polinesia Frantzesa</h3>
               </a>
           </div>

@@ -2,9 +2,9 @@
 <html lang="<?= e($lang ?? env('LANG_DEFAULT', 'es')) ?>">
   <head>
     <meta charset="UTF-8">
-    <link rel="icon" type="image/svg+xml" href="<?= asset('/public/assets/img/icons/W.svg') ?>">
+    <link rel="icon" type="image/svg+xml" href="<?= asset('assets/img/icons/W.svg') ?>">
     <link rel="canonical" href="<?= url('/') ?>">
-    <title>WanderWay</title>
+    <title>WanderWay-Neurrira egindako bidaiak eta esperientzia ahaztezinak</title>
     <meta name="description" content="WanderWay bidaia-agentzia. Neurrira egindako bidaietan, oporretan eta ihesaldietan adituak. Espainiatik bidaiatzeko eskaintzarik onenak.">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <?= vite_tags($route['resources'] ?? null) ?>
@@ -14,7 +14,7 @@
     <?php require app_path('includes/eu/nav.php'); ?>
 
     <header class="header01">
-      <img class="header01__media" src="<?= asset('App/app/img/hero1b.avif') ?>" alt="Palmerak" title="Bi palmera">
+      <img class="header01__media" src="<?= asset('assets/img/views/hero1b.avif') ?>" alt="Palmerak" title="Bi palmera">
       <div class="header01__content">
         <h1>WanderWay</h1>
         <p class="header01__text">Zure hurrengo abentura hemen hasten da.</p>
@@ -46,7 +46,7 @@
                     <a href="/eu/helmugak/europa" class="boton" title="Europako helmugetara esteka">Europa ezagutu</a>
                 </div>
                 <div>
-                    <img src="<?= asset('App/app/img/europpa.avif') ?>" alt="Saint Michel Mendia"  title="Mendia">
+                    <img src="<?= asset('assets/img/views/europpa.avif') ?>" alt="Saint Michel Mendia"  title="Mendia">
                 </div>
             </article>
 
@@ -57,7 +57,7 @@
                     <a href="/eu/helmugak/amerika" class="boton" title="Amerikako helmugetara esteka">Amerika ezagutu</a>
                 </div>
                 <div>
-                    <img src="<?= asset('App/app/img/americab.avif') ?>" alt="Victoria Ur-jauzia" title="Ur-jauzia">
+                    <img src="<?= asset('assets/img/views/americab.avif') ?>" alt="Victoria Ur-jauzia" title="Ur-jauzia">
                 </div>
             </article>
 
@@ -68,7 +68,7 @@
                     <a href="/es/destinos" class="boton" title="Asiako helmugetara esteka">Asia ezagutu</a>
                 </div>
             <div>
-                <img src="<?= asset('App/app/img/asia.avif') ?>" alt="Asiako templu txuria" title="Templua">
+                <img src="<?= asset('assets/img/views/asia.avif') ?>" alt="Asiako templu txuria" title="Templua">
             </div>
             
             </article>
@@ -80,7 +80,7 @@
                     <a href="/eu/helmugak" class="boton" title="Afrikako helmugetara esteka">Afrika ezagutu</a>
                 </div>
                 <div>
-                <img src="<?= asset('App/app/img/africa.avif') ?>" alt="Afrikako hondartza" title="Hondartza">
+                <img src="<?= asset('assets/img/views/africa.avif') ?>" alt="Afrikako hondartza" title="Hondartza">
             </div>
             </article>
 
@@ -91,7 +91,7 @@
                     <a href="/eu/helmugak" class="boton" title="Pazifikoko helmugetara esteka">Pazifikoa ezagutu</a>
                 </div>
                 <div>
-                    <img src="<?= asset('App/app/img/pacifico.avif') ?>" alt="Sidney" title="Hiria">
+                    <img src="<?= asset('assets/img/views/pacifico.avif') ?>" alt="Sidney" title="Hiria">
                 </div>     
             </article>
         </section>
@@ -100,35 +100,35 @@
             <h2>Inspirazioa behar duzu?</h2>
             <article class="art11">
                 <div>
-                    <img src="<?= asset('App/app/img/aurora_grid.avif') ?>" alt="Laponiako Iparraldeko argiak" title="Iparraldeko argiak">
+                    <img src="<?= asset('assets/img/views/aurora_grid.avif') ?>" alt="Laponiako Iparraldeko argiak" title="Iparraldeko argiak">
                 </div>
 
                 <div>
-                    <img src="<?= asset('App/app/img/brazil_grid.avif') ?>" alt="Brasileko hondartza" title="Hondartza">
+                    <img src="<?= asset('assets/img/views/brazil_grid.avif') ?>" alt="Brasileko hondartza" title="Hondartza">
                 </div>
 
                 <div>
-                    <img src="<?= asset('App/app/img/canada_grid.avif') ?>" alt="Mendiz inguratutako Kanadako aintzira" title="Aintzira">
+                    <img src="<?= asset('assets/img/views/canada_grid.avif') ?>" alt="Mendiz inguratutako Kanadako aintzira" title="Aintzira">
                 </div>
 
                 <div>
-                    <img src="<?= asset('App/app/img/italia_grid.avif') ?>" alt="Koliseoa" title="Koliseoa">
+                    <img src="<?= asset('assets/img/views/italia_grid.avif') ?>" alt="Koliseoa" title="Koliseoa">
                 </div> 
 
                 <div>
-                    <img src="<?= asset('App/app/img/italia_grid1.avif') ?>" alt="Itsaslabarrean dagoen hiria" title="Italia">
+                    <img src="<?= asset('assets/img/views/italia_grid1.avif') ?>" alt="Itsaslabarrean dagoen hiria" title="Italia">
                 </div>
 
                 <div>
-                    <img src="<?= asset('App/app/img/sanfrancisco_grid.avif') ?>" alt="Lainoz inguratutako San Frantziskoko zubia" title="Zubia">
+                    <img src="<?= asset('assets/img/views/sanfrancisco_grid.avif') ?>" alt="Lainoz inguratutako San Frantziskoko zubia" title="Zubia">
                 </div>
 
                 <div>
-                    <img src="<?= asset('App/app/img/shangai_grid.avif') ?>" alt="Shangaiko hiria" title="Hiria">
+                    <img src="<?= asset('assets/img/views/shangai_grid.avif') ?>" alt="Shangaiko hiria" title="Hiria">
                 </div>
 
                 <div>
-                    <img src="<?= asset('App/app/img/slovenia_grid.avif') ?>" alt="Erdian uharte bat duen Esloveniako aintzira" title="Aintzira">
+                    <img src="<?= asset('assets/img/views/slovenia_grid.avif') ?>" alt="Erdian uharte bat duen Esloveniako aintzira" title="Aintzira">
                 </div>
             </article>
         </section>
@@ -138,19 +138,19 @@
             <article>
                 <div class="modulePersonal01">
                     <div>
-                        <h4 data-lang>Bidaia pertsonalizatuak</h4>
+                        <h3 data-lang>Bidaia pertsonalizatuak</h3>
                         <img src="<?= asset('assets/img/icons/pen-to-square-regular-full.svg') ?>" alt="Ikonoa" title="Orria eta arkatza">
                     </div>
                     <div>
-                        <h4>Preziorik onena</h4>
+                        <h3>Preziorik onena</h3>
                         <img src="<?= asset('assets/img/icons/euro-sign-solid-full.svg') ?>" alt="Ikonoa" title="Euroaren sinboloa">
                     </div>
                     <div>
-                        <h4>Lasaitasunez bidaiatu</h4>
+                        <h3>Lasaitasunez bidaiatu</h3>
                         <img src="<?= asset('assets/img/icons/shield-solid-full.svg') ?>" alt="Ikonoa" title="Armarria">
                     </div>
                     <div>
-                        <h4>40 helmuga baino gehiago</h4>
+                        <h3>40 helmuga baino gehiago</h3>
                         <img src="<?= asset('assets/img/icons/earth-europe-solid-full.svg') ?>" alt="Ikonoa" title="Mundua">
                     </div>
                 </div>
@@ -161,7 +161,7 @@
         <!-- PORQUE ELEJIRNOS -->
             <article class="art06">
               <div>
-                  <h3>Zure bidaia prestatzen dugu</h3>
+                  <h2>Zure bidaia prestatzen dugu</h2>
                   <p>Kontaiguzu nolakoa izatea nahi duzun zure hurrengo abentura, eta gainerako guztiaz gu arduratuko gara. Zuretzat neurrira egindako ibilbideak diseinatzen ditugu, ostatu onenak aukeratzen ditugu eta xehetasun guztiak antolatzen ditugu, zure gustu, behar eta aurrekontura egokitutako bidaiaz gozatu dezazun.</p>
                   <a href="/eu/kontaktua" title="Esteka Kontaktuetara" class="boton">Hitzegin dezagun</a>
               </div>     

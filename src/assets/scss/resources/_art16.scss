@@ -57,8 +57,10 @@
             object-fit: cover;
             object-position: center;
             position: absolute;
+            
+            @media only screen and (min-width:c.$tablet){
             border-radius: 15px;
-
+        }
         }
     }
     &.invert{   

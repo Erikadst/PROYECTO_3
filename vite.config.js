@@ -23,7 +23,6 @@ export default defineConfig({
         destino2: resolvePath("./src/assets/js/destino2.js"),
         equipo: resolvePath("./src/assets/js/equipo.js"),
         legal: resolvePath("./src/assets/js/legal.js"),
-        showroom: resolvePath("./src/assets/js/showroom.js"),
       },
       output: {
         entryFileNames: "assets/[name]-[hash].js",

@@ -17,7 +17,7 @@
         <span>Destinos</span>
       </a>
       <button class="enlaces01__submenuToggle" type="button" aria-controls="<?= e($idSubmenu) ?>" aria-expanded="false" aria-label="Abrir submenú Servicios" data-nav01-submenu-toggle data-nav01-label-open="Abrir submenú" data-nav01-label-close="Cerrar submenú" data-nav01-submenu-label="Destinos">
-        <img class="enlaces01__chevron" src="<?= asset('assets/img/icons/chevron-down.svg') ?>" alt="">
+        <img class="enlaces01__chevron" src="<?= asset('assets/img/icons/chevron-down.svg') ?>" alt="Icono" title="Flecha">
       </button>
     </div>
 
@@ -51,10 +51,10 @@
 
 
 
-  <li class="enlaces01__item">
+<!--   <li class="enlaces01__item">
     <a class="enlaces01__link" href="/showroom">
       <img class="enlaces01__icon" src="<?= asset('assets/img/icons/grid.svg') ?>" alt="">
       <span>Showroom</span>
     </a>
-  </li>
+  </li> -->
 </ul>
