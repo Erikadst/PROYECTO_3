@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 const resolvePath = (path) => fileURLToPath(new URL(path, import.meta.url));
 
 export default defineConfig({
+  base: "./",
   server: {
     host: "localhost",
     port: 5173,
@@ -23,6 +24,7 @@ export default defineConfig({
         destino2: resolvePath("./src/assets/js/destino2.js"),
         equipo: resolvePath("./src/assets/js/equipo.js"),
         legal: resolvePath("./src/assets/js/legal.js"),
+        404: resolvePath("./src/assets/js/404.js"),
       },
       output: {
         entryFileNames: "assets/[name]-[hash].js",
