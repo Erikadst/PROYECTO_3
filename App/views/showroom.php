@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="<?= e($lang ?? env('LANG_DEFAULT', 'es')) ?>">
   <head>
     <meta charset="UTF-8">
@@ -182,7 +182,7 @@
               <div class="textos">
                   <h3>Artículo 02-bis</h3>
                   <p>Matrix ipsum dolor sit amet, consectetur adipisicing elit. Neo eligendi veritatis codicem et simulacrum. Morpheus quaerat optionem, pillula rubra aperiam systema et realitatem.</p>
-                  <a href="./productos-panaderia.php" class="moduloBoton02">
+                  <a href="<?= url('/productos-panaderia.php') ?>" class="moduloBoton02">
                       <span>Módulo Botón 02</span>
                       <img src="<?= asset('assets/img/icons/arrow-forward-outline.svg') ?>" alt="Matrix ipsum" title="Matrix ipsum">
                   </a>
@@ -590,7 +590,7 @@
                       <div class="boton" id="boton_modal_envio">Escribir otra consulta</div>
                   </div>
 
-                  <form id="idForAjax" action="/app/artForm02" method="post">
+                  <form id="idForAjax" action= "<?= e(app_url('/app/artForm02')) ?>" method="post">
                       
                       <p class="error" id="errorForm02"></p>
 

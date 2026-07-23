@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="<?= e($lang ?? env('LANG_DEFAULT', 'es')) ?>">
 <head>
     <meta charset="UTF-8">
@@ -15,7 +15,7 @@
     <?php require app_path('includes/es/nav.php'); ?>
 
     <header class="header02">
-        <img class="header02__media" src="<?= asset('assets/img/views/flecha.avif') ?>" alt="Paisaje con señad de una flecha" title="Señal flecha">
+        <img class="header02__media" src="<?= asset('assets/img/views/flechab.avif') ?>" alt="Paisaje con señad de una flecha" title="Señal flecha">
         <div class="header02__content">
         <h1 class="header02__title">Hablemos de tu próximo viaje</h1>
         <p class="header02__text">Cuéntanos el destino que tienes en mente y nuestro equipo se encargará de diseñar una experiencia personalizada, adaptada a tus gustos, necesidades y presupuesto.</p>
@@ -79,7 +79,7 @@
                         <div class="boton" id="boton_modal_envio">Escribir otra consulta</div>
                     </div>
 
-                    <form id="idForAjax" action="/app/artForm02" method="post">
+                    <form id="idForAjax" action="<?= e(app_url('/app/artForm02')) ?>" method="post">
                         
                         <p class="error" id="errorForm02"></p>
 

@@ -29,7 +29,7 @@
             <div class="textos">
                 <h2>Europa</h2>
                 <p>Europak historia, kultura eta natura uztartzen ditu kontinente berean. Ondarez betetako hirietan paseatu, xarma berezia duten herriak ezagutu, mendikate ikusgarriak zeharkatu eta Mediterraneoak bustitako kostaldeetan atseden hartu. Abentura, gastronomia eta tradizioa uztartu nahi dituztenentzako helmuga ezin hobea.</p>
-                <a href="/eu/helmugak/europa" class="boton" title="Europako helmugetara estekara">Europa</a>
+                <a href="<?= url('/eu/helmugak/europa') ?>" class="boton" title="Europako helmugetara estekara">Europa</a>
             </div>
 
             <div class="imagenes">
@@ -52,7 +52,7 @@
           <div class="textos">
               <h2>Amerika</h2>
               <p>Glaziarretatik eta mendietatik oihan tropikaletara eta antzinako zibilizazioetaraino, Amerikak paisaia eta esperientzia aniztasun ikaragarria eskaintzen du. Natura, kultura eta abentura bidaia berean uztartu nahi dituztenentzako kontinente ezin hobea da.</p>
-              <a href="/eu/helmugak/amerika" class="boton" title="Amerikara esteka">Amerika</a>
+              <a href="<?= url('/eu/helmugak/amerika') ?>" class="boton" title="Amerikara esteka">Amerika</a>
           </div>
 
           <div class="imagenes">
@@ -75,7 +75,7 @@
           <div class="textos">
               <h2>Asia</h2>
               <p>Asiak harritu egiten du bere kultura aberastasunagatik, paisaia paregabeengatik eta milaka urteko tradizioengatik. Tenpluek, basamortuek, mendiek eta bizitzaz beteriko hiriek kontinente hau edozein bidaiarirentzako helmuga liluragarri bihurtzen dute.</p>
-              <a href="/eu/helmugak" class="boton" title="Asiara esteka">Asia</a>
+              <a href="<?= url('/eu/helmugak') ?>" class="boton" title="Asiara esteka">Asia</a>
           </div>
 
           <div class="imagenes">
@@ -98,7 +98,7 @@
           <div class="textos">
               <h2>Afrika</h2>
               <p>Afrika kontrastez beteriko kontinentea da; natura basatiak, amaierarik gabeko basamortuek eta antzinako kulturek esperientzia ahaztezinak sortzen dituzte. Safarietatik ur-jauzi ikusgarrietara eta mendietara, bidaia bakoitzak ingurunearekin lotura paregabea eskaintzen du.</p>
-              <a href="/eu/helmugak" class="boton" title="Afrikara esteka">Afrika</a>
+              <a href="<?= url('/eu/helmugak') ?>" class="boton" title="Afrikara esteka">Afrika</a>
           </div>
 
           <div class="imagenes">
@@ -121,7 +121,7 @@
           <div class="textos">
               <h2>Pazifikoa</h2>
               <p>Pazifikoak uharte paradisiakoak, koralezko arrezifeak eta edertasun apartako paisaia bolkanikoak ezagutzera gonbidatzen du. Atseden hartu, aire zabaleko jarduerak egin edo ur gardeneko hondartzez gozatu nahi dutenentzako helmuga ezin hobea da.</p>
-              <a href="/eu/helmugak" class="boton" title="Pazifikora esteka">Pazifikoa</a>
+              <a href="<?= url('/eu/helmugak') ?>" class="boton" title="Pazifikora esteka">Pazifikoa</a>
           </div>
 
           <div class="imagenes">

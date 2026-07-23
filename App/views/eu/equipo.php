@@ -34,7 +34,7 @@
         <section>
             <article class="art05">
               <h2>Pasio bat partekatzen dugu: BIDAIATZEA</h2> <p>Guretzat, bidaiatzea mundua ezagutzea, ikastea eta harekin konektatzea da. Helmuga bakoitzak kontatzeko istorio bat du, eta bidaiari bakoitzak esperientzia desberdin bat bizi du.</p> <p>Gure taldeak zuzenean ezagutzen ditu gomendatzen ditugun leku asko; horri esker, aholku pertsonalizatuak eskaini eta zure gustuetara, aurrekontura eta bidaiatzeko modura hobekien egokitzen den bidaia aurkitzen lagun zaitzakegu.</p> <p>Ez ditugu bidaiak saltzen; bizitza osoan gogoratuko dituzun esperientziak sortzen ditugu.</p>
-              <a href="/es/destinos" class="boton" title="Esteka helmugetara">Helmugak</a>
+              <a href="<?= url('/es/destinos') ?>" class="boton" title="Esteka helmugetara">Helmugak</a>
           </article>
         </section>
 
@@ -80,7 +80,7 @@
               <div>
                   <h2>Prestatu zure hurrengo bidaia</h2>
                   <p>Abentura bakoitza elkarrizketa batekin hasten da. Konta iezaguzu zein den zure ametsetako helmuga, eta gure taldeak zuretzako proposamen pertsonalizatua diseinatuko du, zure lehentasunetara egokitutako bidaia paregabeaz goza dezazun, antolaketaz kezkatu beharrik gabe.</p>
-                  <a href="/es/contacto" class="boton" title="Esteka Kontaktuetara">Harremanetan jarri</a>
+                  <a href="<?= url('/es/contacto') ?>" class="boton" title="Esteka Kontaktuetara">Harremanetan jarri</a>
               </div>
           </article>
         </section>

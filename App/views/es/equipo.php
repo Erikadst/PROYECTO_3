@@ -17,7 +17,6 @@
       <header class="header02">
         <img class="header02__media" src="<?= asset('assets/img/views/equipo.avif') ?>" alt="Imagen desde dentro de una tienda de campaña en el desierto, al fondo un hombre de espaldas" title="Desierto">
         <div class="header02__content">
-        <p class="header02__eyebrow">Nuestro equipo</p>
         <h1 class="header02__title">Conócenos</h1>
         <p class="header02__text">Descubre quiénes somos y por qué nos apasiona crear viajes únicos pensados para cada persona.</p>
         </div>
@@ -38,7 +37,7 @@
               <p>Para nosotros, viajar significa descubrir, aprender y conectar con el mundo. Cada destino tiene una historia que contar y cada viajero vive una experiencia diferente.</p>
               <p>Nuestro equipo conoce de primera mano muchos de los lugares que recomendamos, lo que nos permite ofrecer consejos personalizados y ayudarte a encontrar el viaje que mejor se adapte a tus gustos, tu presupuesto y tu forma de viajar.</p>
               <p>Porque no vendemos viajes, creamos experiencias que recordarás toda la vida.</p>
-              <a href="/es/destinos" class="boton" title="Enlace a Destinos">Destinos</a>
+              <a href="<?= url('/es/destinos') ?>" class="boton" title="Enlace a Destinos">Destinos</a>
           </article>
         </section>
 
@@ -84,7 +83,7 @@
               <div>
                   <h2>Prepara tu próximo viaje</h2>
                   <p>Cada aventura comienza con una conversación. Cuéntanos cuál es tu destino soñado y nuestro equipo diseñará una propuesta personalizada para que disfrutes de un viaje único, adaptado a tus preferencias y sin preocuparte por la organización.</p>
-                  <a href="/es/contacto" class="boton" title="Enlace a Contacto">Contacta con nosotros</a>
+                  <a href="<?= url('/es/contacto') ?>" class="boton" title="Enlace a Contacto">Contacta con nosotros</a>
               </div>
           </article>
         </section>

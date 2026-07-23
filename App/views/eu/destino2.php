@@ -47,7 +47,7 @@
                           <p>Miretsi glaziar ikusgarriak eta nabigatu ur gardeneko aintziretan, parekorik gabeko ingurune batean.</p>
                       </div>
                   </div>
-                  <a href="/eu/kontaktua" class="boton" title="Kontatura esteka">Bidaia hau nahi dut</a>
+                  <a href="<?= url('/eu/kontaktua') ?>" class="boton" title="Kontatura esteka">Bidaia hau nahi dut</a>
               </div>
               <!-- hijo 2 -->
               <div>
@@ -79,7 +79,7 @@
                     <p>Gozatu ikuspegi ikusgarriez, mendien, haranen eta historiaz beteriko bideen artean.</p>
                   </div>
               </div>
-              <a href="/eu/kontaktua" class="boton" title="Kontaktuetara esteka">Bidaia hau nahi dut</a>
+              <a href="<?= url('/eu/kontaktua') ?>" class="boton" title="Kontaktuetara esteka">Bidaia hau nahi dut</a>
             </div>
             <!-- hijo 2 -->
             <div>
@@ -111,7 +111,7 @@
                     <p>Hiri-bizitza glaziarrekin, basoekin eta aurora borealak ikusteko aukerarekin uztartzen den tokia.</p>
                   </div>
               </div>
-              <a href="/eu/kontaktua" class="boton" title="Kontaktuetara esteka">Bidaia hau nahi dut</a>
+              <a href="<?= url('/eu/kontaktua') ?>" class="boton" title="Kontaktuetara esteka">Bidaia hau nahi dut</a>
             </div>
             <!-- hijo 2 -->
             <div>

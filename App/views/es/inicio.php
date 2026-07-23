@@ -19,7 +19,7 @@
       <div class="header01__content">
         <h1>WanderWay</h1>
         <p class="header01__text">Tu próxima aventura comienza aquí.</p>
-        <a href="/es/destinos" class="boton" title="Enlace a la página de destinos">Ver destinos </a>
+        <a href="<?= url('/es/destinos') ?>" class="boton" title="Enlace a la página de destinos">Ver destinos </a>
       </div>
     </header>
 
@@ -44,7 +44,7 @@
                 <div>
                     <h3>Europa</h3>
                     <p>Recorre ciudades con siglos de historia, pueblos con encanto y algunos de los paisajes más espectaculares del mundo. Desde montañas nevadas hasta islas bañadas por el Mediterráneo, Europa ofrece experiencias para todos los viajeros.</p>
-                    <a href="/es/destinos/europa" class="boton" title="Enlace a destinos Europa">Explora Europa</a>
+                    <a href="<?= url('/es/destinos/europa') ?>" class="boton" title="Enlace a destinos Europa">Explora Europa</a>
                 </div>
                 <div>
                     <img src="<?= asset('assets/img/views/europpa.avif') ?>" alt="Monte Saint Michele" title="Monte">
@@ -55,7 +55,7 @@
                 <div>
                     <h3>América</h3>
                     <p>Vive la inmensidad de la naturaleza y la riqueza cultural de un continente lleno de contrastes. Glaciares, selvas, montañas y ciudades vibrantes te esperan en cada rincón.</p>
-                    <a href="/es/destinos/america" class="boton" title="Enlace a destinos América">Explora América</a>
+                    <a href="<?= url('/es/destinos/america') ?>" class="boton" title="Enlace a destinos América">Explora América</a>
                 </div>
                 <div>
                     <img src="<?= asset('assets/img/views/americab.avif') ?>" alt="Cataratas Victoria" title="Cataratas">
@@ -66,7 +66,7 @@
                 <div>
                     <h3>Asia</h3>
                     <p>Descubre templos milenarios, paisajes únicos y tradiciones fascinantes. Un continente donde la cultura, la gastronomía y la aventura se unen para crear viajes inolvidables.</p>
-                    <a href="/es/destinos" class="boton" title="Enlace a destinos Asia">Explora Asia</a>
+                    <a href="<?= url('/es/destinos') ?>" class="boton" title="Enlace a destinos Asia">Explora Asia</a>
                 </div>
             <div>
                 <img src="<?= asset('assets/img/views/asia.avif') ?>" alt="Templo asiatico blanco" title="Templo">
@@ -78,7 +78,7 @@
                 <div>
                     <h3>África</h3>
                     <p>Sumérgete en la magia de la naturaleza salvaje, los desiertos infinitos y una diversidad cultural incomparable. África ofrece aventuras que dejan huella para siempre.</p>
-                    <a href="/es/destinos" class="boton" title="Enlace a destinos África">Explora África</a>
+                    <a href="<?= url('/es/destinos') ?>" class="boton" title="Enlace a destinos África">Explora África</a>
                 </div>
                 <div>
                 <img src="<?= asset('assets/img/views/africa.avif') ?>" alt="Playa de África" title="Playa">
@@ -89,7 +89,7 @@
                 <div>
                     <h3>Pacífico</h3>
                     <p>Islas de aguas cristalinas, volcanes, arrecifes de coral y una naturaleza extraordinaria hacen del Pacífico el destino ideal para quienes buscan desconectar y vivir experiencias únicas.</p>
-                    <a href="/es/destinos" class="boton" title="Enlace a destinos Pacífico">Explora el Pacífico</a>
+                    <a href="<?= url('/es/destinos') ?>" class="boton" title="Enlace a destinos Pacífico">Explora el Pacífico</a>
                 </div>
                 <div>
                     <img src="<?= asset('assets/img/views/pacifico.avif') ?>" alt="Sidney" title="Ciudad">
@@ -164,7 +164,7 @@
               <div>
                   <h2>Preparamos tu viaje</h2>
                   <p>Cuéntanos cómo imaginas tu próxima aventura y nosotros nos encargaremos del resto. Diseñamos itinerarios personalizados, seleccionamos los mejores alojamientos y organizamos cada detalle para que disfrutes de un viaje adaptado a tus gustos, necesidades y presupuesto.</p>
-                  <a href="/es/contacto" title="Enlace a Contacto" class="boton">Hablemos de tu viaje</a>
+                  <a href="<?= url('/es/contacto') ?>" title="Enlace a Contacto" class="boton">Hablemos de tu viaje</a>
               </div>     
             </article>
         </section>

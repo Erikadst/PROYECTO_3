@@ -29,7 +29,7 @@
             <div class="textos">
                 <h2>Europa</h2>
                 <p>Europa combina historia, cultura y naturaleza en un mismo continente. Pasea por ciudades llenas de patrimonio, descubre pueblos con encanto, recorre impresionantes cordilleras y relájate en costas bañadas por el Mediterráneo. Un destino perfecto para quienes buscan una mezcla de aventura, gastronomía y tradición.</p>
-                <a href="/es/destinos/europa" class="boton" title="Enlace a destinos Europa">Destinos Europa</a>
+                <a href="<?= url('/es/destinos/europa') ?>" class="boton" title="Enlace a destinos Europa">Destinos Europa</a>
             </div>
 
             <div class="imagenes">
@@ -52,7 +52,7 @@
           <div class="textos">
               <h2>América</h2>
               <p>Desde glaciares y montañas hasta selvas tropicales y antiguas civilizaciones, América ofrece una increíble diversidad de paisajes y experiencias. Es el continente ideal para quienes desean combinar naturaleza, cultura y aventura en un mismo viaje.</p>
-              <a href="/es/destinos/america" class="boton" title="Enlace a destinos América">Destinos América</a>
+              <a href="<?= url('/es/destinos/america') ?>" class="boton" title="Enlace a destinos América">Destinos América</a>
           </div>
 
           <div class="imagenes">
@@ -75,7 +75,7 @@
           <div class="textos">
               <h2>Asia</h2>
               <p>Asia sorprende por su riqueza cultural, sus paisajes únicos y sus tradiciones milenarias. Templos, desiertos, montañas y ciudades llenas de vida convierten este continente en un destino fascinante para cualquier tipo de viajero.</p>
-              <a href="/es/destinos" class="boton" title="Enlace a Asia">Destinos Asia</a>
+              <a href="<?= url('/es/destinos') ?>" class="boton" title="Enlace a Asia">Destinos Asia</a>
           </div>
 
           <div class="imagenes">
@@ -98,7 +98,7 @@
           <div class="textos">
               <h2>África</h2>
               <p>África es un continente lleno de contrastes, donde la naturaleza salvaje, los desiertos infinitos y las culturas ancestrales crean experiencias inolvidables. Desde safaris hasta impresionantes cascadas y montañas, cada viaje ofrece una conexión única con el entorno.</p>
-              <a href="/es/destinos" class="boton" title="Enlace a África">Destinos África</a>
+              <a href="<?= url('/es/destinos') ?>" class="boton" title="Enlace a África">Destinos África</a>
           </div>
 
           <div class="imagenes">
@@ -121,7 +121,7 @@
           <div class="textos">
               <h2>Pacífico</h2>
               <p>El Pacífico invita a descubrir islas paradisíacas, arrecifes de coral y paisajes volcánicos de una belleza extraordinaria. Es el destino perfecto para quienes buscan desconectar, practicar actividades al aire libre o disfrutar de playas de aguas cristalinas.</p>
-              <a href="/es/destinos" class="boton" title="Enlace a Pacífico">Destinos Pacífico</a>
+              <a href="<?= url('/es/destinos') ?>" class="boton" title="Enlace a Pacífico">Destinos Pacífico</a>
           </div>
 
           <div class="imagenes">

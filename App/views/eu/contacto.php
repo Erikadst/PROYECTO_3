@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="<?= e($lang ?? env('LANG_DEFAULT', 'es')) ?>">
 <head>
     <meta charset="UTF-8">
@@ -15,7 +15,7 @@
     <?php require app_path('includes/eu/nav.php'); ?>
 
     <header class="header02">
-        <img class="header02__media" src="<?= asset('assets/img/views/flecha.avif') ?>" alt="Gezi-seinale bat duen paisaia" title="Gezi-seinalea">
+        <img class="header02__media" src="<?= asset('assets/img/views/flechab.avif') ?>" alt="Gezi-seinale bat duen paisaia" title="Gezi-seinalea">
         <div class="header02__content">
         <h1 class="header02__title">Zure hurrengo bidaiari buruz hitz egin dezagun</h1>
         <p class="header02__text">Kontaiguzu buruan duzun helmuga, eta gure taldeak zure gustuetara, beharretara eta aurrekontura egokitutako esperientzia pertsonalizatua diseinatuko du.</p>
@@ -79,7 +79,7 @@
                         <div class="boton" id="boton_modal_envio">Beste kontsulta bat idatzi</div>
                     </div>
 
-                    <form id="idForAjax" action="/app/artForm02" method="post">
+                    <form id="idForAjax" action="<?= e(app_url('/app/artForm02')) ?>" method="post">
                         
                         <p class="error" id="errorForm02"></p>
 

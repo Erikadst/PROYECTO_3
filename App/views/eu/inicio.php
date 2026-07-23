@@ -19,7 +19,7 @@
       <div class="header01__content">
         <h1>WanderWay</h1>
         <p class="header01__text">Zure hurrengo abentura hemen hasten da.</p>
-        <a href="/eu/helmugak" class="boton" title="Helmugetara esteka">Helmugak ikusi</a>
+        <a href="<?= url('/eu/helmugak') ?>" class="boton" title="Helmugetara esteka">Helmugak ikusi</a>
       </div>
     </header>
 
@@ -44,7 +44,7 @@
                 <div>
                     <h3>Europa</h3>
                     <p>Ezagutu mendeetako historia duten hiriak, xarma berezia duten herriak eta munduko paisaia ikusgarrienetako batzuk. Elurrez estalitako mendietatik Mediterraneoak bustitako uharteetaraino, Europak esperientziak eskaintzen dizkie bidaiari mota guztiei.</p>
-                    <a href="/eu/helmugak/europa" class="boton" title="Europako helmugetara esteka">Europa ezagutu</a>
+                    <a href="<?= url('/eu/helmugak/europa') ?>" class="boton" title="Europako helmugetara esteka">Europa ezagutu</a>
                 </div>
                 <div>
                     <img src="<?= asset('assets/img/views/europpa.avif') ?>" alt="Saint Michel Mendia"  title="Mendia">
@@ -55,7 +55,7 @@
                 <div>
                     <h3>Amerika</h3>
                     <p>Bizi naturaren handitasuna eta kontrastez beteriko kontinente baten kultura-aberastasuna. Glaziarrak, oihanak, mendiak eta hiri biziak zure zain daude bazter guztietan.</p>
-                    <a href="/eu/helmugak/amerika" class="boton" title="Amerikako helmugetara esteka">Amerika ezagutu</a>
+                    <a href="<?= url('/eu/helmugak/amerika') ?>" class="boton" title="Amerikako helmugetara esteka">Amerika ezagutu</a>
                 </div>
                 <div>
                     <img src="<?= asset('assets/img/views/americab.avif') ?>" alt="Victoria Ur-jauzia" title="Ur-jauzia">
@@ -66,7 +66,7 @@
                 <div>
                     <h3>Asia</h3>
                     <p>Ezagutu milaka urteko tenpluak, paisaia paregabeak eta tradizio liluragarriak. Kultura, gastronomia eta abentura bat egiten duten kontinentea da, ahaztezinak izango diren bidaiak sortzeko.</p>
-                    <a href="/es/destinos" class="boton" title="Asiako helmugetara esteka">Asia ezagutu</a>
+                    <a href="<?= url('/es/destinos') ?>" class="boton" title="Asiako helmugetara esteka">Asia ezagutu</a>
                 </div>
             <div>
                 <img src="<?= asset('assets/img/views/asia.avif') ?>" alt="Asiako templu txuria" title="Templua">
@@ -78,7 +78,7 @@
                 <div>
                     <h3>Afrika</h3>
                     <p>Murgildu natura basatiaren magian, amaierarik gabeko basamortuetan eta parekorik gabeko kultura-aniztasunean. Afrikak betiko aztarna uzten duten abenturak eskaintzen ditu.</p>
-                    <a href="/eu/helmugak" class="boton" title="Afrikako helmugetara esteka">Afrika ezagutu</a>
+                    <a href="<?= url('/eu/helmugak') ?>" class="boton" title="Afrikako helmugetara esteka">Afrika ezagutu</a>
                 </div>
                 <div>
                 <img src="<?= asset('assets/img/views/africa.avif') ?>" alt="Afrikako hondartza" title="Hondartza">
@@ -89,7 +89,7 @@
                 <div>
                     <h3>Pazifikoa</h3>
                     <p>Ur gardeneko uharteek, sumendiek, koralezko arrezifeek eta natura apartak Pazifikoa helmuga ezin hobea bihurtzen dute atseden hartu eta esperientzia paregabeak bizi nahi dituztenentzat.</p>
-                    <a href="/eu/helmugak" class="boton" title="Pazifikoko helmugetara esteka">Pazifikoa ezagutu</a>
+                    <a href="<?= url('/eu/helmugak') ?>" class="boton" title="Pazifikoko helmugetara esteka">Pazifikoa ezagutu</a>
                 </div>
                 <div>
                     <img src="<?= asset('assets/img/views/pacifico.avif') ?>" alt="Sidney" title="Hiria">
@@ -164,7 +164,7 @@
               <div>
                   <h2>Zure bidaia prestatzen dugu</h2>
                   <p>Kontaiguzu nolakoa izatea nahi duzun zure hurrengo abentura, eta gainerako guztiaz gu arduratuko gara. Zuretzat neurrira egindako ibilbideak diseinatzen ditugu, ostatu onenak aukeratzen ditugu eta xehetasun guztiak antolatzen ditugu, zure gustu, behar eta aurrekontura egokitutako bidaiaz gozatu dezazun.</p>
-                  <a href="/eu/kontaktua" title="Esteka Kontaktuetara" class="boton">Hitzegin dezagun</a>
+                  <a href="<?= url('/eu/kontaktua') ?>" title="Esteka Kontaktuetara" class="boton">Hitzegin dezagun</a>
               </div>     
             </article>
         </section>

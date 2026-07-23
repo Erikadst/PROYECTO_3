@@ -47,7 +47,7 @@
                           <p>Paseos en trineo, safaris con renos y la posibilidad de contemplar las auroras boreales.</p>
                       </div>
                   </div>
-                  <a href="/es/contacto" class="boton" title="Enlace a Contacto">Quiero este viaje</a>
+                  <a href="<?= url('/es/contacto') ?>" class="boton" title="Enlace a Contacto">Quiero este viaje</a>
               </div>
               <!-- hijo 2 -->
               <div>
@@ -79,7 +79,7 @@
                     <p>Senderismo en verano, esquí en invierno y actividades para todos los niveles.</p>
                   </div>
               </div>
-              <a href="/es/contacto" class="boton" title="Enlace a Contacto">Quiero este viaje</a>
+              <a href="<?= url('/es/contacto') ?>" class="boton" title="Enlace a Contacto">Quiero este viaje</a>
             </div>
             <!-- hijo 2 -->
             <div>
@@ -111,7 +111,7 @@
                     <p>Saborea la cocina griega mientras disfrutas de vistas espectaculares al mar.</p>
                   </div>
               </div>
-              <a href="/es/contacto" class="boton" title="Enlace a Contacto">Quiero este viaje</a>
+              <a href="<?= url('/es/contacto') ?>" class="boton" title="Enlace a Contacto">Quiero este viaje</a>
               </div>
               <!-- hijo 2 -->
               <div>

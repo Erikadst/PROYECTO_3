@@ -48,7 +48,7 @@
                           <p>Admira enormes glaciares y navega por lagos de aguas cristalinas en un entorno incomparable.</p>
                       </div>
                   </div>
-                  <a href="/es/contacto" class="boton" title="Enlace a Contacto">Quiero este viaje</a>
+                  <a href="<?= url('/es/contacto') ?>" class="boton" title="Enlace a Contacto">Quiero este viaje</a>
               </div>
               <!-- hijo 2 -->
               <div>
@@ -80,7 +80,7 @@
                     <p>Disfruta de impresionantes vistas entre montañas, valles y caminos llenos de historia.</p>
                   </div>
               </div>
-              <a href="/es/contacto" class="boton" title="Enlace a Contacto">Quiero este viaje</a>
+              <a href="<?= url('/es/contacto') ?>" class="boton" title="Enlace a Contacto">Quiero este viaje</a>
             </div>
             <!-- hijo 2 -->
             <div>
@@ -112,7 +112,7 @@
                     <p>Donde la vida urbana se encuentra con glaciares, bosques y la posibilidad de contemplar auroras boreales.</p>
                   </div>
               </div>
-              <a href="/es/contacto" class="boton" title="Enlace a Contacto">Quiero este viaje</a>
+              <a href="<?= url('/es/contacto') ?>" class="boton" title="Enlace a Contacto">Quiero este viaje</a>
             </div>
             <!-- hijo 2 -->
             <div>

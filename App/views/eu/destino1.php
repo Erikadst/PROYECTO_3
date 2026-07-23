@@ -47,7 +47,7 @@
                           <p>Lera-ibilaldiak, elur-oreinen safariak eta Iparraldeko argiak ikusteko aukera.</p>
                       </div>
                   </div>
-                  <a href="/eu/kontaktua" class="boton" title="Kontaktuetara esteka">Bidaia hau nahi dut</a>
+                  <a href="<?= url('/eu/kontaktua') ?>" class="boton" title="Kontaktuetara esteka">Bidaia hau nahi dut</a>
               </div>
               <!-- hijo 2 -->
               <div>
@@ -79,7 +79,7 @@
                     <p>Udan mendi-ibilaldiak, neguan eskia eta maila guztietarako jarduerak.</p>
                   </div>
               </div>
-              <a href="/eu/kontaktua" class="boton" title="Kontaktuerata esteka">Bidaia hau nahi dut</a>
+              <a href="<?= url('/eu/kontaktua') ?>" class="boton" title="Kontaktuerata esteka">Bidaia hau nahi dut</a>
             </div>
             <!-- hijo 2 -->
             <div>
@@ -111,7 +111,7 @@
                     <p>Dastatu Greziako sukaldaritza, itsasoaren ikuspegi ikusgarriez gozatzen duzun bitartean.</p>
                   </div>
               </div>
-              <a href="/eu/kontaktua" class="boton" title="Kontaktuerata esteka">Bidaia hau nahi dut</a>
+              <a href="<?= url('/eu/kontaktua') ?>" class="boton" title="Kontaktuerata esteka">Bidaia hau nahi dut</a>
               </div>
               <!-- hijo 2 -->
               <div>
