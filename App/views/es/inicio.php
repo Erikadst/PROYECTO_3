@@ -7,6 +7,7 @@
     <title>WanderWay - Viajes a medida y experiencias inolvidables</title>
     <meta name="description" content="Agencia de viajes WanderWay. Especialistas en viajes personalizados, vacaciones y escapadas. Las mejores ofertas para viajar desde España.">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <?php require app_path('includes/cookielad.php'); ?>
     <?= vite_tags($route['resources'] ?? null) ?>
   </head>
   <body>
@@ -173,3 +174,4 @@
     <?php require app_path('includes/es/footer.php'); ?>
   </body>
 </html>
+

@@ -8,6 +8,7 @@
     <meta name="description" content="Descubre los mejores destinos de viaje con guías, recomendaciones y consejos. Encuentra inspiración para planificar tus próximas vacaciones y escapadas.">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g==" crossorigin="anonymous" referrerpolicy="no-referrer">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <?php require app_path('includes/cookielad.php'); ?>
     <?= vite_tags($route['resources'] ?? null) ?>
   </head>
   <body>
@@ -146,3 +147,4 @@
     <?php require app_path('includes/es/footer.php'); ?>
 </body>
 </html>
+

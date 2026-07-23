@@ -7,6 +7,7 @@
     <title>WanderWay-Neurrira egindako bidaiak eta esperientzia ahaztezinak</title>
     <meta name="description" content="WanderWay bidaia-agentzia. Neurrira egindako bidaietan, oporretan eta ihesaldietan adituak. Espainiatik bidaiatzeko eskaintzarik onenak.">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <?php require app_path('includes/cookielad.php'); ?>
     <?= vite_tags($route['resources'] ?? null) ?>
   </head>
   <body>

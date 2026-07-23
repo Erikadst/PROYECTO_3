@@ -8,6 +8,7 @@
     <meta name="description" content="Ezagutu WanderWay-rekin Europako helmugarik onenak. Arakatu Laponia, Dolomitak eta Santorini, eta aurkitu zuretzat egokiena den bidaia.">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g==" crossorigin="anonymous" referrerpolicy="no-referrer">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <?php require app_path('includes/cookielad.php'); ?>
     <?= vite_tags($route['resources'] ?? null) ?>
   </head>
   <body>
@@ -125,3 +126,4 @@
     <?php require app_path('includes/eu/footer.php'); ?>
 </body>
 </html>
+
