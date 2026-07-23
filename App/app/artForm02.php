@@ -95,13 +95,13 @@ $correoDestinatario = env('EMAIL_ADMIN', '');
 $nombreDestinatario = 'Administración';
 $correoResponderA = $email;
 $nombreResponderA = $nombreAsunto;
-$asunto = "Nueva consulta desde la web de ejemplo: $nombreAsunto";
+$asunto = "Nueva consulta desde la web de WanderWay: $nombreAsunto";
 
 $vars = [
     '{web}' => $valoresHtml['web'],
     '{url}' => $valoresHtml['url'],
     '{asunto}' => e($asunto),
-    '{aviso}' => 'Se ha recibido una nueva consulta desde la web de ejemplo.',
+    '{aviso}' => 'Se ha recibido una nueva consulta desde la web WanderWay.',
     '{explicacion}' => 'Se ha recibido una consulta desde el formulario de la web.',
     '{contexto}' => 'Nueva consulta de',
     '{razon}' => 'Puedes responder directamente al correo facilitado por esta persona.',
@@ -128,12 +128,12 @@ if (!$correoAdminEnviado) {
 
 // 5. Correo de confirmación a la persona que ha escrito.
 $correoEmisor = env('EMAIL_WEB', '');
-$nombreEmisor = 'Web de ejemplo';
+$nombreEmisor = 'WanderWay';
 $correoDestinatario = $email;
 $nombreDestinatario = $nombreAsunto;
 $correoResponderA = env('EMAIL_ADMIN', env('EMAIL_WEB', ''));
 $nombreResponderA = 'Administración';
-$asunto = "$nombreAsunto, hemos recibido tu consulta | Web de ejemplo";
+$asunto = "$nombreAsunto, hemos recibido tu consulta | WanderWay";
 
 $vars = [
     '{web}' => $valoresHtml['web'],

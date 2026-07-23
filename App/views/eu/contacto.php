@@ -92,7 +92,7 @@
                         <input type="tel" id="telefonoAjax" name="telefono" placeholder="Idatzi hemen zure telefonoa *">
 
                         <!-- Correo -->
-                        <label for="emailAjax">Posta elektronikoa</label>
+                        <label for="emailAjax">Posta elektronikoa *</label>
                         <input type="email" id="emailAjax" name="email" placeholder="Idatzi hemen zure posta elektronikoa">
 
                         <!-- Mensaje -->
