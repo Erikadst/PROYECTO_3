@@ -12,7 +12,7 @@ $anchoContenido: 1180px;
     &__inner{
         width: min(100% - 2rem, $anchoContenido);
         margin-inline: auto;
-        padding: 3rem 0 2rem;
+        padding: 4rem 0 2rem;
 
         display: grid;
         grid-template-columns: 1fr;
@@ -30,8 +30,12 @@ $anchoContenido: 1180px;
 
         display: flex;
         flex-direction: column;
-        align-items: flex-start;
+        align-items: center;
         row-gap: 1rem;
+        min-width: 300px;
+        @media only screen and (min-width:c.$tablet){
+            align-items:flex-start;
+        }
     }
 
     &__title{
@@ -49,6 +53,7 @@ $anchoContenido: 1180px;
         row-gap: 0.45rem;
         margin: 0;
         padding: 0;
+        min-width: 300px;
     }
 
     &__link,
@@ -117,6 +122,7 @@ $anchoContenido: 1180px;
             line-height: 1.35;
             text-decoration: none;
             transition: transform 200ms ease;
+            min-width: 300px;
 
             >span{
                 color: inherit;
@@ -178,6 +184,7 @@ $anchoContenido: 1180px;
         row-gap: 0.6rem;
         margin: 0;
         font-style: normal;
+        min-width: 300px;
     }
 
     &__bottom{

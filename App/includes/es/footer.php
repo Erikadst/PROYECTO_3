@@ -25,15 +25,15 @@
     <section class="footer01__column" aria-labelledby="footer01-contact-title-es">
       <h2 class="footer01__title" id="footer01-contact-title-es">Contacto</h2>
       <address class="footer01__address">
-        <a class="footer01__link" href="tel:+34000000000">
+        <a class="footer01__link" href="tel:+34 637192304">
           <img class="footer01__icon" src="<?= asset('assets/img/icons/phone.svg') ?>" alt="Icono" title="telefono">
           <span>+34 637 19 23 04</span>
         </a>
-        <a class="footer01__link" href="mailto:hola@ejemplo.com">
+        <a class="footer01__link" href="erikadsan@gmail.com">
           <img class="footer01__icon" src="<?= asset('assets/img/icons/mail.svg') ?>" alt="Icono" title="Carta">
           <span>erikadsan@gmail.com</span>
         </a>
-        <a class="footer01__link" href="https://www.google.com/maps/search/?api=1&query=Calle+Ejemplo+1" target="_blank" rel="noopener noreferrer">
+        <a class="footer01__link" href="https://maps.app.goo.gl/5eqzBUHAU1c3Gwu1A" target="_blank" rel="noopener noreferrer">
           <img class="footer01__icon" src="<?= asset('assets/img/icons/map.svg') ?>" alt="Icono" title="Ubicacion">
           <span>Ver en Google Maps</span>
         </a>

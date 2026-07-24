@@ -112,7 +112,7 @@
               </a>
               <a href="<?= route_url('/eu/helmugak') ?>" title="Afrikara esteka">
                   <img src="<?= asset('assets/img/views/mt-kilimanjaro.avif') ?>" alt="Bi jirafa atzean mendiekin" title="Kilimanjaro">
-                  <h3>Kilimajaro Mendia</h3>
+                  <h3>Kilimanjaro Mendia</h3>
               </a>
           </div>
         </article>

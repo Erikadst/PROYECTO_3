@@ -33,7 +33,7 @@
 
         <section>
             <article class="art05">
-              <h2>Compartimos una pasión: VIAJAR</h2>
+              <h2>Compartimos una pasión: <span>VIAJAR</span></h2>
               <p>Para nosotros, viajar significa descubrir, aprender y conectar con el mundo. Cada destino tiene una historia que contar y cada viajero vive una experiencia diferente.</p>
               <p>Nuestro equipo conoce de primera mano muchos de los lugares que recomendamos, lo que nos permite ofrecer consejos personalizados y ayudarte a encontrar el viaje que mejor se adapte a tus gustos, tu presupuesto y tu forma de viajar.</p>
               <p>Porque no vendemos viajes, creamos experiencias que recordarás toda la vida.</p>

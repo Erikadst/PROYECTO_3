@@ -38,8 +38,8 @@ $bordeRadio: 10px;
         }
         .contenedor-form{
             position: relative;
-            background-color: c.$color01bis;
-            border-radius: $bordeRadio;
+            background-color: c.$colorForm;
+            border-radius: 5px;
             order: 2;
             width: 100%;           
             @media only screen and (min-width:c.$tablet){
@@ -98,6 +98,7 @@ $bordeRadio: 10px;
                 label{
                     margin-top: 0.5rem;
                     font-size: $tamanoFuente;
+                    color:c.$color00;
                 }
                 .boton{
                     // margin: 0 auto;
@@ -193,3 +194,6 @@ $bordeRadio: 10px;
 
     
 }
+
+
+

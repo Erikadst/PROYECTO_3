@@ -68,9 +68,7 @@
                 <h2>Hablemos</h2>
                 <div>
                     <div class="contenedor-form">
-                    <img src="<?= asset('assets/img/icons/mail-solid.svg') ?>" alt="Icono" title="Sobre">
-                                    
-
+                        
                     <!-- MODAL QUE SALE CUANDO SE ENVÍA EL FORM CON ÉXITO -->
                     <div id="modal_envio">
                         <!-- nuestro modal con html y css -->

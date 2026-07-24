@@ -34,7 +34,7 @@
         </section>
 
         <section id="showroom-recursos">
-            <h2 class="moduloNikoH2">GURE HELMUGAK EZAGUTU</h2>
+            <h2 class="moduloNikoH2">Gure helmugak ezagutu</h2>
         </section>
 
         <section>

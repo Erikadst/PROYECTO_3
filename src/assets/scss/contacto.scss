@@ -6,3 +6,9 @@
 
 @use "./resources/artForm02";
 @use "./resources/moduloLoader01";
+
+.artForm02 > div .contenedor-form form .horizontal {
+    span{
+        color: beige;
+    }
+}

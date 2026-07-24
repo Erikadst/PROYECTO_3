@@ -43,7 +43,7 @@ $color02svg: invert(53%) sepia(44%) saturate(1309%) hue-rotate(315deg) brightnes
 $color03: #EF747F;
 $colorcta: #ffd6d958;
 $color03svg: invert(11%) sepia(29%) saturate(1109%) hue-rotate(164deg) brightness(90%) contrast(92%);
-
+$colorForm:#487598a4;
 
 
 $tablet: 800px;
@@ -87,8 +87,8 @@ h1{
 h2{
     font-family: $fuenteTextos;
     color: $color01bis;
-    font-size: clamp(2rem, 4vw,5rem);
-    letter-spacing: 4px;
+    font-size: clamp(2rem,3vw,4rem);
+    letter-spacing: 3px;
 }
 
 h3{
@@ -149,6 +149,7 @@ a{
     font-weight: 600;
     letter-spacing: 2px;
     color: #1F3A50;
+    font-family: $fuenteTextos;
 
     background: linear-gradient(
         135deg,

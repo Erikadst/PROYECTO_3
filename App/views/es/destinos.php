@@ -112,7 +112,7 @@
               </a>
               <a href="<?= route_url('/es/destinos') ?>" title="Enlace a África">
                   <img src="<?= asset('assets/img/views/mt-kilimanjaro.avif') ?>" alt="Dos jirafas con montaña atras" title="Kilimanjaro">
-                  <h3>Monte Kilimajaro</h3>
+                  <h3>Monte Kilimanjaro</h3>
               </a>
           </div>
         </article>

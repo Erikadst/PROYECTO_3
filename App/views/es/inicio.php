@@ -34,7 +34,7 @@
         </section>
 
         <section id="showroom-recursos">
-            <h2 class="moduloNikoH2">DESCUBRE NUESTROS DESTINOS</h2>
+            <h2 class="moduloNikoH2">Descubre nuestros destinos</h2>
         </section>
 
         <section>

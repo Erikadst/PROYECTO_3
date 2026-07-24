@@ -33,7 +33,7 @@
 
         <section>
             <article class="art05">
-              <h2>Pasio bat partekatzen dugu: BIDAIATZEA</h2> <p>Guretzat, bidaiatzea mundua ezagutzea, ikastea eta harekin konektatzea da. Helmuga bakoitzak kontatzeko istorio bat du, eta bidaiari bakoitzak esperientzia desberdin bat bizi du.</p> <p>Gure taldeak zuzenean ezagutzen ditu gomendatzen ditugun leku asko; horri esker, aholku pertsonalizatuak eskaini eta zure gustuetara, aurrekontura eta bidaiatzeko modura hobekien egokitzen den bidaia aurkitzen lagun zaitzakegu.</p> <p>Ez ditugu bidaiak saltzen; bizitza osoan gogoratuko dituzun esperientziak sortzen ditugu.</p>
+              <h2>Pasio bat partekatzen dugu: <span>BIDAIATZEA</span></h2> <p>Guretzat, bidaiatzea mundua ezagutzea, ikastea eta harekin konektatzea da. Helmuga bakoitzak kontatzeko istorio bat du, eta bidaiari bakoitzak esperientzia desberdin bat bizi du.</p> <p>Gure taldeak zuzenean ezagutzen ditu gomendatzen ditugun leku asko; horri esker, aholku pertsonalizatuak eskaini eta zure gustuetara, aurrekontura eta bidaiatzeko modura hobekien egokitzen den bidaia aurkitzen lagun zaitzakegu.</p> <p>Ez ditugu bidaiak saltzen; bizitza osoan gogoratuko dituzun esperientziak sortzen ditugu.</p>
               <a href="<?= url('/es/destinos') ?>" class="boton" title="Esteka helmugetara">Helmugak</a>
           </article>
         </section>
